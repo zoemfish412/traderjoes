@@ -1,0 +1,38 @@
+{
+  "producer": "excat-replica-adapter",
+  "source": {
+    "tool": "stardust",
+    "version": "1.0.0",
+    "flow": "replica",
+    "mode": "rollout"
+  },
+  "originUrl": "https://www.traderjoes.com",
+  "previewBase": "https://main--6accc8a9--aemcoder.aem.page/",
+  "convertedAt": "2026-12-17T13:54:58.727Z",
+  "counts": {
+    "pages": 1,
+    "templates": 1,
+    "blockVariants": 8
+  },
+  "templateNames": {
+    "home": {
+      "name": "home",
+      "description": "Home landing page: hero banner followed by editorial, recipe, article, announcement and product sections."
+    }
+  },
+  "screenshots": {
+    "capturedAt": "2026-12-17T13:55:11.440Z",
+    "pages": [
+      {
+        "slug": "www_traderjoes_com_home--4fd69556",
+        "captured": 8,
+        "total": 8,
+        "url": "https://aem-20261217--traderjoes--zoemfish412.aem.page/"
+      }
+    ],
+    "variants": {
+      "total": 8,
+      "cropped": 8
+    }
+  }
+}

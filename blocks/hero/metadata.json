@@ -1,0 +1,11 @@
+{
+  "variantName": "hero",
+  "baseBlock": "hero",
+  "canonicalModel": "hero",
+  "visualCharacteristics": "Full-bleed cover image behind a centred double-ruled card holding the title, lede and a primary CTA button.",
+  "contentPattern": "Rows classified by content: picture (desktop; optional second picture for mobile < 848px), h1/h2 title, lede paragraph, CTA paragraph (strong link becomes primary button).",
+  "usage": "Top-of-page promotional banner on landing pages.",
+  "reuseGuidance": "Use for any single-message banner with a background image and one CTA.",
+  "options": [],
+  "memberVariantIds": []
+}

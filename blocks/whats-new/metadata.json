@@ -1,0 +1,11 @@
+{
+  "variantName": "whats-new",
+  "baseBlock": "carousel",
+  "canonicalModel": "carousel",
+  "visualCharacteristics": "\"What's New?\" single-slide post carousel with arrows and dots; sits beside the podcast block in a two-column section.",
+  "contentPattern": "Row 1: h2 section title + optional icon picture. Rows 2..N: one post each - picture, h3 holding the post link, description paragraphs.",
+  "usage": "Rotating featured posts/news on the home page.",
+  "reuseGuidance": "Reuse for one-at-a-time post sliders with image, linked title and blurb.",
+  "options": [],
+  "memberVariantIds": []
+}

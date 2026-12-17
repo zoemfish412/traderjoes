@@ -1,0 +1,11 @@
+{
+  "variantName": "podcast",
+  "baseBlock": "custom",
+  "canonicalModel": "podcast",
+  "visualCharacteristics": "Podcast showcase card: show name, episode title, duration with a red play control, episode image and a primary CTA.",
+  "contentPattern": "Rows classified by content: h2 section title; episode text (show-name paragraph, h3 episode title, duration paragraph); picture (episode image); CTA paragraph.",
+  "usage": "Promotes the latest podcast episode alongside What's New.",
+  "reuseGuidance": "Reuse for a single featured audio/episode teaser.",
+  "options": [],
+  "memberVariantIds": []
+}

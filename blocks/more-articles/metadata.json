@@ -1,0 +1,11 @@
+{
+  "variantName": "more-articles",
+  "baseBlock": "cards",
+  "canonicalModel": "cards",
+  "visualCharacteristics": "\"And There's More...\" article grid: one large lead article, secondary articles, a side image and a CTA.",
+  "contentPattern": "Row 1: h2 title + optional icon picture. Rows 2..N: picture, category link paragraph, h3 article link, date paragraph, optional description (first is the lead). Then a picture-only row (side image) and a CTA row.",
+  "usage": "Related/latest articles listing on the home page.",
+  "reuseGuidance": "Reuse for article teaser grids with a lead story.",
+  "options": [],
+  "memberVariantIds": []
+}

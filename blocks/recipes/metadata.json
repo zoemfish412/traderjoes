@@ -1,0 +1,11 @@
+{
+  "variantName": "recipes",
+  "baseBlock": "cards",
+  "canonicalModel": "cards",
+  "visualCharacteristics": "Recipe cards with label flag, handwritten title, taped photo, clamped description and serves/time line; three-up grid on desktop, one-card slider below 848px; CTA below.",
+  "contentPattern": "Row 1: h2 title + optional icon picture. Rows 2..N: cell 1 - label paragraph, h3 recipe link, picture, description, list of facts (serves, time); optional cell 2 colour word (tan-white, tan-blue or tan). Last row: CTA paragraph.",
+  "usage": "Featured recipes section on the home page.",
+  "reuseGuidance": "Reuse for recipe or similar card teasers with facts; colour is set per card in cell 2, not via block options.",
+  "options": [],
+  "memberVariantIds": []
+}

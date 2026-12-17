@@ -1,0 +1,11 @@
+{
+  "variantName": "product-carousel",
+  "baseBlock": "carousel",
+  "canonicalModel": "carousel",
+  "visualCharacteristics": "\"So, What Else Is New?\" product cards (image, category, title, price, add-to-list plus control) in a carousel - three per page on desktop, one centred card on mobile - plus a side image.",
+  "contentPattern": "Row 1: h2 title. Rows 2..N: picture, category link paragraph, heading with product link, price paragraph (bold price followed by the unit). Last row: picture-only side image.",
+  "usage": "New products carousel on the home page.",
+  "reuseGuidance": "Reuse for product teaser carousels with prices.",
+  "options": [],
+  "memberVariantIds": []
+}

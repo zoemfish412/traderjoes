@@ -1,0 +1,11 @@
+{
+  "variantName": "announcements",
+  "baseBlock": "columns",
+  "canonicalModel": "columns",
+  "visualCharacteristics": "\"In Case You Missed It!\" side image next to a list of announcements (category, title, date).",
+  "contentPattern": "A picture-only row (side image); h2 section title row; one row per announcement - category paragraph, h3 title, date paragraph.",
+  "usage": "Announcements list on the home page.",
+  "reuseGuidance": "Reuse for short dated announcement lists paired with an image.",
+  "options": [],
+  "memberVariantIds": []
+}

@@ -1,0 +1,11 @@
+{
+  "variantName": "read-it-eat",
+  "baseBlock": "custom",
+  "canonicalModel": "read-it-eat",
+  "visualCharacteristics": "\"Read It & Eat\" numbered editorial list of stories (linked title, description, date) with a CTA.",
+  "contentPattern": "Row 1: h2 title. Rows 2..N: h3 story link, description paragraph, date paragraph. Last row: CTA paragraph.",
+  "usage": "Editorial story list on the home page.",
+  "reuseGuidance": "Reuse for numbered lists of linked stories without images.",
+  "options": [],
+  "memberVariantIds": []
+}
