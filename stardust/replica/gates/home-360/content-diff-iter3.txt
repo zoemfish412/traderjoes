@@ -1,0 +1,22 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/home-360/live-snapshot.json (frozen 2026-12-16T19:21:58.656Z) — no live navigation
+root "main"
+  source: 219 text nodes — 33 headings, 22 eyebrows, 41 CTAs, 123 body; 45 img
+  build: 219 text nodes — 33 headings, 22 eyebrows, 41 CTAs, 123 body; 45 img
+  editable texts (outermost h*/p/ul/ol): source 70 / build 19
+  attributes (placeholder/aria-label/title): source 52 / build 52; icons: source 21 / build 21
+root "header"
+  source: 57 text nodes — 0 headings, 1 eyebrows, 47 CTAs, 9 body; 18 img
+  build: 57 text nodes — 0 headings, 1 eyebrows, 47 CTAs, 9 body; 18 img
+  editable texts (outermost h*/p/ul/ol): source 11 / build 11
+  attributes (placeholder/aria-label/title): source 41 / build 41; icons: source 4 / build 4
+root "footer"
+  source: 38 text nodes — 7 headings, 0 eyebrows, 29 CTAs, 2 body; 8 img
+  build: 38 text nodes — 7 headings, 0 eyebrows, 29 CTAs, 2 body; 8 img
+  editable texts (outermost h*/p/ul/ol): source 14 / build 14
+  attributes (placeholder/aria-label/title): source 36 / build 36; icons: source 4 / build 4
+
+Findings: 1 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 1
+  🟡 EDITABLE COUNT [main]: build has 19 outermost editable element(s) vs 70 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).

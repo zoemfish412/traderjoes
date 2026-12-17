@@ -1,0 +1,14 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.traderjoes.com/home
+  shell     1074px  max-width div.Container_fullContainer__aBTs5.fullContainer > div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > div.defaultContainer  (tier 4, holds 98% of the text)
+  modules  2 sections: capped 762 ×1, 674 ×1 · full-bleed ×0
+  contentMaxWidth 1074px (shell) · shellMaxWidth 1074px · root div.Container_fullContainer__aBTs5.fullContainer > div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > main.main
+build  http://localhost:8791/home-proposed.html
+  shell     1074px  max-width body > main.main > div.container.main__content  (tier 1, holds 98% of the text)
+  modules  2 sections: capped 762 ×1, 674 ×1 · full-bleed ×0
+  contentMaxWidth 1074px (shell) · shellMaxWidth 1074px · root body > main.main
+rows
+  ✓ wrapper cap: live 1074px = build 1074px (±20)
+  ✓ module 1/2: 674px = 674px
+  ✓ module 2/2: 762px = 762px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/home-2560/cap-iter.json)

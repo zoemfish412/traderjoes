@@ -1,0 +1,358 @@
+/* more-articles — lifted from the approved prototype (.related, .article), mobile-first */
+.more-articles {
+  margin-bottom: 3.5rem;
+}
+
+.more-articles .section-header {
+  position: relative;
+  padding: 0 0 1.5rem;
+}
+
+.more-articles .section-title {
+  position: relative;
+  min-height: 36px;
+  margin: 0;
+  padding: 0 0 0.875rem;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.375rem;
+}
+
+.more-articles .section-title :is(h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.more-articles .section-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.more-articles .section-image {
+  position: absolute;
+  top: 0;
+  right: 6px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 128px;
+  height: 128px;
+}
+
+.more-articles .section-image img {
+  max-height: 100%;
+}
+
+.more-articles .related-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.more-articles .related-main {
+  margin-bottom: 0;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.more-articles .related-secondary {
+  display: flex;
+  flex: auto;
+  flex-direction: column;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.more-articles .related-secondary-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.more-articles .related-side-image {
+  display: flex;
+  order: 2;
+  align-items: center;
+}
+
+.more-articles .related-side-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.more-articles .related-button {
+  padding: 0 0 3.5rem;
+}
+
+.more-articles .related-button p {
+  margin: 0;
+}
+
+/* article */
+.more-articles .article {
+  display: flex;
+  flex-direction: column;
+}
+
+.more-articles .article-image {
+  display: block;
+  order: 1;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.75rem;
+}
+
+.more-articles .article-image picture,
+.more-articles .article-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.more-articles .article-main .article-image {
+  padding: 0.375rem;
+  border: 1px solid var(--ink);
+}
+
+.more-articles .article-category-wrap p {
+  margin: 0;
+}
+
+.more-articles .article-category-wrap a {
+  display: inline-block;
+  margin-bottom: 0.125rem;
+  color: var(--brown);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.125rem;
+}
+
+.more-articles .article-date {
+  display: block;
+  order: 3;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.125rem;
+}
+
+.more-articles .article-date p {
+  margin: 0;
+}
+
+.more-articles .article-main .article-date {
+  margin-bottom: 0.5rem;
+}
+
+.more-articles .article-secondary .article-date {
+  margin-bottom: 0.625rem;
+}
+
+.more-articles .article-title {
+  order: 4;
+  margin: 0 0 0.75rem;
+}
+
+.more-articles .article-secondary .article-title {
+  margin-bottom: 0;
+}
+
+.more-articles .article-title :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5625rem;
+}
+
+.more-articles .article-title a {
+  display: inline-block;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 700;
+}
+
+.more-articles .article-main .article-title a {
+  font-size: 1.5rem;
+  line-height: 1.875rem;
+}
+
+.more-articles .article-secondary .article-title a {
+  font-size: 1.25rem;
+  line-height: 1.5625rem;
+}
+
+.more-articles .article-description {
+  order: 5;
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.5rem;
+}
+
+.more-articles .article-description p {
+  margin: 0;
+}
+
+@media (width >= 848px) {
+  .more-articles {
+    margin-bottom: 5rem;
+  }
+
+  .more-articles .section-header {
+    padding: 0 0 2rem;
+  }
+
+  .more-articles .section-header-icon {
+    padding: 3rem 0;
+  }
+
+  .more-articles .section-title {
+    min-height: 32px;
+    padding-bottom: 0.625rem;
+  }
+
+  .more-articles .section-image {
+    display: flex;
+  }
+
+  .more-articles .related-content {
+    display: grid;
+    grid-template-areas:
+      "main-article main-article"
+      "secondary-articles side-image"
+      "button-wrapper button-wrapper";
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    column-gap: 1.625rem;
+  }
+
+  .more-articles .related-main {
+    grid-area: main-article;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .more-articles .related-secondary {
+    flex: initial;
+    grid-area: secondary-articles;
+    margin-bottom: 0;
+  }
+
+  .more-articles .related-secondary-item {
+    padding: 1.25rem 0;
+  }
+
+  .more-articles .related-side-image {
+    grid-area: side-image;
+    justify-content: center;
+  }
+
+  .more-articles .related-button {
+    grid-area: button-wrapper;
+    padding: 1.5rem 0 1.25rem;
+  }
+
+  .more-articles .article {
+    display: grid;
+  }
+
+  .more-articles .article-main {
+    grid-template:
+      "image category" auto
+      "image date" auto
+      "image title" auto
+      "image description" 1fr / 1fr 1fr;
+    column-gap: 1.625rem;
+  }
+
+  .more-articles .article-secondary {
+    grid-template:
+      "image category" auto
+      "image date" auto
+      "image title" 1fr / 11.875rem auto;
+    column-gap: 1.25rem;
+  }
+
+  .more-articles .article-image {
+    grid-area: image;
+    height: 100%;
+    margin-bottom: 0;
+  }
+
+  .more-articles .article-image picture,
+  .more-articles .article-image img {
+    height: 100%;
+  }
+
+  .more-articles .article-main .article-image {
+    max-height: 325px;
+  }
+
+  .more-articles .article-secondary .article-image {
+    height: 123px;
+  }
+
+  .more-articles .article-category-wrap {
+    grid-area: category;
+  }
+
+  .more-articles .article-date {
+    grid-area: date;
+  }
+
+  .more-articles .article-main .article-date {
+    margin-bottom: 1.25rem;
+  }
+
+  .more-articles .article-title {
+    grid-area: title;
+    margin-bottom: 1rem;
+  }
+
+  .more-articles .article-title :is(h2, h3, h4) {
+    font-size: 1.375rem;
+    line-height: 1.6875rem;
+  }
+
+  .more-articles .article-main .article-title a {
+    font-size: 2.1875rem;
+    line-height: 3rem;
+  }
+
+  .more-articles .article-secondary .article-title a {
+    font-size: 1.375rem;
+    line-height: 1.6875rem;
+  }
+
+  .more-articles .article-description {
+    grid-area: description;
+  }
+
+  /* source: the h3 / description p is itself the grid item, stretched over its 1fr row */
+  .more-articles .article-title,
+  .more-articles .article-description {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .more-articles .article-title > :is(h2, h3, h4),
+  .more-articles .article-description > p:last-child {
+    flex: 1 0 auto;
+  }
+}

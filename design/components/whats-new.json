@@ -1,0 +1,72 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "whats-new",
+  "title": "Whats new",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "header",
+      "selector": ".section-header",
+      "description": "Section title with the double rule; optional icon (desktop only)"
+    },
+    {
+      "part": "title",
+      "selector": ".section-title",
+      "description": "Authored h2, sans 17px bold"
+    },
+    {
+      "part": "carousel",
+      "selector": ".carousel",
+      "description": "Slick-style single-slide carousel: clones, arrows, dots (dots >= 848px)"
+    },
+    {
+      "part": "post",
+      "selector": ".carousel-slide",
+      "description": "One post: linked image + title, clamped description",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true,
+      "description": "h2 section title"
+    },
+    {
+      "name": "icon",
+      "type": "image",
+      "part": "header",
+      "description": "Optional icon picture in the head row"
+    },
+    {
+      "name": "posts",
+      "type": "list",
+      "part": "post",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "post"
+        },
+        {
+          "name": "title",
+          "type": "link",
+          "part": "post",
+          "required": true,
+          "description": "h3 holding the post link"
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "part": "post"
+        }
+      ]
+    }
+  ]
+}

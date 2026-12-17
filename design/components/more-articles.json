@@ -1,0 +1,107 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "more-articles",
+  "title": "More articles",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "header",
+      "selector": ".section-header",
+      "description": "Section title with the double rule; optional icon (desktop only)"
+    },
+    {
+      "part": "title",
+      "selector": ".section-title",
+      "description": "Authored h2, sans 17px bold"
+    },
+    {
+      "part": "content",
+      "selector": ".related-content",
+      "description": "Article grid"
+    },
+    {
+      "part": "lead",
+      "selector": ".related-main",
+      "description": "First article (lead, with description)"
+    },
+    {
+      "part": "secondary",
+      "selector": ".related-secondary-item",
+      "description": "Secondary articles",
+      "repeats": true
+    },
+    {
+      "part": "side-image",
+      "selector": ".related-side-image",
+      "description": "Side image"
+    },
+    {
+      "part": "actions",
+      "selector": ".related-button",
+      "description": "CTA"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true,
+      "description": "h2 section title"
+    },
+    {
+      "name": "icon",
+      "type": "image",
+      "part": "header",
+      "description": "Optional icon picture in the head row"
+    },
+    {
+      "name": "articles",
+      "type": "list",
+      "part": "secondary",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "secondary"
+        },
+        {
+          "name": "category",
+          "type": "link",
+          "part": "secondary"
+        },
+        {
+          "name": "title",
+          "type": "link",
+          "part": "secondary",
+          "required": true
+        },
+        {
+          "name": "date",
+          "type": "text",
+          "part": "secondary"
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "part": "secondary"
+        }
+      ]
+    },
+    {
+      "name": "side-image",
+      "type": "image",
+      "part": "side-image"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "actions",
+      "description": "Bold link (primary button)"
+    }
+  ]
+}

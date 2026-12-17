@@ -1,0 +1,277 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 1,
+    "selection": "pages",
+    "source": "pages",
+    "max": 1,
+    "concurrency": 1
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "redirects": [],
+    "notFound": {
+      "url": "https://www.traderjoes.com/stardust-404-56af2d70",
+      "status": 404,
+      "fingerprint": null
+    },
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 1,
+    "pagesWithSameSiteData": 1,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 1,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.traderjoes.com",
+        "path": "/content/trjo/us/en.model.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.traderjoes.com/content/trjo/us/en.model.json",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://www.google-analytics.com/j/collect",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.traderjoes.com",
+        "path": "/home.model.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.traderjoes.com/home.model.json",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.a.klaviyo.com",
+        "path": "/custom-fonts/api/v1/company-fonts/onsite",
+        "query": [
+          "company_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.a.klaviyo.com/custom-fonts/api/v1/company-fonts/onsite",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "static-forms.klaviyo.com",
+        "path": "/forms/api/v7/YyBHyr/full-forms",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://static-forms.klaviyo.com/forms/api/v7/YyBHyr/full-forms",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.traderjoes.com",
+        "path": "/api/graphql",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.traderjoes.com/api/graphql",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "alphaapi.brandify.com",
+        "path": "/rest/locatorsearch",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://alphaapi.brandify.com/rest/locatorsearch",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "insidetjs.libsynpro.com",
+        "path": "/rss",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://insidetjs.libsynpro.com/rss",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "rss.libsyn.com",
+        "path": "/shows/{n}/destinations/704103.xml",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/rss+xml",
+        "sameSite": false,
+        "example": "https://rss.libsyn.com/shows/120710/destinations/704103.xml",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "static.klaviyo.com",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "host": "assets.adobedtm.com",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      },
+      {
+        "host": "www.google-analytics.com",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "aem-sites",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 1,
+        "examples": [
+          "home"
+        ]
+      }
+    ],
+    "formTargets": []
+  },
+  "runs": [
+    {
+      "at": "2026-12-16T18:16:13.074Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 1,
+        "selection": "pages",
+        "source": "pages",
+        "max": 1,
+        "concurrency": 1
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.traderjoes.com/stardust-404-56af2d70",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "home",
+      "verdict": "ok",
+      "note": "thumbnail matches record: hero \"The Fearless Flyer Has Landed!\", cookie notice inline below hero, What's New carousel, recipes, Fearless Flyer, Ask TJ, footer",
+      "at": "2026-12-16T18:16:47.593Z"
+    }
+  ]
+}

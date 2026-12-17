@@ -1,0 +1,1139 @@
+{
+ "source": "http://localhost:8791/home-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero__card",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "The Fearless Flyer Has Landed!"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "The Trader Joe’s Fearless Flyer Holiday Guide is stuffed like a stocking with values!"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "SEE THE PRODUCTS",
+     "href": "/home/ff"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "What's New?"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Previous page"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Dark & Milk Chocolate Peanut Butter & Salted Fudge Cups"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "On the one hand, we understand the argument of “if it ain’t broke, don’t fix it,” when it comes to something as classically delicious as a chocolate peanut butter cup. On the other hand, though… we can’t help but dream. Trader Joe’s Dark & Milk Chocolate Peanut Butter & Salted Fudge Cups are the latest breakthrough in our dream to build a better chocolate peanut butter cup, and it starts by taking the idea to a whole new level—quite literally! Our supplier stacks a rich Dark Chocolate Peanut Butter Cup on top of a smooth and slightly savory Milk Chocolate Salted Fudge Cup, creating a whole new, spectacularly stratified, split-level sweet!"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "You owe it yourself to try these super flavorful and delightfully indulgent, Trader Joe’s Dark & Milk Chocolate Peanut Butter & Salted Fudge Cups this holiday season. Just like our original Chocolate Peanut Butter Cups, they're excellent for anytime snacking. We love the way the Salted Fudge and Peanut Butter play off of each other on the palate, and the way their visible layering pops on a dessert board."
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Uncured Calabrese Salami and Fresh Mozzarella Swirls"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "The season of holiday gatherings is upon us, and if there’s one thing we know for sure, it’s that your guests are going to show up hungry. That’s where the charcuterie board comes in—its goal, tempering hungry hordes of humans until dinner is served. Some of us simply don’t have willpower or crafty capacity to create salami roses or cheese swans. That’s where Trader Joe’s Calabrese & Mozzarella Swirls come in to save to day! Aside from its obviously charming “swirl” design, this spiral shaped antipasto boasts some additional charms. For example, the Mozzarella cheese here is fresh and creamy, and rolled in spicy, uncured Calabrese salami for a rich, flavorful bite."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "These Swirls make a striking and tasty addition to any charcuterie board—pair them with Garlic & Jalapeño Olives, Cornichons, and slices of toasted Organic French Baguette for a show stopping spread your friends will boast about. Whether you’re entertaining a crowd, or simply craving a quick cheese and charcuterie, our Calabrese & Mozzarella Swirls deliver a quintessentially handy (and hand-held), no-cracker-required nibble that is sure to please."
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Holiday Joe-Joe's"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Depending on your family’s traditions, you might decorate your house for the holidays, or you might even decorate a tree. Let it be known that we’re starting a tradition of our own this year—by decorating our iconic Joe-Joe’s sandwich cookies! Indeed, each box of Trader Joe’s Holiday Joe-Joe’s contains nine, classic, chocolate & vanilla creme Joe-Joe’s cookies, coated in a luxurious layer of white or milk chocolate, and topped with a colorful array of nonpareils, sprinkles, and sanding sugar. It’s like we’ve given each Joe-Joe its own decorative sweater, just for the holidays!"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Great for adding an ornamental flourish to a holiday dessert board (or your guests' dessert plates at a holiday feast), our Holiday Joe-Joe’s are a sweet and spectacular way to celebrate the season. They pair most pleasantly with a cup of coffee or Drinking Chocolate, and they’re also easy and cost-effective stocking stuffers. The shelves of our cookie section will be decked with Holiday Joe-Joe’s through the end of the year."
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Organic Pomegranate Twist Drink Mixer"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Between the twinkling lights, festive feasts, and inevitable “What can I bring?” texts, the holidays offer plenty of reasons to raise a glass. Trader Joe’s Organic Pomegranate Twist Drink Mixer makes filling that glass especially easy. A merry mixture of lime juice and pomegranate juice from concentrate, cane sugar, agave syrup, and a twist of citrus flavor, it’s tart, fruity, pleasantly sweet, and dressed aptly for the season in a particularly festive shade of red. For a spirited sip, turn this mixer into an easy Pomegranate Mule: add 2 ounces vodka, 3 fluid ounces Pomegranate Twist Drink Mixer, 1 ounce Trader Joe’s Ginger Beer, and 1 cup of ice to a glass, gently stir, and garnish with fresh mint. Skipping the spirits this season? You can make a Pomegranate Spritz with 2 fluid ounces of Drink Mixer and 3 fluid ounces of Trader Joe’s Sparkling Water over ice, and finish with a few pomegranate arils for some holiday flair."
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "Chocolat Glacé Frozen Dessert"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Arranged in lovely, wave-like layers, a bit like a series of ruffled ribbons stacked on top of one another, Trader Joe’s Chocolat Glacé is a sweet, sliceable, and silky-textured frozen treat we’ve brought in just for the holiday season. It’s crafted for us by a confectioner in France, who builds each Glacé from three wavy tiers of creamy, cocoa-flavored frozen dessert, which are each separated by a contrastingly crunchy chocolatey layer. And as much as we adore how it tastes, sliced and served directly from frozen, we’re equally agog over how it presents on a dessert plate—there’s just something about it that makes us think about a beautifully wrapped holiday gift."
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Whether you need a fun dessert for a big holiday feast, or you’re just in the mood for a fun, nostalgia-inducing treat, our Chocolat Glacé is a great choice. Through the end of the year, you’ll find Trader Joe’s Chocolat Glacé in our freezers, waiting like a present under the tree."
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "Dark & Milk Chocolate Peanut Butter & Salted Fudge Cups"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "On the one hand, we understand the argument of “if it ain’t broke, don’t fix it,” when it comes to something as classically delicious as a chocolate peanut butter cup. On the other hand, though… we can’t help but dream. Trader Joe’s Dark & Milk Chocolate Peanut Butter & Salted Fudge Cups are the latest breakthrough in our dream to build a better chocolate peanut butter cup, and it starts by taking the idea to a whole new level—quite literally! Our supplier stacks a rich Dark Chocolate Peanut Butter Cup on top of a smooth and slightly savory Milk Chocolate Salted Fudge Cup, creating a whole new, spectacularly stratified, split-level sweet!"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "You owe it yourself to try these super flavorful and delightfully indulgent, Trader Joe’s Dark & Milk Chocolate Peanut Butter & Salted Fudge Cups this holiday season. Just like our original Chocolate Peanut Butter Cups, they're excellent for anytime snacking. We love the way the Salted Fudge and Peanut Butter play off of each other on the palate, and the way their visible layering pops on a dessert board."
+    },
+    {
+     "role": "heading",
+     "order": 19,
+     "text": "Uncured Calabrese Salami and Fresh Mozzarella Swirls"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "The season of holiday gatherings is upon us, and if there’s one thing we know for sure, it’s that your guests are going to show up hungry. That’s where the charcuterie board comes in—its goal, tempering hungry hordes of humans until dinner is served. Some of us simply don’t have willpower or crafty capacity to create salami roses or cheese swans. That’s where Trader Joe’s Calabrese & Mozzarella Swirls come in to save to day! Aside from its obviously charming “swirl” design, this spiral shaped antipasto boasts some additional charms. For example, the Mozzarella cheese here is fresh and creamy, and rolled in spicy, uncured Calabrese salami for a rich, flavorful bite."
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "These Swirls make a striking and tasty addition to any charcuterie board—pair them with Garlic & Jalapeño Olives, Cornichons, and slices of toasted Organic French Baguette for a show stopping spread your friends will boast about. Whether you’re entertaining a crowd, or simply craving a quick cheese and charcuterie, our Calabrese & Mozzarella Swirls deliver a quintessentially handy (and hand-held), no-cracker-required nibble that is sure to please."
+    },
+    {
+     "role": "heading",
+     "order": 22,
+     "text": "Holiday Joe-Joe's"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Depending on your family’s traditions, you might decorate your house for the holidays, or you might even decorate a tree. Let it be known that we’re starting a tradition of our own this year—by decorating our iconic Joe-Joe’s sandwich cookies! Indeed, each box of Trader Joe’s Holiday Joe-Joe’s contains nine, classic, chocolate & vanilla creme Joe-Joe’s cookies, coated in a luxurious layer of white or milk chocolate, and topped with a colorful array of nonpareils, sprinkles, and sanding sugar. It’s like we’ve given each Joe-Joe its own decorative sweater, just for the holidays!"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Great for adding an ornamental flourish to a holiday dessert board (or your guests' dessert plates at a holiday feast), our Holiday Joe-Joe’s are a sweet and spectacular way to celebrate the season. They pair most pleasantly with a cup of coffee or Drinking Chocolate, and they’re also easy and cost-effective stocking stuffers. The shelves of our cookie section will be decked with Holiday Joe-Joe’s through the end of the year."
+    },
+    {
+     "role": "heading",
+     "order": 25,
+     "text": "Organic Pomegranate Twist Drink Mixer"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Between the twinkling lights, festive feasts, and inevitable “What can I bring?” texts, the holidays offer plenty of reasons to raise a glass. Trader Joe’s Organic Pomegranate Twist Drink Mixer makes filling that glass especially easy. A merry mixture of lime juice and pomegranate juice from concentrate, cane sugar, agave syrup, and a twist of citrus flavor, it’s tart, fruity, pleasantly sweet, and dressed aptly for the season in a particularly festive shade of red. For a spirited sip, turn this mixer into an easy Pomegranate Mule: add 2 ounces vodka, 3 fluid ounces Pomegranate Twist Drink Mixer, 1 ounce Trader Joe’s Ginger Beer, and 1 cup of ice to a glass, gently stir, and garnish with fresh mint. Skipping the spirits this season? You can make a Pomegranate Spritz with 2 fluid ounces of Drink Mixer and 3 fluid ounces of Trader Joe’s Sparkling Water over ice, and finish with a few pomegranate arils for some holiday flair."
+    },
+    {
+     "role": "heading",
+     "order": 27,
+     "text": "Chocolat Glacé Frozen Dessert"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Arranged in lovely, wave-like layers, a bit like a series of ruffled ribbons stacked on top of one another, Trader Joe’s Chocolat Glacé is a sweet, sliceable, and silky-textured frozen treat we’ve brought in just for the holiday season. It’s crafted for us by a confectioner in France, who builds each Glacé from three wavy tiers of creamy, cocoa-flavored frozen dessert, which are each separated by a contrastingly crunchy chocolatey layer. And as much as we adore how it tastes, sliced and served directly from frozen, we’re equally agog over how it presents on a dessert plate—there’s just something about it that makes us think about a beautifully wrapped holiday gift."
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Whether you need a fun dessert for a big holiday feast, or you’re just in the mood for a fun, nostalgia-inducing treat, our Chocolat Glacé is a great choice. Through the end of the year, you’ll find Trader Joe’s Chocolat Glacé in our freezers, waiting like a present under the tree."
+    },
+    {
+     "role": "heading",
+     "order": 30,
+     "text": "Dark & Milk Chocolate Peanut Butter & Salted Fudge Cups"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "On the one hand, we understand the argument of “if it ain’t broke, don’t fix it,” when it comes to something as classically delicious as a chocolate peanut butter cup. On the other hand, though… we can’t help but dream. Trader Joe’s Dark & Milk Chocolate Peanut Butter & Salted Fudge Cups are the latest breakthrough in our dream to build a better chocolate peanut butter cup, and it starts by taking the idea to a whole new level—quite literally! Our supplier stacks a rich Dark Chocolate Peanut Butter Cup on top of a smooth and slightly savory Milk Chocolate Salted Fudge Cup, creating a whole new, spectacularly stratified, split-level sweet!"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "You owe it yourself to try these super flavorful and delightfully indulgent, Trader Joe’s Dark & Milk Chocolate Peanut Butter & Salted Fudge Cups this holiday season. Just like our original Chocolate Peanut Butter Cups, they're excellent for anytime snacking. We love the way the Salted Fudge and Peanut Butter play off of each other on the palate, and the way their visible layering pops on a dessert board."
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Next page"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "2"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "3"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "4"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "5"
+    }
+   ],
+   "imgCount": 12,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "BUTTON.carousel__arrow",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "LI.carousel__slide",
+     "count": 11,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "LI.",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Podcast"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Trader Joe's Wine Club"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Holiday Wines for Sipping and Gifting"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "12 min 57 sec"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Past ‘Casts",
+     "href": "/home/podcast"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Believe-Eat-Or-Not Recipes"
+    },
+    {
+     "role": "eyebrow",
+     "order": 1,
+     "text": "So. Good."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Salted Dark Chocolate Pots de Crême"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "A , translated from French, means “pot of cream.” In our “pots,” we’re serving up a decadent, dark chocolate custard that is gently baked to yield an ultra-smooth and lusciously creamy texture. And to top it off (literally), each pot gets a generous sprinkle of —the key ingredient that adds depth and balance to every bite."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "pot de crème"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Trader Joe’s Portuguese Flor de Sal"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "For your next dinner party, serve each guest their own pot de crème—and leave the ceramic crock on the table so they can sprinkle these delicate flakes over every bite!"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Portuguese Flor de Sal"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Serves 6"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Time 2 h 40 mins"
+    },
+    {
+     "role": "eyebrow",
+     "order": 10,
+     "text": "Yum!"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Here We Come A-Wassailing"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "A sweetened blend of black currant, apple, and lemon juices, with cinnamon, clove, nutmeg, cardamom, ginger, and orange peel, is a fruit punch whose flavors and aromas evoke the holidays. You can serve it chilled, over ice with bourbon; or warmed, in a big mug, with a cinnamon stick garnish. It's also a merry mulling mixer with red wine, simmered on the stovetop and served steaming..."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Trader Joe's Winter Wassail"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Serves 1-20"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Time 10 mins"
+    },
+    {
+     "role": "eyebrow",
+     "order": 16,
+     "text": "Delish!"
+    },
+    {
+     "role": "heading",
+     "order": 17,
+     "text": "Parmesan Tapenade Arancini"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "These Arancini are impressively easy to assemble, thanks to the clever use of and (plus an egg) to make the flavorful filling. Consider this air-fried appetizer for your next game night, cocktail party, or whenever you’re in need of a fun, midday snack!"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Trader Joe's Frozen Brown Rice"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "TJ’s Parmesan Tapenade"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "This recipe was a runner-up in the and was created by the Crew at in Kirkland, WA!"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "2026 Store Recipe Contest"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Store #132"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Serves 7"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Time 20 mins - 25 mins"
+    },
+    {
+     "role": "cta",
+     "order": 26,
+     "text": "see more recipes",
+     "href": "/home/recipes"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.recipes__item",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 9
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "And There's More..."
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Stories",
+     "href": "/home/discover/stories"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Deck the Halls with So Much Good Stuff",
+     "href": "/home/discover/stories/holiday-products-2026"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "November 30, 2026"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Deck your halls with TJ’s treasures—Fa la la la la, la la la la! See the savings you can measure—Fa la la la la, la la la la! Whether your “halls” be kitchen cupboards, dining tables, bathroom cabinets, or some other part of your beloved abode, Trader Joe’s has no shortage of stuff with which to deck! Get a preview here, then visit your neighborhood Trader Joe’s today and discover everything we’re offering..."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Stories",
+     "href": "/home/discover/stories"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Hot Cocoa Hedgehog Mountain",
+     "href": "/home/discover/stories/hot-cocoa-hedgehog-mountain"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "November 30, 2026"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Stories",
+     "href": "/home/discover/stories"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Bark Park",
+     "href": "/home/discover/stories/bark-park"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "November 9, 2026"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "DISCOVER MORE",
+     "href": "/home/discover"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "LI.related__secondary-item",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 2,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Read It & Eat"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Are You Cereal Right Now?",
+     "href": "/home/discover/stories/are-you-cereal-right-now"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Have you seen the cereal section at your neighborhood TJ's lately? You’ll find a wide selection of tasty, bowl-worthy grains that will fit almost any mood or eating occasion. We know what you’re thinking: Trader Joe’s, are you cereal right now?! Yes, we are! Sooo cereal. And we think you should be, too..."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "July 28, 2025"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Lemon & Thyme Triple Berry Pie",
+     "href": "/home/discover/guides/lemon-thyme-triple-berry-pie"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "We believe pie is an everyday food. The proof is in our freezers, where every day you’ll find boxes of Trader Joe’s Pie Crusts that are awaiting your creative culinary input. And by input, we mean: what are you putting in them? Might we suggest a Lemon & Thyme Triple Berry Pie recipe?"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "July 7, 2025"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Guide to... Everything",
+     "href": "/home/discover/guides"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.editorial__item",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "In Case You Missed It!"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Store Openings"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Syracuse, NY—Now Open!"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "December 8, 2026"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Store Openings"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Riverbank, CA—Now Open!"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "December 3, 2026"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Store Openings"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Joliet, IL—Now Open!"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "December 3, 2026"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "So, What Else Is New?"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Previous page"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Juices & More",
+     "href": "/home/products/category/juices-more-185"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Sparkling Apple Cider",
+     "href": "/home/products/pdp/sparkling-apple-cider-012493"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "$3.49"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "/ 25.4 Fl Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 6,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Beef, Pork & Lamb",
+     "href": "/home/products/category/beef-pork-lamb-125"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Uncured Pastrami",
+     "href": "/home/products/pdp/uncured-pastrami-086861"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "$6.99"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "/ 8 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 11,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Dip/Spread",
+     "href": "/home/products/category/dipspread-71"
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Avocado's Number Guacamole",
+     "href": "/home/products/pdp/avocados-number-guacamole-065355"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "$4.99"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "/ 16 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 16,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 17,
+     "text": "Cool Desserts",
+     "href": "/home/products/category/cool-desserts-107"
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "Cranberry & Caramel Tarte",
+     "href": "/home/products/pdp/cranberry-caramel-tarte-084788"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "$5.99"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "/ 14 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 21,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 22,
+     "text": "Household Essentials",
+     "href": "/home/products/category/household-essentials-218"
+    },
+    {
+     "role": "cta",
+     "order": 23,
+     "text": "Foaming Dish Soap Lemon Yuzu Scent",
+     "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "$4.99"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "/ 17 Fl Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 26,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 27,
+     "text": "Beef, Pork & Lamb",
+     "href": "/home/products/category/beef-pork-lamb-125"
+    },
+    {
+     "role": "cta",
+     "order": 28,
+     "text": "Just Like Your Grandma's Stuffing Chicken Sausage",
+     "href": "/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "$4.99"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "/ 12 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 31,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 32,
+     "text": "Juices & More",
+     "href": "/home/products/category/juices-more-185"
+    },
+    {
+     "role": "cta",
+     "order": 33,
+     "text": "Sparkling Apple Cider",
+     "href": "/home/products/pdp/sparkling-apple-cider-012493"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "$3.49"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "/ 25.4 Fl Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 36,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 37,
+     "text": "Beef, Pork & Lamb",
+     "href": "/home/products/category/beef-pork-lamb-125"
+    },
+    {
+     "role": "cta",
+     "order": 38,
+     "text": "Uncured Pastrami",
+     "href": "/home/products/pdp/uncured-pastrami-086861"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "$6.99"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "/ 8 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 41,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 42,
+     "text": "Dip/Spread",
+     "href": "/home/products/category/dipspread-71"
+    },
+    {
+     "role": "cta",
+     "order": 43,
+     "text": "Avocado's Number Guacamole",
+     "href": "/home/products/pdp/avocados-number-guacamole-065355"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "$4.99"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "/ 16 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 46,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 47,
+     "text": "Cool Desserts",
+     "href": "/home/products/category/cool-desserts-107"
+    },
+    {
+     "role": "cta",
+     "order": 48,
+     "text": "Cranberry & Caramel Tarte",
+     "href": "/home/products/pdp/cranberry-caramel-tarte-084788"
+    },
+    {
+     "role": "body",
+     "order": 49,
+     "text": "$5.99"
+    },
+    {
+     "role": "body",
+     "order": 50,
+     "text": "/ 14 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 51,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 52,
+     "text": "Household Essentials",
+     "href": "/home/products/category/household-essentials-218"
+    },
+    {
+     "role": "cta",
+     "order": 53,
+     "text": "Foaming Dish Soap Lemon Yuzu Scent",
+     "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083"
+    },
+    {
+     "role": "body",
+     "order": 54,
+     "text": "$4.99"
+    },
+    {
+     "role": "body",
+     "order": 55,
+     "text": "/ 17 Fl Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 56,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 57,
+     "text": "Beef, Pork & Lamb",
+     "href": "/home/products/category/beef-pork-lamb-125"
+    },
+    {
+     "role": "cta",
+     "order": 58,
+     "text": "Just Like Your Grandma's Stuffing Chicken Sausage",
+     "href": "/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852"
+    },
+    {
+     "role": "body",
+     "order": 59,
+     "text": "$4.99"
+    },
+    {
+     "role": "body",
+     "order": 60,
+     "text": "/ 12 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 61,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 62,
+     "text": "Juices & More",
+     "href": "/home/products/category/juices-more-185"
+    },
+    {
+     "role": "cta",
+     "order": 63,
+     "text": "Sparkling Apple Cider",
+     "href": "/home/products/pdp/sparkling-apple-cider-012493"
+    },
+    {
+     "role": "body",
+     "order": 64,
+     "text": "$3.49"
+    },
+    {
+     "role": "body",
+     "order": 65,
+     "text": "/ 25.4 Fl Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 66,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 67,
+     "text": "Beef, Pork & Lamb",
+     "href": "/home/products/category/beef-pork-lamb-125"
+    },
+    {
+     "role": "cta",
+     "order": 68,
+     "text": "Uncured Pastrami",
+     "href": "/home/products/pdp/uncured-pastrami-086861"
+    },
+    {
+     "role": "body",
+     "order": 69,
+     "text": "$6.99"
+    },
+    {
+     "role": "body",
+     "order": 70,
+     "text": "/ 8 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 71,
+     "text": "add to list"
+    },
+    {
+     "role": "cta",
+     "order": 72,
+     "text": "Dip/Spread",
+     "href": "/home/products/category/dipspread-71"
+    },
+    {
+     "role": "cta",
+     "order": 73,
+     "text": "Avocado's Number Guacamole",
+     "href": "/home/products/pdp/avocados-number-guacamole-065355"
+    },
+    {
+     "role": "body",
+     "order": 74,
+     "text": "$4.99"
+    },
+    {
+     "role": "body",
+     "order": 75,
+     "text": "/ 16 Oz"
+    },
+    {
+     "role": "eyebrow",
+     "order": 76,
+     "text": "add to list"
+    },
+    {
+     "role": "body",
+     "order": 77,
+     "text": "Next page"
+    },
+    {
+     "role": "body",
+     "order": 78,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 79,
+     "text": "2"
+    }
+   ],
+   "imgCount": 16,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "BUTTON.carousel__arrow",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "LI.carousel__slide",
+     "count": 15,
+     "unit": {
+      "headings": 1,
+      "ctas": 2,
+      "imgs": 2,
+      "textRuns": 5
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

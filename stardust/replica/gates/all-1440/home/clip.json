@@ -1,0 +1,187 @@
+{
+ "url": "https://main--6accc8a9--aemcoder.aem.page/",
+ "at": "2026-12-16T22:50:28.492Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 11,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 34,
+  "offPage": 109,
+  "textNodes": 242,
+  "controls": 151,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 8,
+   "clipper": "div.post-description",
+   "path": "li.carousel-slide.carousel-slide-clone > article.post > div.post-description > p",
+   "text": "on the one hand, we understand the argument of “if it ain’t ",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 6,
+   "clipper": "div.carousel-list",
+   "path": "div.product-info > div.product-category-text > p > a",
+   "text": "dip/spread",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 6,
+   "clipper": "a",
+   "path": "div.product-info > div.product-category-text > p > a",
+   "text": "dip/spread",
+   "cutMin": 0,
+   "cutMax": 8
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel-list",
+   "path": "ul.carousel-track > li.carousel-slide.carousel-slide-clone > article.post > a.post-link",
+   "text": "dark & milk chocolate peanut butter & salted fudge cups",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel-list",
+   "path": "li.carousel-slide.carousel-slide-clone > section.product > div.product-img > a.product-img-link",
+   "text": "",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel-list",
+   "path": "div.product-info > div.product-price > p > strong.product-price-value",
+   "text": "$4.99",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel-list",
+   "path": "div.product-info > div.product-price > p > span.product-price-unit",
+   "text": "/16 oz",
+   "cutMin": 0,
+   "cutMax": 36
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel-list",
+   "path": "section.product > div.product-info > div.product-btn-wrap > button.btn.btn-rounded",
+   "text": "add to list",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel-list",
+   "path": "section.product > div.product-info > div.product-btn-wrap > button.btn.btn-rounded",
+   "text": "add to list",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.recipe-desc",
+   "path": "a.recipe-link.recipe-tan-blue > div.recipe-footer > div.recipe-desc > p",
+   "text": "a sweetened blend of black currant, apple, and lemon juices,",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.carousel-list",
+   "path": "article.post > a.post-link > div.post-title > h3#dark--milk-chocolate-peanut-butter--salted-fudge-cups",
+   "text": "dark & milk chocolate peanut butter & salted fudge cups",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.carousel-list",
+   "path": "article.post > a.post-link > div.post-title > h3#holiday-joe-joes",
+   "text": "holiday joe-joe's",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.carousel-list",
+   "path": "article.post > a.post-link > div.post-title > h3#organic-pomegranate-twist-drink-mixer",
+   "text": "organic pomegranate twist drink mixer",
+   "cutMin": 487,
+   "cutMax": 487
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.recipe-desc",
+   "path": "div.recipe-footer > div.recipe-desc > p > strong",
+   "text": "trader joe's winter wassail",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "li",
+   "path": "div.recipe-footer > div.recipe-complexity > ul > li",
+   "text": "time 20 mins - 25 mins",
+   "cutMin": 25,
+   "cutMax": 25
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 8,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 26,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 33,
+   "offPage": 120,
+   "textNodes": 279,
+   "controls": 139,
+   "total": 8
+  }
+ }
+}

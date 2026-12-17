@@ -1,0 +1,320 @@
+{
+  "provenance": {
+    "writtenBy": "stardust:qa/qa",
+    "stardustVersion": "1.0.0",
+    "writtenAt": "2026-12-16T21:13:26.899Z",
+    "againstInput": "https://main--6accc8a9--aemcoder.aem.live"
+  },
+  "base": "https://main--6accc8a9--aemcoder.aem.live",
+  "checksRun": [
+    "metadata",
+    "browse",
+    "perf",
+    "ai-readability",
+    "chrome"
+  ],
+  "inventory": {
+    "pages": 1,
+    "sitemapEntries": 1
+  },
+  "durationSeconds": 130,
+  "summary": {
+    "error": 17,
+    "warn": 6,
+    "info": 4,
+    "allowlisted": 0,
+    "byCheck": {
+      "metadata": 2,
+      "browse": 4,
+      "perf": 2,
+      "ai-readability": 1,
+      "chrome": 18
+    }
+  },
+  "findings": [
+    {
+      "check": "a11y",
+      "id": "axe-label-content-name-mismatch",
+      "severity": "error",
+      "path": "/",
+      "message": "Elements must have their visible text as part of their accessible name (serious) — 1 page(s) affected",
+      "evidence": {
+        "rule": "label-content-name-mismatch",
+        "pages": [
+          "/"
+        ],
+        "sampleTargets": [
+          ".recipe-tan-white",
+          ".recipe-tan-blue",
+          ".recipe-tan"
+        ],
+        "nodesOnFirstPage": 3
+      }
+    },
+    {
+      "check": "ai-readability",
+      "id": "ai-readability-poor",
+      "severity": "error",
+      "path": "/",
+      "message": "checker score 58% (served 1552 / rendered 2656 words) — rendered DOM carries 1104 words the document does not; top: header 48, footer 42, product-carousel 18, whats-new 4",
+      "evidence": {
+        "strict": {
+          "score": 58,
+          "served": 1552,
+          "rendered": 2656,
+          "missing": 1104
+        },
+        "landmarksCounted": {
+          "score": 55,
+          "served": 1552,
+          "rendered": 2826,
+          "missing": 1274
+        },
+        "code": {
+          "score": 58,
+          "served": 1552,
+          "rendered": 2656,
+          "fragmentWords": 0,
+          "excludedWords": 0,
+          "allowedWords": 0
+        },
+        "fragments": [],
+        "servedGap": {
+          "main": 22,
+          "chrome": 90,
+          "renderedMain": 2775
+        },
+        "topBlocks": [
+          {
+            "block": "header",
+            "servedGap": 48,
+            "words": 101,
+            "sample": "My Store: Portland Stores Careers Announcements Logo Search Shopping List Listen Food"
+          },
+          {
+            "block": "footer",
+            "servedGap": 42,
+            "words": 84,
+            "sample": "Listen Food Beverages Flowers Plants Guides Subscribe Appetizers Sides Breakfast Lunch Shares"
+          },
+          {
+            "block": "product-carousel",
+            "servedGap": 18,
+            "words": 222,
+            "sample": "Previous page list"
+          },
+          {
+            "block": "whats-new",
+            "servedGap": 4,
+            "words": 1950,
+            "sample": "Previous page 5"
+          }
+        ]
+      }
+    },
+    {
+      "check": "chrome",
+      "id": "panel-content",
+      "severity": "error",
+      "path": "/",
+      "message": "panel-content@360 My Store: Portland [click] — the source panel has an input, the build none"
+    },
+    {
+      "check": "chrome",
+      "id": "keyboard",
+      "severity": "error",
+      "path": "/",
+      "message": "keyboard@360 My Store: Portland [key] — Tab moves into the panel on the source, not on the build"
+    },
+    {
+      "check": "chrome",
+      "id": "control-missing",
+      "severity": "error",
+      "path": "/",
+      "message": "control-missing@360 My Store: Portland > Search — the source search control opens on click; the build has no control named \"Search\" or of family search"
+    },
+    {
+      "check": "chrome",
+      "id": "keyboard",
+      "severity": "error",
+      "path": "/",
+      "message": "keyboard@360 Click to open menu > Read it! [key] — opens on Enter on the source (3 links); navigates to /home/ff on the build"
+    },
+    {
+      "check": "chrome",
+      "id": "panel-content",
+      "severity": "error",
+      "path": "/",
+      "message": "panel-content@1440 My Store: Portland [click] — the source panel has an input, the build none"
+    },
+    {
+      "check": "chrome",
+      "id": "keyboard",
+      "severity": "error",
+      "path": "/",
+      "message": "keyboard@1440 My Store: Portland [key] — Tab moves into the panel on the source, not on the build"
+    },
+    {
+      "check": "chrome",
+      "id": "control-missing",
+      "severity": "error",
+      "path": "/",
+      "message": "control-missing@1440 My Store: Portland > Search — the source search control opens on click; the build has no control named \"Search\" or of family search"
+    },
+    {
+      "check": "chrome",
+      "id": "control-missing",
+      "severity": "error",
+      "path": "/",
+      "message": "control-missing@1440 My Store: Portland > Close — the source menu control opens on hover; the build has no control named \"Close\""
+    },
+    {
+      "check": "chrome",
+      "id": "state-missing",
+      "severity": "error",
+      "path": "/",
+      "message": "state-missing@1440 Click to open menu > Read it! [click] — opens on click on the source (13 links); navigates to /home/ff on the build"
+    },
+    {
+      "check": "chrome",
+      "id": "keyboard",
+      "severity": "error",
+      "path": "/",
+      "message": "keyboard@1440 Click to open menu > Read it! [key] — opens on Enter on the source (13 links); navigates to /home/ff on the build"
+    },
+    {
+      "check": "chrome",
+      "id": "panel-visual",
+      "severity": "error",
+      "path": "/",
+      "message": "panel-visual@360 My Store: Portland [click] — open-state crop differs by 68.0% (bar 2%; source 360×40, build 360×120; texture 15% thick)"
+    },
+    {
+      "check": "chrome",
+      "id": "panel-visual",
+      "severity": "error",
+      "path": "/",
+      "message": "panel-visual@360 Click to open menu [click] — open-state crop differs by 22.8% (bar 2%; source 310×767, build 360×762; texture 45% thick)"
+    },
+    {
+      "check": "chrome",
+      "id": "panel-visual",
+      "severity": "error",
+      "path": "/",
+      "message": "panel-visual@1440 My Store: Portland [click] — open-state crop differs by 84.7% (bar 2%; source 1440×40, build 674×120; texture 15% thick)"
+    },
+    {
+      "check": "chrome",
+      "id": "panel-visual",
+      "severity": "error",
+      "path": "/",
+      "message": "panel-visual@1440 Click to open menu [click] — open-state crop differs by 60.9% (bar 2%; source 987×596, build 1440×808; texture 82% thick)"
+    },
+    {
+      "check": "metadata",
+      "id": "noindex-on-live",
+      "severity": "error",
+      "path": "/",
+      "message": "page is noindex on the live host (x-robots-tag header)"
+    },
+    {
+      "check": "chrome",
+      "id": "link-href",
+      "severity": "warn",
+      "path": "/",
+      "message": "link-href@360 search [submit] — submits to /home on the source, /home/search?q={q} on the build"
+    },
+    {
+      "check": "chrome",
+      "id": "budget-truncated",
+      "severity": "warn",
+      "path": "/",
+      "message": "budget-truncated@360 (source) — the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+    },
+    {
+      "check": "chrome",
+      "id": "link-href",
+      "severity": "warn",
+      "path": "/",
+      "message": "link-href@1440 search [submit] — submits to /home on the source, /home/search?q={q} on the build"
+    },
+    {
+      "check": "chrome",
+      "id": "budget-truncated",
+      "severity": "warn",
+      "path": "/",
+      "message": "budget-truncated@1440 (source) — the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+    },
+    {
+      "check": "metadata",
+      "id": "missing-og-type",
+      "severity": "warn",
+      "path": "/",
+      "message": "page has no og:type"
+    },
+    {
+      "check": "perf",
+      "id": "transfer-over-budget",
+      "severity": "warn",
+      "path": "/",
+      "message": "transfer weight 2075KB exceeds 800KB budget (template: n/a)",
+      "evidence": {
+        "kb": 2075,
+        "jsKb": 44
+      }
+    },
+    {
+      "check": "a11y",
+      "id": "axe-image-redundant-alt",
+      "severity": "info",
+      "path": "/",
+      "message": "Alternative text of images should not be repeated as text (minor) — 1 page(s) affected",
+      "evidence": {
+        "rule": "image-redundant-alt",
+        "pages": [
+          "/"
+        ],
+        "sampleTargets": [
+          "img[src$=\"podcast.svg\"]",
+          "img[src$=\"youtube.svg\"]",
+          "img[src$=\"instagram.svg\"]"
+        ],
+        "nodesOnFirstPage": 4
+      }
+    },
+    {
+      "check": "perf",
+      "id": "measurement",
+      "severity": "info",
+      "path": "/",
+      "message": "transfer 2075KB (js 44KB), LCP 180ms, CLS 0.002",
+      "evidence": {
+        "kb": 2075,
+        "jsKb": 44,
+        "lcp": 180,
+        "cls": 0.002,
+        "template": null
+      }
+    },
+    {
+      "check": "visual",
+      "id": "baseline-created",
+      "severity": "info",
+      "path": "/",
+      "message": "[desktop] no baseline existed — current screenshot saved as baseline",
+      "evidence": {
+        "file": "stardust/qa/f-optimize/baselines/index.desktop.png"
+      }
+    },
+    {
+      "check": "visual",
+      "id": "baseline-created",
+      "severity": "info",
+      "path": "/",
+      "message": "[mobile] no baseline existed — current screenshot saved as baseline",
+      "evidence": {
+        "file": "stardust/qa/f-optimize/baselines/index.mobile.png"
+      }
+    }
+  ]
+}

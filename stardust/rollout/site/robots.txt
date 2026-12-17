@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://main--6accc8a9--aemcoder.aem.live/sitemap.xml

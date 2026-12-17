@@ -1,0 +1,387 @@
+{
+  "a": "stardust/replica/gates/wide-2560/home/origin.png",
+  "b": "stardust/replica/gates/wide-2560/home/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 5924,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 227992,
+  "pct": 1.5,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/home/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.2
+    },
+    {
+      "y0": 5500,
+      "y1": 5924,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 1.5,
+    "differingPixels": 227992,
+    "compared": {
+      "width": 2560,
+      "height": 5924,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 12.7,
+        "unaligned": 12.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.5,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 5500,
+        "y1": 5924,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 1.52,
+      "steps": 1,
+      "totalShift": 1
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--6accc8a9--aemcoder.aem.page/",
+    "key": {
+      "v": 3,
+      "build": "https://main--6accc8a9--aemcoder.aem.page/",
+      "source": "https://www.traderjoes.com/home",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "b09335920d93c873",
+      "reference": "236142f4a8775fc9",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "ed25876b36bbc403",
+      "instruments": "5014c7b0f991df80",
+      "page content": "2ee91e9833a7a98a",
+      "shared code": "f58c4d652a757310",
+      "block announcements": "a3324cee12740772",
+      "block hero": "8cd58960130f2751",
+      "block more-articles": "f7c817b24379eacd",
+      "block podcast": "75671c19cc7e7683",
+      "block product-carousel": "5ca37696a1910c04",
+      "block read-it-eat": "4c4ba344be12c3f6",
+      "block recipes": "430f3b01eba35ec3",
+      "block whats-new": "88f55611a36e2dcf"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 11,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 70,
+          "offPage": 73,
+          "textNodes": 242,
+          "controls": 151,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 14,
+            "clipper": "div.carousel-list",
+            "path": "div.product-info > div.product-category-text > p > a",
+            "text": "juices & more",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 14,
+            "clipper": "a",
+            "path": "div.product-info > div.product-category-text > p > a",
+            "text": "juices & more",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 8,
+            "clipper": "div.post-description",
+            "path": "li.carousel-slide.carousel-slide-clone > article.post > div.post-description > p",
+            "text": "on the one hand, we understand the argument of “if it ain’t ",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 7,
+            "clipper": "div.carousel-list",
+            "path": "ul.carousel-track > li.carousel-slide.carousel-slide-clone > section.product > a.product-img",
+            "text": "",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 7,
+            "clipper": "div.carousel-list",
+            "path": "div.product-info > div.product-price > p > strong",
+            "text": "$3.49",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 7,
+            "clipper": "div.carousel-list",
+            "path": "section.product > div.product-info > div.product-price > p",
+            "text": "/25.4 fl oz",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 7,
+            "clipper": "div.carousel-list",
+            "path": "section.product > div.product-info > div.product-btn-wrap > button.btn.btn-rounded",
+            "text": "add to list",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 7,
+            "clipper": "div.carousel-list",
+            "path": "section.product > div.product-info > div.product-btn-wrap > button.btn.btn-rounded",
+            "text": "add to list",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.carousel-list",
+            "path": "ul.carousel-track > li.carousel-slide.carousel-slide-clone > article.post > a.post-link",
+            "text": "dark & milk chocolate peanut butter & salted fudge cups",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.recipe-desc",
+            "path": "a.recipe-link.recipe-tan-blue > div.recipe-footer > div.recipe-desc > p",
+            "text": "a sweetened blend of black currant, apple, and lemon juices,",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "article.post > a.post-link > div.post-title > h3#dark--milk-chocolate-peanut-butter--salted-fudge-cups",
+            "text": "dark & milk chocolate peanut butter & salted fudge cups",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "article.post > a.post-link > div.post-title > h3#holiday-joe-joes",
+            "text": "holiday joe-joe's",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "article.post > a.post-link > div.post-title > h3#organic-pomegranate-twist-drink-mixer",
+            "text": "organic pomegranate twist drink mixer",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.recipe-desc",
+            "path": "div.recipe-footer > div.recipe-desc > p > strong",
+            "text": "trader joe's winter wassail",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "li",
+            "path": "div.recipe-footer > div.recipe-complexity > ul > li",
+            "text": "time 20 mins - 25 mins",
+            "cutMin": 25,
+            "cutMax": 25
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-16T20:43:25.972Z"
+  }
+}

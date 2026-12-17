@@ -1,0 +1,566 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-16T18:17:22.348Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://www.traderjoes.com/home"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/home": {
+   "url": "https://www.traderjoes.com/home",
+   "status": 200,
+   "host": "www.traderjoes.com",
+   "title": "Home | Trader Joe's",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://traderjoes.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.traderjoes.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": "https://traderjoes.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.traderjoes.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 15
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "push"
+    ],
+    "adobeDataLayer": [
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ],
+    "CQ": [
+     "CoreComponents"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite",
+    "google_tag_manager"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "slick-track",
+     "cards": 11,
+     "sameSite": 11,
+     "hasDate": false
+    },
+    {
+     "cls": "MoreRecipes_list__20bf3",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": true
+    },
+    {
+     "cls": "slick-track",
+     "cards": 15,
+     "sameSite": 15,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 16207,
+   "domAddedAfterLoad": 101,
+   "hosts": {
+    "www.traderjoes.com": 77,
+    "use.typekit.net": 7,
+    "p.typekit.net": 3,
+    "assets.adobedtm.com": 3,
+    "www.googletagmanager.com": 2,
+    "dpm.demdex.net": 2,
+    "traderjoes.demdex.net": 1,
+    "cm.everesttech.net": 1,
+    "www.google-analytics.com": 3,
+    "static.klaviyo.com": 19,
+    "static-tracking.klaviyo.com": 4,
+    "fast.a.klaviyo.com": 1,
+    "insidetjs.libsynpro.com": 1,
+    "rss.libsyn.com": 1,
+    "alphaapi.brandify.com": 1,
+    "static-forms.klaviyo.com": 1
+   },
+   "thirdPartyHosts": [
+    "use.typekit.net",
+    "p.typekit.net",
+    "assets.adobedtm.com",
+    "www.googletagmanager.com",
+    "dpm.demdex.net",
+    "traderjoes.demdex.net",
+    "cm.everesttech.net",
+    "www.google-analytics.com",
+    "static.klaviyo.com",
+    "static-tracking.klaviyo.com",
+    "fast.a.klaviyo.com",
+    "insidetjs.libsynpro.com",
+    "rss.libsyn.com",
+    "alphaapi.brandify.com",
+    "static-forms.klaviyo.com"
+   ],
+   "scripts": [
+    "https://www.traderjoes.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js",
+    "https://www.traderjoes.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-base.lc-cda34350b38910289f985f4d3c79afcc-lc.min.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react.lc-8ab1bee22c0cbd5cf45ef199d4ea150a-lc.min.js",
+    "https://assets.adobedtm.com/6e431df7a05d/5db4ef24a88a/launch-d59077aff956.min.js",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-PK37XV6",
+    "https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement_Module_ActivityMap.min.js",
+    "https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-2HMPBJHQ41&cx=c&gtm=4e6cf0",
+    "https://www.google-analytics.com/analytics.js",
+    "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=YyBHyr",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/34.dc1ccc05.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/132.b2b72bec.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/91.f56d159a.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/53.e4bf9c0e.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/87.587456b5.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/49.76269e87.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/81.11a44afb.chunk.js",
+    "https://static.klaviyo.com/onsite/js/runtime.11f722077106d.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/event_adapter.0d429ea74df0e.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/vendors~in_app_forms~signup_forms.b7c0bc7f31ca6.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/vendors~in_app_forms~signup_forms~onsite-triggering-v2~telemetry~~client_identity~onsite-personalization.6fa5ced814782.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/vendors~in_app_forms~signup_forms~atlas~product_recommendations~reviews.40bfedaf34038.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/vendors~atlas~reviews~telemetry~static~in_app_forms~signup_forms~fender_analytics~post_identification_sync~web_personalization~~client_identity~server_side_cookies",
+    "https://static.klaviyo.com/onsite/js/signup_forms.a84ebadc26d4f.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/sharedUtils.55ac5bf48cb03.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms.576465e31f0b2.js?cb=2",
+    "https://static-tracking.klaviyo.com/onsite/js/telemetry.88988bde99978.js?cb=2",
+    "https://static-tracking.klaviyo.com/onsite/js/post_identification_sync.060724981540b.js?cb=2",
+    "https://static-tracking.klaviyo.com/onsite/js/static.9ccd7583a0f34.js?cb=2",
+    "https://static-tracking.klaviyo.com/onsite/js/fender_analytics.7879768d3c0f7.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/vendors~Render~ClientStore~~~onsite-back-in-stock.7f4f70ae133ea.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/8293.f6468d5a634d4.js?cb=2",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/121.2a8851ed.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/61.52ddb35f.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/20.814fab79.chunk.js",
+    "https://static.klaviyo.com/onsite/js/vendors~Render~~ClientStore.98c6fe210357a.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/default~Render~ClientStore~~onsite-back-in-stock.1d64fed3696b5.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/ClientStore.b233fc4a69a2e.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/default~Render~back-in-stock-dynamic-button-handler~ClientStore~.fefbcd9e43f82.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/default~Render~~ClientStore.1d99fa3a7fb72.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/default~in_app_forms~onsite-triggering-v2.acd6eba25b78d.js?cb=2",
+    "https://static.klaviyo.com/onsite/js/onsite-triggering-v2.6035a4fe8e8e4.js?cb=2",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/23.b554dc47.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/101.7d2aa8e1.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/99.c079d5cd.chunk.js",
+    "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/js/122.0ce04dfd.chunk.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.traderjoes.com",
+     "path": "/content/trjo/us/en.model.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.traderjoes.com/content/trjo/us/en.model.json"
+    },
+    {
+     "method": "GET",
+     "host": "www.traderjoes.com",
+     "path": "/home.model.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.traderjoes.com/home.model.json"
+    },
+    {
+     "method": "POST",
+     "host": "www.traderjoes.com",
+     "path": "/api/graphql",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.traderjoes.com/api/graphql"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET dpm.demdex.net/id",
+    "POST www.google-analytics.com/g/collect",
+    "POST www.google-analytics.com/j/collect",
+    "GET fast.a.klaviyo.com/custom-fonts/api/v1/company-fonts/onsite",
+    "GET insidetjs.libsynpro.com/rss",
+    "GET rss.libsyn.com/shows/120710/destinations/704103.xml",
+    "POST alphaapi.brandify.com/rest/locatorsearch",
+    "GET static-forms.klaviyo.com/forms/api/v7/YyBHyr/full-forms"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-2HMPBJHQ41&gtm=45je6cf0v9121346349za20ozb830460603zd830460603xf1&_p=1797445042946&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=608277204.1797445043&frm=0&ngs=1",
+     "body": ""
+    },
+    {
+     "url": "https://alphaapi.brandify.com/rest/locatorsearch",
+     "body": "{\"request\":{\"appkey\":\"8BC3433A-60FC-11E3-991D-B2EE0C70A832\",\"formdata\":{\"geoip\":true,\"dataview\":\"store_default\",\"limit\":1,\"geolocs\":{\"geoloc\":[{\"addressline\":\"\",\"country\":\"US\",\"latitude\":\"\",\"longitude\":\"\"}]},\"searchradius\":\"500\",\"where\":{\"warehouse\":{\"distinctfrom\":\"1\"}}},\"geoip\":1}}"
+    },
+    {
+     "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=2117624773&t=pageview&_s=1&dl=https%3A%2F%2Fwww.traderjoes.com%2Fhome&ul=en-us&dt=Home%20%7C%20Trader%20Joe%27s&sr=1440x900&vp=1440x900&_u=YADA",
+     "body": ""
+    },
+    {
+     "url": "https://www.traderjoes.com/api/graphql",
+     "body": "{\"operationName\":\"SearchProducts\",\"variables\":{\"arr\":[\"084787\",\"085091\",\"084839\",\"084783\",\"084975\"]},\"query\":\"query SearchProducts($arr: [String]) {\\n  products(filter: {sku: {in: $arr}}) {\\n    items {\\n      sku\\n      published\\n      item_title\\n      primary_image\\n      primary_image_meta {\\n        url\\n        metadata\\n        __typename\\n      }\\n      item_story_marketing\\n      first_p"
+    },
+    {
+     "url": "https://www.traderjoes.com/api/graphql",
+     "body": "{\"operationName\":\"SearchProducts\",\"variables\":{\"storeCode\":\"TJ\",\"arr\":[\"084788\",\"084083\",\"084852\",\"012493\",\"086861\",\"065355\"]},\"query\":\"query SearchProducts($arr: [String], $storeCode: String = \\\"TJ\\\") {\\n  products(filter: {sku: {in: $arr}, store_code: {eq: $storeCode}}, pageSize: 125) {\\n    items {\\n      sku\\n      published\\n      availability\\n      item_title\\n      category_hierarchy {\\n  "
+    },
+    {
+     "url": "https://www.traderjoes.com/api/graphql",
+     "body": "{\"operationName\":\"SearchProducts\",\"variables\":{\"storeCode\":\"146\",\"arr\":[\"084788\",\"084083\",\"084852\",\"012493\",\"086861\",\"065355\"]},\"query\":\"query SearchProducts($arr: [String], $storeCode: String = \\\"146\\\") {\\n  products(filter: {sku: {in: $arr}, store_code: {eq: $storeCode}}, pageSize: 125) {\\n    items {\\n      sku\\n      published\\n      availability\\n      item_title\\n      category_hierarchy {\\n"
+    }
+   ],
+   "textAtLoad": 8,
+   "mainEmptyAtLoad": true
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-fast-a-klaviyo-com",
+   "class": "A",
+   "feature": "unknown third-party host fast.a.klaviyo.com",
+   "hint": "inspect",
+   "evidence": [
+    "fast.a.klaviyo.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-insidetjs-libsynpro-com",
+   "class": "A",
+   "feature": "unknown third-party host insidetjs.libsynpro.com",
+   "hint": "inspect",
+   "evidence": [
+    "insidetjs.libsynpro.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-rss-libsyn-com",
+   "class": "A",
+   "feature": "unknown third-party host rss.libsyn.com",
+   "hint": "inspect",
+   "evidence": [
+    "rss.libsyn.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-alphaapi-brandify-com",
+   "class": "A",
+   "feature": "unknown third-party host alphaapi.brandify.com",
+   "hint": "inspect",
+   "evidence": [
+    "alphaapi.brandify.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-static-forms-klaviyo-com",
+   "class": "A",
+   "feature": "unknown third-party host static-forms.klaviyo.com",
+   "hint": "inspect",
+   "evidence": [
+    "static-forms.klaviyo.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "a-first-party-api-post-api-graphql",
+   "class": "A",
+   "feature": "first-party API POST /api/graphql",
+   "api": {
+    "method": "POST",
+    "path": "/api/graphql"
+   },
+   "hint": "api",
+   "evidence": [
+    "POST /api/graphql → 200"
+   ],
+   "pages": [
+    "/home"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 1
+   }
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-adobedatalayer",
+   "class": "A",
+   "feature": "CMS / app settings object adobeDataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-cq",
+   "class": "A",
+   "feature": "CMS / app settings object CQ",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "cr-main-empty-at-load-filled-after-client-rendered-page",
+   "class": "CR",
+   "feature": "main empty at load, filled after (client-rendered page)",
+   "hint": "client-rendered-page",
+   "evidence": [
+    "text at load 8 → settled 16207"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "d-first-party-data-file-get-content-trjo-us-en-model-json",
+   "class": "D",
+   "feature": "first-party data file GET /content/trjo/us/en.model.json",
+   "api": {
+    "method": "GET",
+    "path": "/content/trjo/us/en.model.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /content/trjo/us/en.model.json → 200"
+   ],
+   "pages": [
+    "/home"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 1
+   }
+  },
+  {
+   "id": "d-first-party-data-file-get-home-model-json",
+   "class": "D",
+   "feature": "first-party data file GET /home.model.json",
+   "api": {
+    "method": "GET",
+    "path": "/home.model.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /home.model.json → 200"
+   ],
+   "pages": [
+    "/home"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 1
+   }
+  },
+  {
+   "id": "l-listing-candidate-slick-track-11-cards",
+   "class": "L",
+   "feature": "listing candidate slick-track (11 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "l-listing-candidate-morerecipes-list-20bf3-3-cards",
+   "class": "L",
+   "feature": "listing candidate MoreRecipes_list__20bf3 (3 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "l-listing-candidate-slick-track-15-cards",
+   "class": "L",
+   "feature": "listing candidate slick-track (15 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "t-tag-manager-adobe-launch",
+   "class": "T",
+   "feature": "tag manager: Adobe Launch",
+   "role": "tag manager: Adobe Launch",
+   "hint": "tags",
+   "evidence": [
+    "assets.adobedtm.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "t-analytics-adobe-analytics-experience-cloud-id",
+   "class": "T",
+   "feature": "analytics: Adobe Analytics / Experience Cloud ID",
+   "role": "analytics: Adobe Analytics / Experience Cloud ID",
+   "hint": "tags",
+   "evidence": [
+    "dpm.demdex.net",
+    "traderjoes.demdex.net"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "cm.everesttech.net"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "role": "analytics: Google Analytics / Ads",
+   "hint": "tags",
+   "evidence": [
+    "www.google-analytics.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-klaviyo-com",
+   "class": "T",
+   "feature": "unknown third-party host static.klaviyo.com",
+   "hint": "inspect",
+   "evidence": [
+    "static.klaviyo.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-tracking-klaviyo-com",
+   "class": "T",
+   "feature": "unknown third-party host static-tracking.klaviyo.com",
+   "hint": "inspect",
+   "evidence": [
+    "static-tracking.klaviyo.com"
+   ],
+   "pages": [
+    "/home"
+   ]
+  },
+  {
+   "id": "x-commerce-signals-cart-false-prices-15",
+   "class": "X",
+   "feature": "commerce signals (cart: false, prices: 15)",
+   "hint": "decided-out",
+   "evidence": [],
+   "pages": [
+    "/home"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 1,
+  "of": 1,
+  "endpoints": {
+   "GET www.traderjoes.com/content/trjo/us/en.model.json": 1,
+   "POST www.google-analytics.com/j/collect": 1,
+   "GET www.traderjoes.com/home.model.json": 1,
+   "GET fast.a.klaviyo.com/custom-fonts/api/v1/company-fonts/onsite": 1,
+   "GET static-forms.klaviyo.com/forms/api/v7/YyBHyr/full-forms": 1,
+   "POST www.traderjoes.com/api/graphql": 1,
+   "POST alphaapi.brandify.com/rest/locatorsearch": 1,
+   "GET insidetjs.libsynpro.com/rss": 1,
+   "GET rss.libsyn.com/shows/{n}/destinations/704103.xml": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 0,
+  "triggerPages": {}
+ }
+}

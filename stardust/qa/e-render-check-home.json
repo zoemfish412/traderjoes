@@ -1,0 +1,46 @@
+{
+ "360": {
+  "appear": true,
+  "sections": 8,
+  "blocks": [
+   "hero:loaded",
+   "whats-new:loaded",
+   "podcast:loaded",
+   "recipes:loaded",
+   "more-articles:loaded",
+   "read-it-eat:loaded",
+   "announcements:loaded",
+   "product-carousel:loaded"
+  ],
+  "imgs": 76,
+  "broken": [],
+  "alertVisible": true,
+  "header": true,
+  "footer": 1,
+  "dismissedOnClick": true,
+  "pageerrors": [],
+  "failedRequests": []
+ },
+ "1440": {
+  "appear": true,
+  "sections": 8,
+  "blocks": [
+   "hero:loaded",
+   "whats-new:loaded",
+   "podcast:loaded",
+   "recipes:loaded",
+   "more-articles:loaded",
+   "read-it-eat:loaded",
+   "announcements:loaded",
+   "product-carousel:loaded"
+  ],
+  "imgs": 71,
+  "broken": [],
+  "alertVisible": true,
+  "header": true,
+  "footer": 1,
+  "dismissedOnClick": true,
+  "pageerrors": [],
+  "failedRequests": []
+ }
+}

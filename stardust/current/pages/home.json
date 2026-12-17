@@ -1,0 +1,1144 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-16T18:16:12.984Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "home",
+  "url": "https://www.traderjoes.com/home",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-16T18:16:12.984Z",
+  "finalUrl": "https://www.traderjoes.com/home",
+  "title": "Home | Trader Joe's",
+  "description": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h4",
+      "text": "We use cookies on our website to improve the customer experience."
+    },
+    {
+      "tag": "h2",
+      "text": "The Fearless Flyer Has Landed!"
+    },
+    {
+      "tag": "h1",
+      "text": "Welcome to Trader Joe's!"
+    },
+    {
+      "tag": "h2",
+      "text": "What's New?"
+    },
+    {
+      "tag": "h3",
+      "text": "Uncured Calabrese Salami and Fresh Mozzarella Swirls"
+    },
+    {
+      "tag": "h2",
+      "text": "Podcast"
+    },
+    {
+      "tag": "h3",
+      "text": "Holiday Wines for Sipping and Gifting"
+    },
+    {
+      "tag": "h2",
+      "text": "Believe-Eat-Or-Not Recipes"
+    },
+    {
+      "tag": "h3",
+      "text": "Salted Dark Chocolate Pots de Crême"
+    },
+    {
+      "tag": "h3",
+      "text": "Here We Come A-Wassailing"
+    },
+    {
+      "tag": "h3",
+      "text": "Parmesan Tapenade Arancini"
+    },
+    {
+      "tag": "h2",
+      "text": "And There's More..."
+    },
+    {
+      "tag": "h3",
+      "text": "Deck the Halls with So Much Good Stuff"
+    },
+    {
+      "tag": "h3",
+      "text": "Hot Cocoa Hedgehog Mountain"
+    },
+    {
+      "tag": "h3",
+      "text": "Bark Park"
+    },
+    {
+      "tag": "h2",
+      "text": "Read It & Eat"
+    },
+    {
+      "tag": "h3",
+      "text": "Are You Cereal Right Now?"
+    },
+    {
+      "tag": "h3",
+      "text": "Lemon & Thyme Triple Berry Pie"
+    },
+    {
+      "tag": "h2",
+      "text": "In Case You Missed It!"
+    },
+    {
+      "tag": "h3",
+      "text": "Syracuse, NY—Now Open!"
+    },
+    {
+      "tag": "h3",
+      "text": "Riverbank, CA—Now Open!"
+    },
+    {
+      "tag": "h3",
+      "text": "Joliet, IL—Now Open!"
+    },
+    {
+      "tag": "h2",
+      "text": "So, What Else Is New?"
+    },
+    {
+      "tag": "h2",
+      "text": "Cranberry & Caramel Tarte"
+    },
+    {
+      "tag": "h2",
+      "text": "Foaming Dish Soap Lemon Yuzu Scent"
+    },
+    {
+      "tag": "h2",
+      "text": "Just Like Your Grandma's Stuffing Chicken Sausage"
+    },
+    {
+      "tag": "h2",
+      "text": "The Fearless Flyer"
+    },
+    {
+      "tag": "h2",
+      "text": "The Podcast"
+    },
+    {
+      "tag": "h2",
+      "text": "Recipes"
+    },
+    {
+      "tag": "h3",
+      "text": "Products"
+    },
+    {
+      "tag": "h3",
+      "text": "Discover"
+    },
+    {
+      "tag": "h3",
+      "text": "Recipes"
+    },
+    {
+      "tag": "h3",
+      "text": "Who We Are"
+    }
+  ],
+  "body": [
+    "The Trader Joe’s Fearless Flyer Holiday Guide is stuffed like a stocking with values!",
+    "The season of holiday gatherings is upon us, and if there’s one thing we know for sure, it’s that your guests are going to show up hungry. That’s where the charcuterie board comes in—its goal, tempering hungry hordes of humans until dinner is served. Some of us simply don’t have willpower or crafty capacity to create salami roses or cheese swans. That’s where Trader Joe’s Calabrese & Mozzarella Swirls come in to save to day! Aside from its obviously charming “swirl” design, this spiral shaped antipasto boasts some additional charms. For example, the Mozzarella cheese here is fresh and creamy, and rolled in spicy, uncured Calabrese salami for a rich, flavorful bite. These Swirls make a striking and tasty addition to any charcuterie board—pair them with Garlic & Jalapeño Olives, Cornichons, and slices of toasted Organic French Baguette for a show stopping spread your friends will boast about. Whether you’re entertaining a crowd, or simply craving a quick cheese and charcuterie, our Calabrese & Mozzarella Swirls deliver a quintessentially handy (and hand-held), no-cracker-required nibble that is sure to please.",
+    "A pot de crème, translated from French, means “pot of cream.” In our “pots,” we’re serving up a decadent, dark chocolate custard that is gently baked to yield an ultra-smooth and lusciously creamy texture. And to top it off (literally), each pot gets a generous sprinkle of Trader Joe’s Portuguese Flor de Sal—the key ingredient that adds depth and balance to every bite. For your next dinner party, serve each guest their own pot de crème—and leave the ceramic Portuguese Flor de Sal crock on the table so they can sprinkle these delicate flakes over every bite!",
+    "A sweetened blend of black currant, apple, and lemon juices, with cinnamon, clove, nutmeg, cardamom, ginger, and orange peel, Trader Joe's Winter Wassail is a fruit punch whose flavors and aromas evoke the holidays. You can serve it chilled, over ice with bourbon; or warmed, in a big mug, with a cinnamon stick garnish. It's also a merry mulling mixer with red wine, simmered on the stovetop and served steaming...",
+    "These Arancini are impressively easy to assemble, thanks to the clever use of Trader Joe's Frozen Brown Rice and TJ’s Parmesan Tapenade (plus an egg) to make the flavorful filling. Consider this air-fried appetizer for your next game night, cocktail party, or whenever you’re in need of a fun, midday snack! This recipe was a runner-up in the 2026 Store Recipe Contest and was created by the Crew at Store #132 in Kirkland, WA!",
+    "Deck your halls with TJ’s treasures—Fa la la la la, la la la la! See the savings you can measure—Fa la la la la, la la la la! Whether your “halls” be kitchen cupboards, dining tables, bathroom cabinets, or some other part of your beloved abode, Trader Joe’s has no shortage of stuff with which to deck! Get a preview here, then visit your neighborhood Trader Joe’s today and discover everything we’re offering...",
+    "StoriesHot Cocoa Hedgehog MountainNovember 30, 2026",
+    "StoriesBark ParkNovember 9, 2026",
+    "Are You Cereal Right Now?Have you seen the cereal section at your neighborhood TJ's lately? You’ll find a wide selection of tasty, bowl-worthy grains that will fit almost any mood or eating occasion. We know what you’re thinking: Trader Joe’s, are you cereal right now?! Yes, we are! Sooo cereal. And we think you should be, too...July 28, 2025",
+    "Have you seen the cereal section at your neighborhood TJ's lately? You’ll find a wide selection of tasty, bowl-worthy grains that will fit almost any mood or eating occasion. We know what you’re thinking: Trader Joe’s, are you cereal right now?! Yes, we are! Sooo cereal. And we think you should be, too...",
+    "Lemon & Thyme Triple Berry PieWe believe pie is an everyday food. The proof is in our freezers, where every day you’ll find boxes of Trader Joe’s Pie Crusts that are awaiting your creative culinary input. And by input, we mean: what are you putting in them? Might we suggest a Lemon & Thyme Triple Berry Pie recipe?July 7, 2025",
+    "We believe pie is an everyday food. The proof is in our freezers, where every day you’ll find boxes of Trader Joe’s Pie Crusts that are awaiting your creative culinary input. And by input, we mean: what are you putting in them? Might we suggest a Lemon & Thyme Triple Berry Pie recipe?",
+    "Store OpeningsSyracuse, NY—Now Open!December 8, 2026",
+    "Store OpeningsRiverbank, CA—Now Open!December 3, 2026",
+    "Store OpeningsJoliet, IL—Now Open!December 3, 2026"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Privacy Policy",
+      "href": "/home/privacy-policy"
+    },
+    {
+      "label": "Got It",
+      "href": null
+    },
+    {
+      "label": "My Store: Portland",
+      "href": "#"
+    },
+    {
+      "label": "Stores",
+      "href": "/home/store-search"
+    },
+    {
+      "label": "About Us",
+      "href": "/home/about-us"
+    },
+    {
+      "label": "Careers",
+      "href": "/home/careers"
+    },
+    {
+      "label": "Announcements",
+      "href": "/home/announcements"
+    },
+    {
+      "label": "SearchSearch",
+      "href": null
+    },
+    {
+      "label": "Shopping List",
+      "href": "/home/shopping-list"
+    },
+    {
+      "label": "Fearless Flyer",
+      "href": "/home/ff"
+    },
+    {
+      "label": "Products",
+      "href": "/home/products"
+    },
+    {
+      "label": "Discover",
+      "href": "/home/discover"
+    },
+    {
+      "label": "Recipes",
+      "href": "/home/recipes"
+    },
+    {
+      "label": "Listen",
+      "href": "/home/podcast"
+    },
+    {
+      "label": "SEE THE PRODUCTS",
+      "href": "/home/ff"
+    },
+    {
+      "label": "Previous page",
+      "href": null
+    },
+    {
+      "label": "Uncured Calabrese Salami and Fresh Mozzarella Swirls",
+      "href": "/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787"
+    },
+    {
+      "label": "Next page",
+      "href": null
+    },
+    {
+      "label": "1",
+      "href": null
+    },
+    {
+      "label": "2",
+      "href": null
+    },
+    {
+      "label": "3",
+      "href": null
+    },
+    {
+      "label": "4",
+      "href": null
+    },
+    {
+      "label": "5",
+      "href": null
+    },
+    {
+      "label": "Past ‘Casts",
+      "href": "/home/podcast"
+    },
+    {
+      "label": "So. Good.Salted Dark Chocolate Pots de CrêmeA pot de crème, translated from French, means “pot of cream.” In our “pots,” we’re serving up a decadent, dark chocolate custard that is gently baked to yield an ultra-smooth and lusciously creamy texture. And to top it off (literally), each pot gets a generous sprinkle of Trader Joe’s Portuguese Flor de Sal—the key ingredient that adds depth and balance to every bite. For your next dinner party, serve each guest their own pot de crème—and leave the ceramic Portuguese Flor de Sal crock on the table so they can sprinkle these delicate flakes over every bite! Serves 6Time 2 h 40 mins",
+      "href": "/home/recipes/salted-pots-de-creme"
+    },
+    {
+      "label": "Yum!Here We Come A-WassailingA sweetened blend of black currant, apple, and lemon juices, with cinnamon, clove, nutmeg, cardamom, ginger, and orange peel, Trader Joe's Winter Wassail is a fruit punch whose flavors and aromas evoke the holidays. You can serve it chilled, over ice with bourbon; or warmed, in a big mug, with a cinnamon stick garnish. It's also a merry mulling mixer with red wine, simmered on the stovetop and served steaming... Serves 1-20Time 10 mins",
+      "href": "/home/recipes/here-we-come-a-wassailing"
+    },
+    {
+      "label": "Delish!Parmesan Tapenade AranciniThese Arancini are impressively easy to assemble, thanks to the clever use of Trader Joe's Frozen Brown Rice and TJ’s Parmesan Tapenade (plus an egg) to make the flavorful filling. Consider this air-fried appetizer for your next game night, cocktail party, or whenever you’re in need of a fun, midday snack! This recipe was a runner-up in the 2026 Store Recipe Contest and was created by the Crew at Store #132 in Kirkland, WA! Serves 7Time 20 mins - 25 mins",
+      "href": "/home/recipes/parmesan-tapenade-arancini"
+    },
+    {
+      "label": "see more recipes",
+      "href": "/home/recipes"
+    },
+    {
+      "label": "Stories",
+      "href": "/home/discover/stories"
+    },
+    {
+      "label": "Deck the Halls with So Much Good Stuff",
+      "href": "/home/discover/stories/holiday-products-2026"
+    },
+    {
+      "label": "Stories",
+      "href": "/home/discover/stories"
+    },
+    {
+      "label": "Hot Cocoa Hedgehog Mountain",
+      "href": "/home/discover/stories/hot-cocoa-hedgehog-mountain"
+    },
+    {
+      "label": "Stories",
+      "href": "/home/discover/stories"
+    },
+    {
+      "label": "Bark Park",
+      "href": "/home/discover/stories/bark-park"
+    },
+    {
+      "label": "DISCOVER MORE",
+      "href": "/home/discover"
+    },
+    {
+      "label": "Are You Cereal Right Now?",
+      "href": "/home/discover/stories/are-you-cereal-right-now"
+    },
+    {
+      "label": "Lemon & Thyme Triple Berry Pie",
+      "href": "/home/discover/guides/lemon-thyme-triple-berry-pie"
+    },
+    {
+      "label": "Guide to... Everything",
+      "href": "/home/discover/guides"
+    },
+    {
+      "label": "Store Openings",
+      "href": null
+    },
+    {
+      "label": "Store Openings",
+      "href": null
+    },
+    {
+      "label": "Store Openings",
+      "href": null
+    },
+    {
+      "label": "Previous page",
+      "href": null
+    },
+    {
+      "label": "Cool Desserts",
+      "href": "/home/products/category/cool-desserts-107"
+    },
+    {
+      "label": "Cranberry & Caramel Tarte",
+      "href": "/home/products/pdp/cranberry-caramel-tarte-084788"
+    },
+    {
+      "label": "add to list",
+      "href": null
+    },
+    {
+      "label": "Household Essentials",
+      "href": "/home/products/category/household-essentials-218"
+    },
+    {
+      "label": "Foaming Dish Soap Lemon Yuzu Scent",
+      "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083"
+    },
+    {
+      "label": "add to list",
+      "href": null
+    },
+    {
+      "label": "Beef, Pork & Lamb",
+      "href": "/home/products/category/beef-pork-lamb-125"
+    },
+    {
+      "label": "Just Like Your Grandma's Stuffing Chicken Sausage",
+      "href": "/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852"
+    },
+    {
+      "label": "add to list",
+      "href": null
+    },
+    {
+      "label": "Next page",
+      "href": null
+    },
+    {
+      "label": "1",
+      "href": null
+    },
+    {
+      "label": "2",
+      "href": null
+    },
+    {
+      "label": "READ IT",
+      "href": "/home/ff"
+    },
+    {
+      "label": "Listen",
+      "href": "/home/podcast"
+    },
+    {
+      "label": "TRY",
+      "href": "/home/recipes"
+    },
+    {
+      "label": "What's New",
+      "href": "/home/products/category?filters=%7B%22areNewProducts%22%3Atrue%7D"
+    },
+    {
+      "label": "Food",
+      "href": "/home/products/category/food-8"
+    },
+    {
+      "label": "Beverages",
+      "href": "/home/products/category/beverages-182"
+    },
+    {
+      "label": "Flowers & Plants",
+      "href": "/home/products/category/flowers-and-plants-203"
+    },
+    {
+      "label": "Everything else",
+      "href": "/home/products/category/everything-else-215"
+    },
+    {
+      "label": "Stories",
+      "href": "/home/discover/stories"
+    },
+    {
+      "label": "Entertaining",
+      "href": "/home/discover/entertaining"
+    },
+    {
+      "label": "Guides",
+      "href": "/home/discover/guides"
+    },
+    {
+      "label": "Subscribe",
+      "href": "/home/subscribe"
+    },
+    {
+      "label": "Appetizers & Sides",
+      "href": "/home/recipes?categories=appetizer&page=1"
+    },
+    {
+      "label": "Beverages",
+      "href": "/home/recipes?page=1&categories=beverages"
+    },
+    {
+      "label": "Breakfast",
+      "href": "/home/recipes?categories=breakfast&page=1"
+    },
+    {
+      "label": "Lunch",
+      "href": "/home/recipes?page=1&categories=lunch"
+    },
+    {
+      "label": "Dinner",
+      "href": "/home/recipes?page=1&categories=dinner"
+    },
+    {
+      "label": "Desserts",
+      "href": "/home/recipes?page=1&categories=desserts"
+    },
+    {
+      "label": "About Us",
+      "href": "/home/about-us"
+    },
+    {
+      "label": "Neighborhood Shares",
+      "href": "/home/neighborhood-shares"
+    },
+    {
+      "label": "Locations By State",
+      "href": "https://locations.traderjoes.com/"
+    },
+    {
+      "label": "FAQs",
+      "href": "/home/FAQ"
+    },
+    {
+      "label": "Gift Card Balance Inquiry",
+      "href": "/home/gift-card-balance-inquiry"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/home/contact-us"
+    },
+    {
+      "label": "Terms of Use",
+      "href": "/home/terms-of-use"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/home/privacy-policy"
+    },
+    {
+      "label": "Accessibility",
+      "href": "/home/accessibility"
+    },
+    {
+      "label": "Transparency in Supply Chains Act",
+      "href": "/home/transparency-in-supply-chains-act"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/home/contact-us"
+    }
+  ],
+  "links": [
+    "https://www.traderjoes.com/home/privacy-policy",
+    "https://www.traderjoes.com/home#",
+    "https://www.traderjoes.com/home/store-search",
+    "https://www.traderjoes.com/home/about-us",
+    "https://www.traderjoes.com/home/careers",
+    "https://www.traderjoes.com/home/announcements",
+    "https://www.traderjoes.com/home",
+    "https://www.traderjoes.com/home/shopping-list",
+    "https://www.traderjoes.com/home/ff",
+    "https://www.traderjoes.com/home/products",
+    "https://www.traderjoes.com/home/discover",
+    "https://www.traderjoes.com/home/recipes",
+    "https://www.traderjoes.com/home/podcast",
+    "https://www.traderjoes.com/home/products/category/products-2?filters=%7B%22areNewProducts%22%3Atrue%7D",
+    "https://www.traderjoes.com/home/products/category/food-8",
+    "https://www.traderjoes.com/home/products/category/bakery-11",
+    "https://www.traderjoes.com/home/products/category/cheese-29",
+    "https://www.traderjoes.com/home/products/category/dairy-and-eggs-44",
+    "https://www.traderjoes.com/home/products/category/dips-sauces-and-dressings-59",
+    "https://www.traderjoes.com/home/products/category/fresh-prepared-foods-80",
+    "https://www.traderjoes.com/home/products/category/from-the-freezer-95",
+    "https://www.traderjoes.com/home/products/category/fresh-fruits-and-veggies-113",
+    "https://www.traderjoes.com/home/products/category/meat-seafood-and-plant-based-122",
+    "https://www.traderjoes.com/home/products/category/for-the-pantry-137",
+    "https://www.traderjoes.com/home/products/category/snacks-and-sweets-167",
+    "https://www.traderjoes.com/home/products/category/beverages-182",
+    "https://www.traderjoes.com/home/products/category/flowers-and-plants-203",
+    "https://www.traderjoes.com/home/products/category/everything-else-215",
+    "https://www.traderjoes.com/home/discover/entertaining",
+    "https://www.traderjoes.com/home/discover/guides",
+    "https://www.traderjoes.com/home/discover/stories",
+    "https://www.traderjoes.com/home/subscribe",
+    "https://www.traderjoes.com/home/recipes?categories=appetizer&page=1",
+    "https://www.traderjoes.com/home/recipes?categories=beverages",
+    "https://www.traderjoes.com/home/recipes?categories=breakfast&page=1",
+    "https://www.traderjoes.com/home/recipes?page=1&categories=lunch",
+    "https://www.traderjoes.com/home/recipes?page=1&categories=dinner",
+    "https://www.traderjoes.com/home/recipes?page=1&categories=desserts",
+    "https://www.traderjoes.com/home/neighborhood-shares",
+    "https://www.traderjoes.com/home/contact-us",
+    "https://www.traderjoes.com/home/products/pdp/dark-milk-chocolate-peanut-butter-salted-fudge-cups-084975",
+    "https://www.traderjoes.com/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787",
+    "https://www.traderjoes.com/home/products/pdp/holiday-joe-joes-085091",
+    "https://www.traderjoes.com/home/products/pdp/organic-pomegranate-twist-drink-mixer-084839",
+    "https://www.traderjoes.com/home/products/pdp/chocolat-glace-frozen-dessert-084783",
+    "https://www.traderjoes.com/home/recipes/salted-pots-de-creme",
+    "https://www.traderjoes.com/home/recipes/here-we-come-a-wassailing",
+    "https://www.traderjoes.com/home/recipes/parmesan-tapenade-arancini",
+    "https://www.traderjoes.com/home/discover/stories/holiday-products-2026",
+    "https://www.traderjoes.com/home/discover/stories/hot-cocoa-hedgehog-mountain",
+    "https://www.traderjoes.com/home/discover/stories/bark-park",
+    "https://www.traderjoes.com/home/discover/stories/are-you-cereal-right-now",
+    "https://www.traderjoes.com/home/discover/guides/lemon-thyme-triple-berry-pie",
+    "https://www.traderjoes.com/home/products/pdp/sparkling-apple-cider-012493",
+    "https://www.traderjoes.com/home/products/category/juices-more-185",
+    "https://www.traderjoes.com/home/products/pdp/uncured-pastrami-086861",
+    "https://www.traderjoes.com/home/products/category/beef-pork-lamb-125",
+    "https://www.traderjoes.com/home/products/pdp/avocados-number-guacamole-065355",
+    "https://www.traderjoes.com/home/products/category/dipspread-71",
+    "https://www.traderjoes.com/home/products/pdp/cranberry-caramel-tarte-084788",
+    "https://www.traderjoes.com/home/products/category/cool-desserts-107",
+    "https://www.traderjoes.com/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083",
+    "https://www.traderjoes.com/home/products/category/household-essentials-218",
+    "https://www.traderjoes.com/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852",
+    "https://www.traderjoes.com/home/products/category?filters=%7B%22areNewProducts%22%3Atrue%7D",
+    "https://www.traderjoes.com/home/recipes?page=1&categories=beverages",
+    "https://locations.traderjoes.com/",
+    "https://www.traderjoes.com/home/FAQ",
+    "https://www.traderjoes.com/home/gift-card-balance-inquiry",
+    "https://www.youtube.com/traderjoes",
+    "https://www.instagram.com/traderjoes/",
+    "https://www.pinterest.com/traderjoes/_created/",
+    "https://www.traderjoes.com/home/terms-of-use",
+    "https://www.traderjoes.com/home/accessibility",
+    "https://www.traderjoes.com/home/transparency-in-supply-chains-act"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/logo.svg",
+        "alt": "Trader Joe's Logo",
+        "w": 210,
+        "h": 23
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/bookmark-nav/bookmarknav-ff.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 192,
+        "h": 192
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/bookmark-nav/bookmarknav-products.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 192,
+        "h": 192
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/bookmark-nav/bookmarknav-discover.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 192,
+        "h": 192
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/bookmark-nav/bookmarknav-recipes.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 192,
+        "h": 192
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/bookmark-nav/bookmarknav-listen.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 192,
+        "h": 192
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/79108-mushroom-tartelettes-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Mini Mushroom Tartelettes; shown on white board, arranged randomly and topped wth chipped chives and parsley",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/more-bell.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "What's New?",
+        "w": 384,
+        "h": 384
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/84975-dark-milk-PB-fudge-cups-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/84787-calabrese-mozzarella-swirls-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/85091-holiday-joe-joes-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/84839-org-pom-twist-mixer-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/84975-dark-milk-PB-fudge-cups-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/84787-calabrese-mozzarella-swirls-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/85091-holiday-joe-joes-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/84839-org-pom-twist-mixer-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/84975-dark-milk-PB-fudge-cups-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/image-podcast.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Holiday Wines for Sipping and Gifting image",
+        "w": 1041,
+        "h": 672
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/more-pitcher.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 384,
+        "h": 384
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/74632-portuguese-flor-de-sal-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Portuguese Flor de Sal used in “Salted Pots de Crème” recipe; on white wood surface, small glass pots with Pots de Crème, wooden mini sporks, broken chocolate and salt",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/55354-winter-wassail-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Winter Wassail Punch; in a punch bowl, surrounded by festive glasses filled with punch, cranberries and rosemary garnishes",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/context-images/93756-brown-rice-pdp.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's frozen Brown Rice shown in recipe for Parmesan Tapenade Arancini; served in a metal platter in a bed of Caro Sugo Pasta Sauce; with finely shredded Parmesan and basil leaves garnish",
+        "w": 1370,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/more-book.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 384,
+        "h": 384
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/editorial-main-images/holiday-products/2025-deck-the-halls_main-image.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "the storefront of Trader Joe's #104 in Cerritos, California pictured at night with a dark, star-filled sky; large palm tree is in the middle of the image; store exterior is decorated with wreaths and other holiday greenery",
+        "w": 972,
+        "h": 626
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/editorial-main-images/hot-cocoa-hedgehog-mountain/hot-cocoa-hedgehog-mtn_main-image.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "Illustrated “Hot Cocoa Hedgehog Mountain” scene featuring black-and-white hedgehogs in red pointed hats climbing a curved brown ridge, three carrying green-handled pickaxes. Snow-covered peaks rise beneath a pastel blue, yellow, peach, and pink sky. A Trader Joe’s Hot Cocoa Hedgehog package sits near the summit. A partially cropped directional sign stands at right, and a red Trader Joe’s logo fills the lower-right corner.",
+        "w": 972,
+        "h": 626
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/editorial-main-images/bark-park/Bark-Park_main-image-v3.jpg/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe’s “Bark Park!” graphic showing colorful dark chocolate bark packages on a picnic table against a purple illustrated background.",
+        "w": 972,
+        "h": 626
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/duotones/side-images/blue-candy-cane-side.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 700,
+        "h": 500
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/duotones/side-images/mushroom-side.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "onion",
+        "w": 700,
+        "h": 500
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m301/12493.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Sparkling Apple Cider",
+        "w": 255,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20801/86861.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Sliced Uncured Pastrami",
+        "w": 648,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20404/65355.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Avocado's Number Guacamole",
+        "w": 571,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20604/84788.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Cranberry & Caramel Tarte",
+        "w": 870,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m501/84083.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Foaming Dish Soap",
+        "w": 422,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20801/84852.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Just Like Your Grandma's Stuffing Chicken Sausage",
+        "w": 1104,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m301/12493.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Sparkling Apple Cider",
+        "w": 255,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20801/86861.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Sliced Uncured Pastrami",
+        "w": 648,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20404/65355.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Avocado's Number Guacamole",
+        "w": 571,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20604/84788.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Cranberry & Caramel Tarte",
+        "w": 870,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m501/84083.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Foaming Dish Soap",
+        "w": 422,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20801/84852.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Just Like Your Grandma's Stuffing Chicken Sausage",
+        "w": 1104,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m301/12493.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Sparkling Apple Cider",
+        "w": 255,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20801/86861.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Sliced Uncured Pastrami",
+        "w": 648,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/products/m20404/65355.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Trader Joe's Avocado's Number Guacamole",
+        "w": 571,
+        "h": 918
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/Picture-Content-Left.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 227,
+        "h": 326
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/ff/dont-use/FF@2x.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "Illustration: Fearless Flyer tips hat - read the latest Fearless Flyer!",
+        "w": 147,
+        "h": 267
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/footer-hedgehog.png/jcr:content/renditions/webp-1280.webp",
+        "alt": "",
+        "w": 1620,
+        "h": 664
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/logo.svg",
+        "alt": "Trader Joe's Logo",
+        "w": 210,
+        "h": 23
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/icons/podcast.svg",
+        "alt": "Podcasts",
+        "w": 32,
+        "h": 32
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/icons/youtube.svg",
+        "alt": "YouTube",
+        "w": 32,
+        "h": 32
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/icons/instagram.svg",
+        "alt": "Instagram",
+        "w": 32,
+        "h": 32
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/icons/pinterest.svg",
+        "alt": "Pinterest",
+        "w": 32,
+        "h": 32
+      },
+      {
+        "src": "https://www.traderjoes.com/content/dam/trjo/pictures/logo.svg",
+        "alt": "Trader Joe's Logo",
+        "w": 210,
+        "h": 23
+      }
+    ],
+    "allImgCount": 66,
+    "cssBackgrounds": [
+      "https://www.traderjoes.com/content/dam/trjo/context-images/79108-mushroom-tartelettes-pdp.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/media/bgBannerFullContent.dd65cdf4.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASAAAAADCAYAAAAzzNKsAAAAAXNSR0IArs4c6QAABLpJREFUSA3tVruOHUUQraruuXP3wZoAA5KRnCMhEZFiclL8CcT+hPsXpJCagBwCzIcg25FlAVqt1/uYR1dxTs/27vW1TYQcuaW73VNVXXXqVE3N6oNfHn84dKbrbCpXy6Zz41FXycrYd3O6vNYl60rWuVA/lAibkuUs62JabXTOU1oN03QJQW+LH9hEnjtP3mnRKkM4nT2CfiIFVKt6luyuZZpgNFC3uxiTshI57Un013G7JRZ16cqGZ8ZI+AX8xth7dMUVeMymzLuU++ROW4MP2k5X9/vUdSVSan765E5/ZqU0my6pFrd92iTzc+5tuSdoM+KMGkjfumnK48ITYyvizVfPzTfjl2TjCAzdvOTa/HVrr7k3Dpq87azFlBVlU+X9JudOmaE4ja9tHc81LjC1/CP3lRPqfCr1vIuH9S0+VX5ox0U+dF5qQW4Zz8BByzNpQenADPJcbrz6t/HapLmsX7FjL1I22NKDzY47c0RoJV5iJT4+19Jv8Vn2cuoG1alf2qL5oG07U7/d903OveXofUotL8rz6ianQE+VmGfyyPjUv21FKngDbzjatWNvTOi5xhk5ahi2e3ibK/Y5/bDXd/OgHXNvdaUdUCZdDShczkNZ6se4LvNMPddubSir/Y8a87y9GlbKeI88pIvXa6YPfn38pUrK4uiTNNfhwDMvRtJ9dflUxdZ81hC8feU4ihzXZ7UiJntQ3NWwVWgAsT5LUU4cd8WhMzW0QlLxAxU9lIAEPYlSKe2rTxW+uAOCAmnMEnoKek4s3RSU8TimuKOcYUn2UdU7SH0Nq32VwKsHn9DRZ7XDbAAzRVQGyC7Q8y9h8NI1rc38CDY9MF7gQh0chhEBQLAHrorFjsziCPGIeYS3AdNspi+EwCxKgRCAbbcqdvETBGY1CBybHpjYkYtnJHsJ6d/gNIFTiMF3AfYUPRAnxCzhjA1EKs9kjjPmQA4c2ZoGaqAHcNwjaMfRGbBEpWqu4Hg2j7/E/DSQB/goRVMB0aAtVtiPiInjmJjVrUSN5V1I6pHyBPUgxpoozuBZZE2+6INyTA7An5W7YrRgEneAx48AUCw9g6QQ2uCPveIjewl4D/GXrycdnamUgRwxxmsLd1GPQ4yCvco7UuQ1lLbuwPjCxJ/XuiE+mgHTDK0K9vBty+QVU5EtPxMfYCNhI6iFCzhjzzAuDmPlB7KKg71qrBv8IC/Qg33Ji/oGpNqid6DBh0drHa5keAQyUI6GGVF3YJVLMDoSI+oelctrY5KAmW92m/VBj2XWiOptfnBxBKYz5gp8XjHDGJH2QC6KLBdJ8G1EjrzHvrQol0vetYZ4NxcCKeN9NYwf/PvAWOAaqflhfYeFOGyl6uroA+A7wTCp7x1tdxf7WdyRJvm8LhL8g3nwSt/UYZKdA/AL1P96oFFelTz8x1LZbG7sNpu3gnmDj5t7i/LNTfeGi+9FOwxsNnZPvrbbn39sB2f7tvron1p0Wh1cfBLHZ3P8+PSnEbVy/Aw/cl35/v63P299MOU75y7Pfvj2Lj8erEurhd7b/J4eyR+8t11b/e7hQ/v5/v363y7s39WqeL746rN0+jzv9o88efpkfrT5pjXxdh7vCt/7OP8jA/8CTz8Uk4aO+04AAAAASUVORK5CYII="
+    ],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--blue": "#007bff",
+    "--indigo": "#6610f2",
+    "--purple": "#6f42c1",
+    "--pink": "#e83e8c",
+    "--red": "#dc3545",
+    "--orange": "#fd7e14",
+    "--yellow": "#ffc107",
+    "--green": "#28a745",
+    "--teal": "#20c997",
+    "--cyan": "#17a2b8",
+    "--white": "#fff",
+    "--gray": "#6c757d",
+    "--gray-dark": "#343a40",
+    "--primary": "#007bff",
+    "--secondary": "#6c757d",
+    "--success": "#28a745",
+    "--info": "#17a2b8",
+    "--warning": "#ffc107",
+    "--danger": "#dc3545",
+    "--light": "#f8f9fa",
+    "--dark": "#343a40",
+    "--breakpoint-xs": "0",
+    "--breakpoint-sm": "576px",
+    "--breakpoint-md": "768px",
+    "--breakpoint-lg": "992px",
+    "--breakpoint-xl": "1200px",
+    "--font-family-sans-serif": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",\"Liberation Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+    "--font-family-monospace": "SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 32,
+    "mainTextLen": 16066,
+    "realImageCount": 52,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 5925
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.traderjoes.com",
+        "path": "/content/trjo/us/en.model.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 375,
+        "hits": 1,
+        "example": "https://www.traderjoes.com/content/trjo/us/en.model.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 15,
+        "hits": 1,
+        "example": "https://www.google-analytics.com/j/collect",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.traderjoes.com",
+        "path": "/home.model.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 10968,
+        "hits": 2,
+        "example": "https://www.traderjoes.com/home.model.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "fast.a.klaviyo.com",
+        "path": "/custom-fonts/api/v1/company-fonts/onsite",
+        "query": [
+          "company_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 490,
+        "hits": 1,
+        "example": "https://fast.a.klaviyo.com/custom-fonts/api/v1/company-fonts/onsite",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "static-forms.klaviyo.com",
+        "path": "/forms/api/v7/YyBHyr/full-forms",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 4068,
+        "hits": 1,
+        "example": "https://static-forms.klaviyo.com/forms/api/v7/YyBHyr/full-forms",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.traderjoes.com",
+        "path": "/api/graphql",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 3250,
+        "hits": 3,
+        "example": "https://www.traderjoes.com/api/graphql",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "alphaapi.brandify.com",
+        "path": "/rest/locatorsearch",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://alphaapi.brandify.com/rest/locatorsearch",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "insidetjs.libsynpro.com",
+        "path": "/rss",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 302,
+        "bytes": 81,
+        "hits": 1,
+        "example": "https://insidetjs.libsynpro.com/rss",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "rss.libsyn.com",
+        "path": "/shows/{n}/destinations/704103.xml",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/rss+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://rss.libsyn.com/shows/120710/destinations/704103.xml",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "static.klaviyo.com",
+        "count": 19
+      },
+      {
+        "host": "static-tracking.klaviyo.com",
+        "count": 4
+      },
+      {
+        "host": "assets.adobedtm.com",
+        "count": 3
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 2
+      },
+      {
+        "host": "www.google-analytics.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "aem-sites"
+    ],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 3,
+      "thirdPartyEndpoints": 6,
+      "thirdPartyScriptHosts": 5,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/home.png",
+  "renderedHtml": "pages/home.html"
+}

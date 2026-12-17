@@ -1,0 +1,164 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-16T19:34:26Z",
+    "stardustVersion": "1.0.0"
+  },
+  "site": {
+    "originUrl": "https://www.traderjoes.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-16T18:16:12.984Z",
+    "pageCap": 1,
+    "totalDiscovered": 1,
+    "crawled": 1
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-16T18:16:47.593Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "home",
+      "url": "https://www.traderjoes.com/home",
+      "title": "Home | Trader Joe's",
+      "type": "landing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-16T18:16:12.984Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-16T19:34:26Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-16T19:34:26Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/home.json",
+      "prototypePath": "stardust/prototypes/home-proposed.html",
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-16T19:35:37Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/home",
+        "outputPath": "home/index.html",
+        "slug": "home",
+        "outputPathDefault": "trailing-slash"
+      }
+    ],
+    "totalAssetsBundled": 81,
+    "bundledAssets": [
+      "fonts/CerebriSans-Bold.woff2",
+      "fonts/CerebriSans-Regular.woff2",
+      "fonts/Kalam-Regular.woff2",
+      "fonts/freight-text-pro-400.woff2",
+      "fonts/freight-text-pro-500.woff2",
+      "fonts/freight-text-pro-500i.woff2",
+      "fonts/freight-text-pro-700.woff2",
+      "home-proposed.css",
+      "home-proposed.js",
+      "img/12493-1280.webp",
+      "img/12493-640.webp",
+      "img/2025-deck-the-halls_main-image-1280.webp",
+      "img/2025-deck-the-halls_main-image-640.webp",
+      "img/55354-winter-wassail-pdp-1280.webp",
+      "img/55354-winter-wassail-pdp-640.webp",
+      "img/65355-1280.webp",
+      "img/65355-640.webp",
+      "img/74632-portuguese-flor-de-sal-pdp-1280.webp",
+      "img/74632-portuguese-flor-de-sal-pdp-640.webp",
+      "img/79108-mushroom-tartelettes-IGvert-1280.jpg",
+      "img/79108-mushroom-tartelettes-IGvert-640.webp",
+      "img/79108-mushroom-tartelettes-pdp-1280.jpg",
+      "img/79108-mushroom-tartelettes-pdp-1280.webp",
+      "img/84083-1280.webp",
+      "img/84083-640.webp",
+      "img/84783-chocolat-glace-pdp-640.webp",
+      "img/84787-calabrese-mozzarella-swirls-pdp-1280.webp",
+      "img/84787-calabrese-mozzarella-swirls-pdp-640.webp",
+      "img/84788-1280.webp",
+      "img/84788-640.webp",
+      "img/84839-org-pom-twist-mixer-pdp-1280.webp",
+      "img/84839-org-pom-twist-mixer-pdp-640.webp",
+      "img/84852-1280.webp",
+      "img/84852-640.webp",
+      "img/84975-dark-milk-PB-fudge-cups-pdp-1280.webp",
+      "img/84975-dark-milk-PB-fudge-cups-pdp-640.webp",
+      "img/85091-holiday-joe-joes-pdp-1280.webp",
+      "img/85091-holiday-joe-joes-pdp-640.webp",
+      "img/86861-1280.webp",
+      "img/86861-640.webp",
+      "img/93756-brown-rice-pdp-1280.webp",
+      "img/93756-brown-rice-pdp-640.webp",
+      "img/Bark-Park_main-image-v3-1280.webp",
+      "img/Bark-Park_main-image-v3-640.webp",
+      "img/HG-flyer-26-1280.webp",
+      "img/Picture-Content-Left-1280.webp",
+      "img/bgBannerFullContent.dd65cdf4.png",
+      "img/blue-candy-cane-side-1280.webp",
+      "img/blue-candy-cane-side-640.webp",
+      "img/bookmarknav-discover-1280.webp",
+      "img/bookmarknav-ff-1280.webp",
+      "img/bookmarknav-listen-1280.webp",
+      "img/bookmarknav-products-1280.webp",
+      "img/bookmarknav-recipes-1280.webp",
+      "img/ff-2x/webp-1280.webp",
+      "img/footer-hedgehog-1280.webp",
+      "img/footer-hedgehog-640.webp",
+      "img/hot-cocoa-hedgehog-mtn_main-image-1280.webp",
+      "img/hot-cocoa-hedgehog-mtn_main-image-640.webp",
+      "img/icon-nametag-1280.webp",
+      "img/image-podcast-1280.webp",
+      "img/image-podcast-640.webp",
+      "img/instagram.svg",
+      "img/left.a2f283a8.svg",
+      "img/logo.svg",
+      "img/meganav-discover-1280.webp",
+      "img/meganav-ff-1280.webp",
+      "img/meganav-listen-1280.webp",
+      "img/meganav-products-1280.webp",
+      "img/meganav-recipes-1280.webp",
+      "img/more-bell-1280.webp",
+      "img/more-book-1280.webp",
+      "img/more-pitcher-1280.webp",
+      "img/mushroom-side-1280.webp",
+      "img/pinterest.svg",
+      "img/podcast.svg",
+      "img/recipe-lines-a.png",
+      "img/recipe-lines-b.png",
+      "img/recipe-tape.png",
+      "img/right.60693b1f.svg",
+      "img/youtube.svg"
+    ],
+    "pages": [
+      {
+        "slug": "home",
+        "file": "stardust/migrated/home/index.html",
+        "assetsBundled": 81
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-16T19:35:37Z",
+      "rendered": [
+        "home"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

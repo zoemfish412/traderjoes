@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.traderjoes.com/home",
+  "width": 360,
+  "at": "2026-12-16T19:22:06.082Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-16T19:22:06.082Z",
+    "height": 7849
+  }
+}

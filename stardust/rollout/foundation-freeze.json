@@ -1,0 +1,38 @@
+{
+  "frozenAt": "2026-12-16T20:49:19.045Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer-hedgehog-1280.webp": "755b6a0aede97851bf4b843aedd6e4d640e7c9e924c65e2371482d6e3ea2deb2",
+    "blocks/footer/footer-hedgehog-640.webp": "bae16f54fb2d88ac5ef955eeb2fde73148931b9288dca8f7829da7665eb41bb6",
+    "blocks/footer/footer.css": "f1fb15bac735187f68aa62bda0c385070258841ff9641caf305eaf394d5ff947",
+    "blocks/footer/footer.js": "f63c794b385c6367f9dde0bec034f71ecbce946f65c79a105e15a8de9c0d8c98",
+    "blocks/header/header.css": "c7771959dae0d61ad63858a328d0ccfaf3d170ebdbc625cc9b5b1c0b1ab21112",
+    "blocks/header/header.js": "edae22af17b8cfdcb8d3decb4adca26bec7c0b451f577ffe1f1b02f335e751ee",
+    "fonts/CerebriSans-Bold.woff2": "f77dc7820aae38000f395709be8d27e655ad4aeb175f25881cd31f7a55b64623",
+    "fonts/CerebriSans-Regular.woff2": "c4d288004de8d81d3997503d46a4e9e56cfbe4db54e72872d905897a1c90f1ca",
+    "fonts/Kalam-Regular.woff2": "7b6c379867bbd08ded77b2fd9806ce7693008bba8a022c75f342ad27d1d98674",
+    "fonts/LICENSING.md": "6e1b59685cbc09696aa3d5be9d6e9ede729a407d4379b27983fcb3d68f16e5d3",
+    "fonts/freight-text-pro-400.woff2": "0216c8dc29523e3ff49d1831d3ca3631eb225f80924b590c890c3b24228c7aba",
+    "fonts/freight-text-pro-500.woff2": "b0565db2b95987438ea75c6a34412ed8e980107774c28fee7e50249a2546b7c7",
+    "fonts/freight-text-pro-500i.woff2": "a54df58a8e0b9bb1cbdaeb9c6be534724b7a6c438d070fbb1d944d08cec99a6f",
+    "fonts/freight-text-pro-700.woff2": "8d0056dcc26b8dce6be00539697962adb12475fbf9cbf7fdcbc7c81b2ae7328d",
+    "head.html": "0baaff0f55e47242b3a393346340033a9ee4d9f407c3c15444808afb7ea4a65b",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/consent-check.js": "5774ca341acde710323fd5246169287236b45f04049b3c97a759bf3e3d6b0a8c",
+    "scripts/consented.js": "8a6e80585bf898985ae3fa0012dc370a19f4e366ca6922d92b80b319bcf281aa",
+    "scripts/martech.js": "283e4ce618d8af26baf34540e94cb5de379801319787dc2a98a4b14e51f7080f",
+    "scripts/scripts.js": "ef3c564eae66673eb7df3e75764b48011838b1904b0774ebfcf1047590a78c13",
+    "styles/fonts.css": "e4b9a04a0fea6eae7a1d1c56d9dbb608404e7a1db62679d736fcd5a2d3038e49",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "9c4c8d7c013c2b4194e41ef9a100f31e28604613b38089a8b3550e60b9aeda96",
+    "styles/tokens.css": "21804e45d611517aa42a801fe9bcbb3de0f9d0ed85994e48b7256941dec7963f"
+  }
+}

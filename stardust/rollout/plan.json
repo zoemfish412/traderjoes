@@ -1,0 +1,59 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-16T19:36:09.049Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-16T19:36:09.049Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "home"
+  ],
+  "steps": [
+    {
+      "slug": "home",
+      "path": "/home",
+      "templateId": "home",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero"
+        },
+        {
+          "id": "whats-new",
+          "edsBlockName": "whats-new"
+        },
+        {
+          "id": "podcast",
+          "edsBlockName": "podcast"
+        },
+        {
+          "id": "recipes",
+          "edsBlockName": "recipes"
+        },
+        {
+          "id": "more-articles",
+          "edsBlockName": "more-articles"
+        },
+        {
+          "id": "read-it-eat",
+          "edsBlockName": "read-it-eat"
+        },
+        {
+          "id": "announcements",
+          "edsBlockName": "announcements"
+        },
+        {
+          "id": "product-carousel",
+          "edsBlockName": "product-carousel"
+        }
+      ],
+      "reuse": []
+    }
+  ]
+}

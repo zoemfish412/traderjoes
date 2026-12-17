@@ -1,0 +1,33 @@
+[live-session] waiting to pace live navigations to main--6accc8a9--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 886 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.traderjoes.com/home (live side from the live snapshot stardust/replica/gates/home-360/live-snapshot.json, frozen 2026-12-16T19:21:58.656Z — no live navigation)
+  build: https://main--6accc8a9--aemcoder.aem.page/
+
+■ header: 10 delta(s) — 2 paired of 2/6 texts, 5/5 icons
+  region live:  header#header.header — outermost <header>, box 0,0 360×82; selector #header
+  region build: header.header-wrapper — outermost <header>, box 0,0 360×82; selector body > header
+  REGION STYLE position fixed → static (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+  EXTRA        "We use cookies on our website to improve"  build <h4> "We use cookies on our website to improve the cus" has no live source
+  EXTRA        "By continuing to enjoy our site, you are"  build <p> "By continuing to enjoy our site, you are agreein" has no live source
+  EXTRA        "Privacy Policy"  build <a> "Privacy Policy" has no live source
+  EXTRA        "Got It"  build <p> "Got It" has no live source
+  MISSING      "Search"  live hidden text "Search" on <span> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  ICON         icon #0: signature "viewBox=0 0 12 17 paths=1" → "tj-store.svg"
+  ICON         "Click to open menu"  icon #1 near "Click to open menu": signature "viewBox=0 0 26 20 paths=1" → "tj-burger.svg"
+  ICON         "SearchSearch"  icon #3 near "SearchSearch": signature "viewBox=0 0 27 28 paths=1" → "tj-search.svg"
+  ICON         "Shopping List"  icon #4 near "Shopping List": signature "viewBox=0 0 23 27 paths=1" → "tj-list.svg"
+
+■ footer: 9 delta(s) — 17 paired of 17/17 texts, 6/5 icons
+  region live:  footer.footer — outermost <footer>, box 0,6855 360×993; selector #spa-root > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,6855 360×993; selector body > footer
+  MISSING      "YouTube, open in a new tab"  live aria-label "YouTube, open in a new tab" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  MISSING      "Instagram, open in a new tab"  live aria-label "Instagram, open in a new tab" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  MISSING      "Pinterest, open in a new tab"  live aria-label "Pinterest, open in a new tab" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  ICONS        6 live vs 5 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+  ICON         icon #0: Δw -368px (400→32); Δh -132px (164→32); signature "webp-640.webp" → "podcast.svg"
+  ICON         icon #1: Δw -178px (210→32); Δh +9px (23→32); signature "logo.svg" → "youtube.svg"
+  ICON         "Podcasts"  icon #2 near "Podcasts": signature "podcast.svg" → "instagram.svg"
+  ICON         "YouTube, open in a new tab"  icon #3 near "YouTube, open in a new tab": signature "youtube.svg" → "pinterest.svg"
+  ICON         "Instagram, open in a new tab"  icon #4 near "Instagram, open in a new tab": Δw +178px (32→210); Δh -9px (32→23); signature "instagram.svg" → "tj-logo.svg"
+
+✗ 19 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

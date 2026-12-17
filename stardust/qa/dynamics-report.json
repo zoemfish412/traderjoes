@@ -1,0 +1,191 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-16T22:52:44.777Z",
+  "origin": "https://main--6accc8a9--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "main filled client-side (React/Next hydration of AEM model)",
+   "id": "cr-main-empty-at-load",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "8 × main [data-block-status=\"loaded\"] (min 8)",
+   "thirdParty": "",
+   "ms": 2796,
+   "environmentLimit": null
+  },
+  {
+   "feature": "main filled client-side (React/Next hydration of AEM model)",
+   "id": "cr-main-empty-at-load",
+   "class": "CR",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 1 page(s)",
+   "thirdParty": "",
+   "ms": 1913,
+   "environmentLimit": null
+  },
+  {
+   "feature": "AEM content model JSON (/home.model.json, /content/trjo/us/en.model.json)",
+   "id": "d-model-json",
+   "class": "D",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "23 × main h2 (min 20)",
+   "thirdParty": "",
+   "ms": 1939,
+   "environmentLimit": null
+  },
+  {
+   "feature": "product data API (POST /api/graphql) feeding product cards",
+   "id": "a-first-party-api-graphql",
+   "class": "A",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "6 × .product-carousel .carousel-slide:not(.carousel-slide-clone) (min 6)",
+   "thirdParty": "",
+   "ms": 1921,
+   "environmentLimit": null
+  },
+  {
+   "feature": "\"What's New\" / \"Featured\" carousels",
+   "id": "l-slick-track-11-15",
+   "class": "L",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "11 × .whats-new .carousel-slide (min 11)",
+   "thirdParty": "",
+   "ms": 1924,
+   "environmentLimit": null
+  },
+  {
+   "feature": "\"What's New\" / \"Featured\" carousels",
+   "id": "l-slick-track-11-15",
+   "class": "L",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "15 × .product-carousel .carousel-slide (min 15)",
+   "thirdParty": "",
+   "ms": 1948,
+   "environmentLimit": null
+  },
+  {
+   "feature": "recipe cards (3)",
+   "id": "l-morerecipes-list",
+   "class": "L",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "3 × .recipes article.recipe (min 3)",
+   "thirdParty": "",
+   "ms": 1957,
+   "environmentLimit": null
+  },
+  {
+   "feature": "analytics data layers (dataLayer, adobeDataLayer) + AEM CQ globals",
+   "id": "a-settings",
+   "class": "A",
+   "status": "done",
+   "type": "consent-gate",
+   "pass": true,
+   "detail": "no request to 4 gated host pattern(s) before consent",
+   "thirdParty": "",
+   "ms": 5933,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Adobe Launch + Adobe Analytics / ECID (demdex) + everesttech",
+   "id": "t-adobe-launch",
+   "class": "T",
+   "status": "scaffolded-awaiting-owner",
+   "type": "consent-gate",
+   "pass": true,
+   "detail": "no request to 4 gated host pattern(s) before consent",
+   "thirdParty": "",
+   "ms": 5979,
+   "environmentLimit": null
+  },
+  {
+   "feature": "GTM GTM-PK37XV6 + GA (UA-15671700, G-2HMPBJHQ41)",
+   "id": "t-google-tag-manager",
+   "class": "T",
+   "status": "scaffolded-awaiting-owner",
+   "type": "consent-gate",
+   "pass": true,
+   "detail": "no request to 3 gated host pattern(s) before consent",
+   "thirdParty": "",
+   "ms": 5915,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Klaviyo (static, static-tracking, static-forms, fast.a)",
+   "id": "t-klaviyo",
+   "class": "T",
+   "status": "scaffolded-awaiting-owner",
+   "type": "consent-gate",
+   "pass": true,
+   "detail": "no request to 1 gated host pattern(s) before consent",
+   "thirdParty": "",
+   "ms": 5918,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Inside Trader Joe's podcast feed (rss.libsyn.com, insidetjs.libsynpro.com)",
+   "id": "a-libsyn",
+   "class": "A",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × .podcast .podcast-episode (min 1)",
+   "thirdParty": "",
+   "ms": 1900,
+   "environmentLimit": null
+  },
+  {
+   "feature": "store locator (alphaapi.brandify.com) behind the header store control",
+   "id": "a-brandify",
+   "class": "A",
+   "status": "interim",
+   "type": "click-dialog",
+   "pass": true,
+   "detail": "dialog 674px · heading \"Suggested Stores\" · 0 fields · Escape closes: true",
+   "thirdParty": "",
+   "ms": 3982,
+   "environmentLimit": null
+  },
+  {
+   "feature": "prices on product cards (no cart)",
+   "id": "x-commerce-signals",
+   "class": "X",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "15 × .product-carousel .product-price (min 15)",
+   "thirdParty": "",
+   "ms": 1917,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (2 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6086,
+   "environmentLimit": null
+  }
+ ]
+}

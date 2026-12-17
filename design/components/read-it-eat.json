@@ -1,0 +1,71 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "read-it-eat",
+  "title": "Read it eat",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "header",
+      "selector": ".section-header",
+      "description": "Section title with the double rule; optional icon (desktop only)"
+    },
+    {
+      "part": "title",
+      "selector": ".section-title",
+      "description": "Authored h2, sans 17px bold"
+    },
+    {
+      "part": "item",
+      "selector": ".editorial-item",
+      "description": "Numbered story: title link, description, date",
+      "repeats": true
+    },
+    {
+      "part": "actions",
+      "selector": ".editorial-button",
+      "description": "CTA"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true,
+      "description": "h2 section title"
+    },
+    {
+      "name": "stories",
+      "type": "list",
+      "part": "item",
+      "of": [
+        {
+          "name": "title",
+          "type": "link",
+          "part": "item",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "part": "item"
+        },
+        {
+          "name": "date",
+          "type": "text",
+          "part": "item"
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "actions",
+      "description": "Bold link (primary button)"
+    }
+  ]
+}

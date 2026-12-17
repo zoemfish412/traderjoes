@@ -1,0 +1,19 @@
+[live-session] waiting to pace live navigations to main--6accc8a9--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.traderjoes.com/home (live side from the live snapshot stardust/replica/gates/home-360/live-snapshot.json, frozen 2026-12-16T19:21:58.656Z — no live navigation)
+  build: https://main--6accc8a9--aemcoder.aem.page/
+
+■ header: 4 delta(s) — 2 paired of 2/2 texts, 5/5 icons
+  region live:  header#header.header — outermost <header>, box 0,0 360×82; selector #header
+  region build: header.header-wrapper — outermost <header>, box 0,0 360×82; selector body > header
+  ICON         icon #0: signature "viewBox=0 0 12 17 paths=1" → "tj-store.svg"
+  ICON         "Click to open menu"  icon #1 near "Click to open menu": signature "viewBox=0 0 26 20 paths=1" → "tj-burger.svg"
+  ICON         "SearchSearch"  icon #3 near "SearchSearch": signature "viewBox=0 0 27 28 paths=1" → "tj-search.svg"
+  ICON         "Shopping List"  icon #4 near "Shopping List": signature "viewBox=0 0 23 27 paths=1" → "tj-list.svg"
+
+■ footer: 1 delta(s) — 17 paired of 17/17 texts, 6/6 icons
+  region live:  footer.footer — outermost <footer>, box 0,6855 360×993; selector #spa-root > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,6855 360×993; selector body > footer
+  ICON         icon #1: signature "logo.svg" → "tj-logo.svg"
+
+✗ 5 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

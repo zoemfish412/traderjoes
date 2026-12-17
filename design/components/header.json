@@ -1,0 +1,38 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "anatomy": [
+    { "part": "top-bar", "selector": ".site-header-top", "description": "Cream utility bar: store selector and utility links (section style utility)" },
+    { "part": "store", "selector": ".store", "description": "My Store link; opens the store panel" },
+    { "part": "utility-links", "selector": ".subnav-wrap", "description": "Utility link list, hidden below 848px" },
+    { "part": "panel", "selector": ".site-header-panel", "description": "Burger, logo and actions row" },
+    { "part": "burger", "selector": ".burger", "description": "Generated toggle for the mega navigation" },
+    { "part": "logo", "selector": ".site-header-logo-col", "description": "Brand link (section style brand); logo image from /icons/tj-logo.svg" },
+    { "part": "actions", "selector": ".site-header-actions", "description": "Search and Shopping List (section style tools)" },
+    { "part": "bookmarks", "selector": ".bookmark-nav", "description": "Bookmark ribbon nav, from 1366px (section style bookmarks)" },
+    { "part": "mega-nav", "selector": ".mega-nav", "description": "Burger panel: Fearless Flyer column and the menu list (section style menu)" },
+    { "part": "fearless-flyer", "selector": ".fearless-flyer", "description": "Flyer title link, icon, front-page image and Read it! button" },
+    { "part": "menu-column", "selector": ".mega-nav-columns > ul > li", "repeats": true, "description": "One top-level menu item = one desktop column; below 848px a generated .mobile-nav lists the items as plain-text rows with their icon" },
+    { "part": "cookie-notice", "selector": ".cookies-alert", "description": "Fixed bottom notice rendered after <header> until the Got It <button> is clicked; dismissal persisted in localStorage (section style notice)" }
+  ],
+  "properties": [
+    { "name": "store-link", "type": "link", "part": "store", "description": "Paragraph with the My Store link; bold the store name" },
+    { "name": "utility-links", "type": "list", "part": "utility-links", "of": [{ "name": "link", "type": "link", "required": true }] },
+    { "name": "brand-link", "type": "link", "required": true, "part": "logo", "description": "Home link; its text is the logo's accessible name" },
+    { "name": "tools", "type": "list", "part": "actions", "description": "A link whose path contains search becomes the Search <button> (opens the search bar); the other is the Shopping List", "of": [{ "name": "link", "type": "link", "required": true }] },
+    { "name": "bookmarks", "type": "list", "part": "bookmarks", "of": [{ "name": "image", "type": "image" }, { "name": "link", "type": "link", "required": true }] },
+    { "name": "flyer-title", "type": "link", "part": "fearless-flyer", "description": "Heading with the Fearless Flyer link" },
+    { "name": "flyer-icon", "type": "image", "part": "fearless-flyer", "description": "Image whose alt text contains icon" },
+    { "name": "flyer-image", "type": "image", "part": "fearless-flyer" },
+    { "name": "flyer-button", "type": "link", "part": "fearless-flyer", "description": "Bold link; rendered as a <button> (source role) that navigates to the link target" },
+    { "name": "menu", "type": "list", "part": "menu-column", "description": "Nested list: item link, optional icon image, optional sub-list (a sub-list with its own sub-lists renders its items bold)", "of": [{ "name": "link", "type": "link", "required": true }, { "name": "icon", "type": "image" }, { "name": "children", "type": "list", "of": [{ "name": "link", "type": "link", "required": true }] }] },
+    { "name": "notice-title", "type": "text", "part": "cookie-notice" },
+    { "name": "notice-text", "type": "richtext", "part": "cookie-notice" },
+    { "name": "notice-button", "type": "text", "part": "cookie-notice", "description": "Last short paragraph without a link; becomes the dismiss control" }
+  ],
+  "looks": [
+    { "name": "default" }
+  ],
+  "related": { "uses": ["fragment"] }
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-carousel",
+  "title": "Product carousel",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "header",
+      "selector": ".featured-header",
+      "description": "Section title"
+    },
+    {
+      "part": "title",
+      "selector": ".section-title",
+      "description": "Authored h2"
+    },
+    {
+      "part": "carousel",
+      "selector": ".carousel-products",
+      "description": "Slick-style carousel: 3 per page >= 848px, one centred card below; arrows, dots"
+    },
+    {
+      "part": "product",
+      "selector": ".carousel-slide",
+      "description": "Product card: image, category, title, price, add-to-list control",
+      "repeats": true
+    },
+    {
+      "part": "side-image",
+      "selector": ".featured-img",
+      "description": "Side image"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true,
+      "description": "h2 section title"
+    },
+    {
+      "name": "products",
+      "type": "list",
+      "part": "product",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "product"
+        },
+        {
+          "name": "category",
+          "type": "link",
+          "part": "product"
+        },
+        {
+          "name": "title",
+          "type": "link",
+          "part": "product",
+          "required": true,
+          "description": "Heading holding the product link"
+        },
+        {
+          "name": "price",
+          "type": "richtext",
+          "part": "product",
+          "description": "<strong>price</strong>/unit"
+        }
+      ]
+    },
+    {
+      "name": "side-image",
+      "type": "image",
+      "part": "side-image"
+    }
+  ]
+}

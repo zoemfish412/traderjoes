@@ -1,0 +1,18 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "probedAt": "2026-12-16",
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonSkips": "links containing img, links not alone in their <p>, URL-display links (text == href)",
+  "wrapTextNodes": true,
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "trustedTypes": "CSP require-trusted-types-for 'script'; scripts.js registers a 'default' policy (strips srcdoc / scripts in contextual fragments) so innerHTML strings pass",
+  "emptySectionCollapse": true,
+  "autoBlocks": ["fragment (a[href*='/fragments/'])", "widget (a[href*='/widgets/'], stock)"],
+  "delayed": "scripts/consent-check.js (dummy consent, declined by default)",
+  "chrome": "loadHeader/loadFooter in loadLazy; blocks fetch /nav and /footer (metadata nav/footer override)",
+  "fonts": "styles/fonts.css via loadFonts() (eager on desktop >=900px or fonts-loaded session flag; always in loadLazy)"
+}

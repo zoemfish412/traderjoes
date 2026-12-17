@@ -1,0 +1,8 @@
+clip-probe http://localhost:8791/home-proposed.html @ 1440px — docH 5924, 179 text nodes, 112 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×2     in h3.recipe__title  article.recipe > a.recipe__link.recipe--tan-white > span.recipe__header > h3.recipe__title  "salted dark chocolate pots de crême"  cut 9–42px
+  🔴 TEXT CLIPPED           ×2     in span.recipe__desc  a.recipe__link.recipe--tan-white > span.recipe__footer > span.recipe__desc > p  ", translated from french, means “pot of cream.” in our “pots"  cut 3–8px
+  🔴 TEXT CLIPPED           ×1     in span  article.recipe > a.recipe__link.recipe--tan > span.recipe__label > span  "delish!"  cut 2px
+  🔴 TEXT CLIPPED           ×1     in span.recipe__desc  span.recipe__footer > span.recipe__desc > p > b  "trader joe's frozen brown rice"  cut 5px
+  🔴 TEXT CLIPPED           ×1     in span.recipe__complexity-item  a.recipe__link.recipe--tan > span.recipe__footer > span.recipe__complexity > span.recipe__complexity-item  "time 20 mins - 25 mins"  cut 3px
+Clipped: 7 (text clipped 7, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 21, collapsed 0, scroll-hidden 0, horizontal 20)
+json → stardust/replica/gates/home-1440/clip-iter1.json

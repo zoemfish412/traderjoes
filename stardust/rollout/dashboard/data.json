@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-12-16T22:52:53.256Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.traderjoes.com",
+    "liveHost": "main--6accc8a9--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 1,
+    "prototyped": 1,
+    "deployed": 1,
+    "optimised": 0
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 1,
+    "optimised": 0
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "path": "/",
+      "stage": "deployed",
+      "templateId": "home",
+      "isTemplate": true,
+      "openFindings": 1
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "archetype": "home",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    }
+  ],
+  "blocks": {
+    "total": 8,
+    "converted": 8
+  },
+  "quality": {
+    "overall": 98,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": 100,
+      "accessibility": 100,
+      "seo": 90,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": null
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 1,
+      "P3": 0
+    },
+    "history": [
+      100,
+      98
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 5,
+      "design-pass": 1
+    },
+    "byAutofix": {}
+  }
+}

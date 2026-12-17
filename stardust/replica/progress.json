@@ -1,0 +1,54 @@
+{
+  "_provenance": { "writtenBy": "stardust replica Phase 3/4 agent (hands-off)", "writtenAt": "2026-12-16T19:45:00Z" },
+  "types": {
+    "home": {
+      "pageType": "landing",
+      "archetype": "home",
+      "url": "https://www.traderjoes.com/home",
+      "prototype": "stardust/prototypes/home-proposed.html",
+      "breakpoints": {
+        "1440": {
+          "iterations": 5,
+          "rounds": { "counted": 4, "confirmations": 1, "extension": "iter3 failed only on header contract NOT RECORDED (setup gap) — rounds.mjs decide extend" },
+          "result": { "structuralRed": 0, "nothingLost": 0, "visualFlags": "4 justified", "pixelPct": 0.13, "alignedPct": 0.13, "offsets": "none (alignment not used)", "heightDelta": 1, "clipped": 0, "overflow": false, "chromeBands": { "header": 0.12, "footer": 0.03 }, "capProbe": "PASS at 2560", "headerContract": "CAPPED", "pass": true },
+          "evidence": "stardust/replica/gates/home-1440/verdict-iter5.json",
+          "justified": [
+            { "probe": "visual", "flag": "FLUSH-LEFT TEXT ×4 (slick clone slides at negative x)", "why": "mirrors the live slick clone track (aria-hidden clones at negative offsets, same DOM granularity)" },
+            { "probe": "content", "flag": "EDITABLE COUNT advisory", "why": "AEM grid wrappers not reproduced; advisory only" }
+          ],
+          "residuals": [
+            { "region": "recipe cards 1 & 3", "pct": 0.23, "cause": "contain:paint instead of overflow:hidden on rotated clamp boxes (clip-probe AABB artifact) — glyph antialiasing only", "flaggedFor": "user" },
+            { "region": "header open states", "pct": null, "cause": "header contract CAPPED: store-locator panel (owner, API) ×9, Fearless Flyer flipbook + mega-nav open-crop geometry (accept-residual) ×5 — stardust/chrome/header-decisions.json", "flaggedFor": "delivery" }
+          ],
+          "captureState": [
+            { "what": "cookie notice dismissed on both sides (--consent button:has-text(\"Got It\"))", "where": "fixed bottom bar", "restoreAtDelivery": "notice shows until Got It is clicked (implemented)" },
+            { "what": "carousels held on slide 1 (no autoplay observed on live)", "where": "What's New, recipes (<848), products", "restoreAtDelivery": null }
+          ]
+        },
+        "360": {
+          "iterations": 3,
+          "rounds": { "counted": 2, "confirmations": 1 },
+          "result": { "structuralRed": 0, "nothingLost": 0, "visualFlags": "6 justified", "pixelPct": 0.11, "alignedPct": 0.11, "offsets": "none (alignment not used)", "heightDelta": 1, "clipped": 0, "overflow": false, "chromeBands": { "header": 0.55, "footer": 0.01 }, "headerContract": "CAPPED", "pass": true },
+          "evidence": "stardust/replica/gates/home-360/verdict-iter3.json",
+          "justified": [
+            { "probe": "visual", "flag": "FLUSH-LEFT TEXT ×6 (slick clone slides at negative x)", "why": "mirrors live slick clones per breakpoint (2 lead clones below 848px)" }
+          ],
+          "residuals": [],
+          "captureState": [
+            { "what": "cookie notice dismissed on both sides", "where": "fixed bottom bar", "restoreAtDelivery": "notice shows until Got It is clicked (implemented)" }
+          ]
+        }
+      },
+      "motion": {
+        "observed": "header_sticky class at scroll>0 with top transition .25s; What's New + products track transform .5s on next; recipe card hover translateY(-10px)+shadow (box-shadow .25s, ≥848px); slick-active/slick-current class states",
+        "implemented": "same state machine: header_sticky toggle, track transform .5s, recipe hover, slick-active/slick-current toggles (motion-compare: 7 parity, 0 missing, 0 extra)",
+        "dead": ["Button hover (sampled search viewLink)", "Post link hover", "ProductCard hover", "Article title hover", "carousel widget frame sampling (no change sampled)", "header scroll-morph geometry (static)", "media: none"],
+        "evidence": ["stardust/replica/motion/home-live.json", "stardust/replica/motion/home-proto.json"]
+      },
+      "deviations": [
+        "Hidden live DOM mirrored per granularity-parity policy: slick clones carry text like live (aria-hidden), hidden mega-nav in header, img title attributes",
+        "Font faces self-hosted as captured; licensing alert R-01 (deferred) + stardust/replica/fonts-licensing.md"
+      ]
+    }
+  }
+}

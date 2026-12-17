@@ -1,0 +1,3098 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.traderjoes.com/home",
+ "at": "2026-12-16T18:57:42.241Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "360": {
+   "root": "#header",
+   "controls": [
+    {
+     "name": "My Store: Portland",
+     "key": "my store portland",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a",
+     "expanded": null,
+     "rect": [
+      117,
+      6,
+      123,
+      18
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Search",
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         33,
+         360,
+         40
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-001-My-Store-Portland-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Search",
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         33,
+         360,
+         40
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-002-My-Store-Portland-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(1)>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        15,
+        33,
+        32,
+        40
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.5261,-122.69516"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/146/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.53472,-122.62082"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/144/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.48797,-122.7976"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Beaverton/141/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.46617,-122.75088"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/168/"
+           }
+          ],
+          "headings": [
+           "Suggested Stores",
+           "Portland NW (146)",
+           "Portland - Hollywood (144)",
+           "Beaverton (141)",
+           "Southwest Portland (168)"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "set as my store",
+           "set as my store",
+           "set as my store"
+          ],
+          "options": 0,
+          "rect": [
+           25,
+           114,
+           310,
+           730
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "360-003-Search-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 17,
+         "panel": {
+          "links": [
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.5261,-122.69516"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/146/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.53472,-122.62082"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/144/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.48797,-122.7976"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Beaverton/141/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.46617,-122.75088"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/168/"
+           }
+          ],
+          "headings": [
+           "Suggested Stores",
+           "Portland NW (146)",
+           "Portland - Hollywood (144)",
+           "Beaverton (141)",
+           "Southwest Portland (168)"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "set as my store",
+           "set as my store",
+           "set as my store"
+          ],
+          "options": 0,
+          "rect": [
+           25,
+           114,
+           310,
+           730
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "360-004-Search-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "set as my store",
+         "key": "set as my store",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          25,
+          489,
+          115,
+          16
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48882,-122.62355"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/143/"
+             }
+            ],
+            "headings": [
+             "Portland SE (143)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             25,
+             299,
+             310,
+             392
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-005-set-as-my-store-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             25,
+             159,
+             310,
+             685
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-006-set-as-my-store-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "set as my store",
+         "key": "set as my store",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(3)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          25,
+          675,
+          115,
+          16
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             25,
+             159,
+             310,
+             685
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-007-set-as-my-store-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 12,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             25,
+             159,
+             310,
+             685
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-008-set-as-my-store-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false,
+          "toggle": false
+         },
+         "children": [
+          {
+           "name": "set as my store",
+           "key": "set as my store",
+           "role": "toggle",
+           "kind": "account",
+           "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)>button",
+           "expanded": null,
+           "rect": [
+            25,
+            299,
+            115,
+            16
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 1,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "set as my store"
+              ],
+              "options": 0,
+              "rect": [
+               25,
+               675,
+               115,
+               16
+              ]
+             },
+             "expanded": null,
+             "focus": "body",
+             "scrollLock": false,
+             "motion": [],
+             "shot": "360-009-set-as-my-store-click.png"
+            },
+            "key": null
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": true,
+            "toggle": true
+           }
+          }
+         ]
+        },
+        {
+         "name": "set as my store",
+         "key": "set as my store",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(4)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          25,
+          861,
+          115,
+          16
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48882,-122.62355"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/143/"
+             }
+            ],
+            "headings": [
+             "Portland SE (143)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             0,
+             523,
+             360,
+             186
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-010-set-as-my-store-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48882,-122.62355"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/143/"
+             }
+            ],
+            "headings": [
+             "Portland SE (143)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             25,
+             299,
+             310,
+             387
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-011-set-as-my-store-key.png",
+           "tabReachesPanel": false
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false,
+          "toggle": false
+         },
+         "children": [
+          {
+           "name": "set as my store",
+           "key": "set as my store",
+           "role": "toggle",
+           "kind": "account",
+           "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)>button",
+           "expanded": null,
+           "rect": [
+            25,
+            299,
+            115,
+            16
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 1,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "set as my store"
+              ],
+              "options": 0,
+              "rect": [
+               25,
+               861,
+               115,
+               -17
+              ]
+             },
+             "expanded": null,
+             "focus": "body",
+             "scrollLock": false,
+             "motion": [],
+             "shot": null
+            },
+            "key": null
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": true,
+            "toggle": true
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Search query input",
+       "key": "search query input",
+       "role": "input",
+       "kind": "search",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(1)>div:nth-of-type(1)>input",
+       "expanded": null,
+       "rect": [
+        61,
+        33,
+        235,
+        40
+       ],
+       "actions": {},
+       "search": {
+        "probe": "store",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.traderjoes.com/home#"
+       }
+      },
+      {
+       "name": "Close",
+       "key": "close",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(1)>div:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        296,
+        33,
+        64,
+        40
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 3
+        },
+        "key": {
+         "opened": false,
+         "hides": 3
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Click to open menu",
+     "key": "click to open menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      16,
+      40,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 6,
+        "inputs": [],
+        "buttons": [
+         "Read it!"
+        ],
+        "options": 0,
+        "rect": [
+         25,
+         77,
+         310,
+         767
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": 250,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "header.header"
+        }
+       ],
+       "shot": "360-012-Click-to-open-menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 6,
+        "inputs": [],
+        "buttons": [
+         "Read it!"
+        ],
+        "options": 0,
+        "rect": [
+         25,
+         77,
+         310,
+         767
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": 250,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "header.header"
+        }
+       ],
+       "shot": "360-013-Click-to-open-menu-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Read it!",
+       "key": "read it",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div>div:nth-of-type(1)>div>div:nth-of-type(2)>article>button",
+       "expanded": null,
+       "rect": [
+        96,
+        972,
+        200,
+        40
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 6
+        },
+        "key": {
+         "opened": true,
+         "hidden": 15,
+         "panel": {
+          "links": [
+           {
+            "text": "Privacy Policy",
+            "href": "https://www.traderjoes.com/home/privacy-policy"
+           },
+           {
+            "text": "My Store: Portland",
+            "href": "https://www.traderjoes.com/home/ff#"
+           },
+           {
+            "text": "Shopping List",
+            "href": "https://www.traderjoes.com/home/shopping-list"
+           }
+          ],
+          "headings": [
+           "We use cookies on our website to improve the customer experience."
+          ],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Got It",
+           "Click to open menu",
+           "Search Search"
+          ],
+          "options": 0,
+          "rect": [
+           16,
+           6,
+           328,
+           814
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "360-014-Read-it--key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false
+       },
+       "children": [
+        {
+         "name": "Got It",
+         "key": "got it",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#spa-root>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div>button",
+         "expanded": null,
+         "rect": [
+          129,
+          780,
+          102,
+          40
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 3
+          }
+         },
+         "partial": "request-budget"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 82,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -30,
+     "height": 82,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -30,
+     "height": 82,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 82,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 15,
+   "truncated": "request-budget",
+   "loads": 9,
+   "requests": 733,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8353,
+    "samples": 18,
+    "excluded": 0,
+    "regions": []
+   }
+  },
+  "1440": {
+   "root": "#header",
+   "controls": [
+    {
+     "name": "My Store: Portland",
+     "key": "my store portland",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a",
+     "expanded": null,
+     "rect": [
+      882,
+      11,
+      123,
+      18
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Search",
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         43,
+         1440,
+         40
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-My-Store-Portland-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Search",
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         43,
+         1440,
+         40
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-My-Store-Portland-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(1)>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        415,
+        43,
+        32,
+        40
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.5261,-122.69516"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/146/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.53472,-122.62082"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/144/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.48797,-122.7976"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Beaverton/141/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.46617,-122.75088"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/168/"
+           }
+          ],
+          "headings": [
+           "Selected Store",
+           "Portland NW (146)",
+           "Nearby Stores",
+           "Portland - Hollywood (144)",
+           "Beaverton (141)",
+           "Southwest Portland (168)"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "set as my store",
+           "set as my store",
+           "set as my store"
+          ],
+          "options": 0,
+          "rect": [
+           415,
+           124,
+           610,
+           501
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-003-Search-hover.png"
+        },
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.5261,-122.69516"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/146/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.53472,-122.62082"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/144/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.48797,-122.7976"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Beaverton/141/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.46617,-122.75088"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/168/"
+           }
+          ],
+          "headings": [
+           "Suggested Stores",
+           "Portland NW (146)",
+           "Portland - Hollywood (144)",
+           "Beaverton (141)",
+           "Southwest Portland (168)"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "set as my store",
+           "set as my store",
+           "set as my store"
+          ],
+          "options": 0,
+          "rect": [
+           415,
+           124,
+           610,
+           442
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-004-Search-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 17,
+         "panel": {
+          "links": [
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.5261,-122.69516"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/146/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.53472,-122.62082"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/144/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.48797,-122.7976"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Beaverton/141/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.46617,-122.75088"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/168/"
+           }
+          ],
+          "headings": [
+           "Suggested Stores",
+           "Portland NW (146)",
+           "Portland - Hollywood (144)",
+           "Beaverton (141)",
+           "Southwest Portland (168)"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "set as my store",
+           "set as my store",
+           "set as my store"
+          ],
+          "options": 0,
+          "rect": [
+           415,
+           124,
+           610,
+           442
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-005-Search-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "set as my store",
+         "key": "set as my store",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          910,
+          324,
+          115,
+          16
+         ],
+         "actions": {
+          "hover": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48882,-122.62355"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/143/"
+             }
+            ],
+            "headings": [
+             "Portland SE (143)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             385,
+             674,
+             113
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-006-set-as-my-store-hover.png"
+          },
+          "click": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48882,-122.62355"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/143/"
+             }
+            ],
+            "headings": [
+             "Portland SE (143)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             550
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-007-set-as-my-store-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             550
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-008-set-as-my-store-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "set as my store",
+         "key": "set as my store",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(3)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          910,
+          437,
+          115,
+          16
+         ],
+         "actions": {
+          "hover": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             550
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-009-set-as-my-store-hover.png"
+          },
+          "click": {
+           "opened": true,
+           "hidden": 12,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             550
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-010-set-as-my-store-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 15,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48882,-122.62355"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/143/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Portland SE (143)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             550
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-011-set-as-my-store-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false,
+          "toggle": false
+         },
+         "children": [
+          {
+           "name": "set as my store",
+           "key": "set as my store",
+           "role": "toggle",
+           "kind": "account",
+           "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)>button",
+           "expanded": null,
+           "rect": [
+            910,
+            211,
+            115,
+            16
+           ],
+           "actions": {
+            "hover": null,
+            "click": {
+             "opened": true,
+             "hidden": 1,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "set as my store"
+              ],
+              "options": 0,
+              "rect": [
+               910,
+               324,
+               115,
+               16
+              ]
+             },
+             "expanded": null,
+             "focus": "body",
+             "scrollLock": false,
+             "motion": [],
+             "shot": "1440-012-set-as-my-store-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 1,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "set as my store"
+              ],
+              "options": 0,
+              "rect": [
+               910,
+               324,
+               115,
+               16
+              ]
+             },
+             "expanded": null,
+             "focus": "body",
+             "scrollLock": false,
+             "motion": [],
+             "shot": "1440-013-set-as-my-store-key.png",
+             "tabReachesPanel": false
+            }
+           },
+           "close": {
+            "escape": false,
+            "focusReturn": false,
+            "outside": false,
+            "toggle": false
+           }
+          }
+         ]
+        },
+        {
+         "name": "set as my store",
+         "key": "set as my store",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(4)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          910,
+          550,
+          115,
+          16
+         ],
+         "actions": {
+          "hover": {
+           "opened": true,
+           "hidden": 15,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48882,-122.62355"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/143/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Portland SE (143)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             550
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-014-set-as-my-store-hover.png"
+          },
+          "click": {
+           "opened": true,
+           "hidden": 15,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48882,-122.62355"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/143/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Portland SE (143)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             550
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-015-set-as-my-store-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 15,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.5261,-122.69516"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/146/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.53472,-122.62082"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/144/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48882,-122.62355"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/143/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Portland NW (146)",
+             "Portland - Hollywood (144)",
+             "Portland SE (143)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store",
+             "set as my store",
+             "set as my store",
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             550
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-016-set-as-my-store-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false,
+          "toggle": false
+         },
+         "children": [
+          {
+           "name": "set as my store",
+           "key": "set as my store",
+           "role": "toggle",
+           "kind": "account",
+           "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(1)>div:nth-of-type(2)>button",
+           "expanded": null,
+           "rect": [
+            910,
+            211,
+            115,
+            16
+           ],
+           "actions": {
+            "hover": null,
+            "click": null,
+            "key": null
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Search query input",
+       "key": "search query input",
+       "role": "input",
+       "kind": "search",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(1)>div:nth-of-type(1)>input",
+       "expanded": null,
+       "rect": [
+        461,
+        43,
+        532,
+        40
+       ],
+       "actions": {},
+       "search": {
+        "probe": "store",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.traderjoes.com/home#"
+       }
+      },
+      {
+       "name": "Close",
+       "key": "close",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(1)>div:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        993,
+        43,
+        64,
+        40
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.46617,-122.75088"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Portland/168/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.41381,-122.74329"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Lake-Oswego/142/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.40366,-122.79657"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Tigard/169/"
+           },
+           {
+            "text": "Directions",
+            "href": "https://maps.google.com/?q=45.48797,-122.7976"
+           },
+           {
+            "text": "More Info",
+            "href": "https://locations.traderjoes.com/OR/Beaverton/141/"
+           }
+          ],
+          "headings": [
+           "Selected Store",
+           "Southwest Portland (168)",
+           "Nearby Stores",
+           "Lake Oswego (142)",
+           "Tigard (169)",
+           "Beaverton (141)"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "set as my store",
+           "set as my store",
+           "set as my store"
+          ],
+          "options": 0,
+          "rect": [
+           415,
+           124,
+           610,
+           501
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-017-Close-hover.png"
+        },
+        "click": {
+         "opened": false,
+         "hides": 3
+        },
+        "key": {
+         "opened": false,
+         "hides": 3
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "leave": false
+       },
+       "children": [
+        {
+         "name": "set as my store",
+         "key": "set as my store",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          910,
+          383,
+          115,
+          16
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 7,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.41381,-122.74329"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Lake-Oswego/142/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Lake Oswego (142)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             609
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-018-set-as-my-store-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 7,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.41381,-122.74329"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Lake-Oswego/142/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Lake Oswego (142)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             609
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-019-set-as-my-store-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "set as my store",
+         "key": "set as my store",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          910,
+          496,
+          115,
+          16
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 7,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.41381,-122.74329"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Lake-Oswego/142/"
+             }
+            ],
+            "headings": [
+             "Southwest Portland (168)",
+             "Lake Oswego (142)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             609
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-020-set-as-my-store-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 7,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.40366,-122.79657"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Tigard/169/"
+             }
+            ],
+            "headings": [
+             "Southwest Portland (168)",
+             "Tigard (169)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             609
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-021-set-as-my-store-key.png",
+           "tabReachesPanel": false
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "set as my store",
+         "key": "set as my store",
+         "role": "toggle",
+         "kind": "account",
+         "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>form>div:nth-of-type(2)>div>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          910,
+          609,
+          115,
+          16
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 7,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.41129,-122.62667"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Milwaukie/275/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.41381,-122.74329"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Lake-Oswego/142/"
+             }
+            ],
+            "headings": [
+             "Milwaukie (275)",
+             "Lake Oswego (142)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             609
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-022-set-as-my-store-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 7,
+           "panel": {
+            "links": [
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.48797,-122.7976"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Beaverton/141/"
+             },
+             {
+              "text": "Directions",
+              "href": "https://maps.google.com/?q=45.46617,-122.75088"
+             },
+             {
+              "text": "More Info",
+              "href": "https://locations.traderjoes.com/OR/Portland/168/"
+             }
+            ],
+            "headings": [
+             "Beaverton (141)",
+             "Southwest Portland (168)"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "set as my store"
+            ],
+            "options": 0,
+            "rect": [
+             383,
+             92,
+             674,
+             609
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-023-set-as-my-store-key.png",
+           "tabReachesPanel": false
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false,
+          "toggle": false
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Stores",
+     "key": "stores",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>a",
+     "href": "https://www.traderjoes.com/home/store-search",
+     "expanded": null,
+     "rect": [
+      1034,
+      12,
+      40,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "About Us",
+     "key": "about us",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+     "href": "https://www.traderjoes.com/home/about-us",
+     "expanded": null,
+     "rect": [
+      1117,
+      12,
+      58,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>a",
+     "href": "https://www.traderjoes.com/home/careers",
+     "expanded": null,
+     "rect": [
+      1217,
+      12,
+      49,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Announcements",
+     "key": "announcements",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(2)>ul>li:nth-of-type(4)>a",
+     "href": "https://www.traderjoes.com/home/announcements",
+     "expanded": null,
+     "rect": [
+      1308,
+      12,
+      102,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Click to open menu",
+     "key": "click to open menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      60,
+      50,
+      32,
+      32
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Fearless Flyer",
+          "href": "https://www.traderjoes.com/home/ff"
+         },
+         {
+          "text": "Products",
+          "href": "https://www.traderjoes.com/home/products"
+         },
+         {
+          "text": "What's New",
+          "href": "https://www.traderjoes.com/home/products/category/products-2?filters=%7B%22areNewProducts%22%3Atrue%7D"
+         },
+         {
+          "text": "Food",
+          "href": "https://www.traderjoes.com/home/products/category/food-8"
+         },
+         {
+          "text": "Bakery",
+          "href": "https://www.traderjoes.com/home/products/category/bakery-11"
+         },
+         {
+          "text": "Cheese",
+          "href": "https://www.traderjoes.com/home/products/category/cheese-29"
+         },
+         {
+          "text": "Dairy & Eggs",
+          "href": "https://www.traderjoes.com/home/products/category/dairy-and-eggs-44"
+         },
+         {
+          "text": "Dips, Sauces & Dressings",
+          "href": "https://www.traderjoes.com/home/products/category/dips-sauces-and-dressings-59"
+         },
+         {
+          "text": "Fresh Prepared Foods",
+          "href": "https://www.traderjoes.com/home/products/category/fresh-prepared-foods-80"
+         },
+         {
+          "text": "From the Freezer",
+          "href": "https://www.traderjoes.com/home/products/category/from-the-freezer-95"
+         },
+         {
+          "text": "Fresh Fruits & Veggies",
+          "href": "https://www.traderjoes.com/home/products/category/fresh-fruits-and-veggies-113"
+         },
+         {
+          "text": "Meat, Seafood & Plant-based",
+          "href": "https://www.traderjoes.com/home/products/category/meat-seafood-and-plant-based-122"
+         },
+         {
+          "text": "For the Pantry",
+          "href": "https://www.traderjoes.com/home/products/category/for-the-pantry-137"
+         },
+         {
+          "text": "Snacks & Sweets",
+          "href": "https://www.traderjoes.com/home/products/category/snacks-and-sweets-167"
+         },
+         {
+          "text": "Beverages",
+          "href": "https://www.traderjoes.com/home/products/category/beverages-182"
+         },
+         {
+          "text": "Flower & Plants",
+          "href": "https://www.traderjoes.com/home/products/category/flowers-and-plants-203"
+         },
+         {
+          "text": "Everything Else",
+          "href": "https://www.traderjoes.com/home/products/category/everything-else-215"
+         },
+         {
+          "text": "Discover",
+          "href": "https://www.traderjoes.com/home/discover"
+         },
+         {
+          "text": "Entertaining",
+          "href": "https://www.traderjoes.com/home/discover/entertaining"
+         },
+         {
+          "text": "Guides",
+          "href": "https://www.traderjoes.com/home/discover/guides"
+         },
+         {
+          "text": "Stories",
+          "href": "https://www.traderjoes.com/home/discover/stories"
+         },
+         {
+          "text": "Subscribe",
+          "href": "https://www.traderjoes.com/home/subscribe"
+         },
+         {
+          "text": "Recipes",
+          "href": "https://www.traderjoes.com/home/recipes"
+         },
+         {
+          "text": "Appetizers & Sides",
+          "href": "https://www.traderjoes.com/home/recipes?categories=appetizer&page=1"
+         },
+         {
+          "text": "Beverages",
+          "href": "https://www.traderjoes.com/home/recipes?categories=beverages"
+         },
+         {
+          "text": "Breakfast",
+          "href": "https://www.traderjoes.com/home/recipes?categories=breakfast&page=1"
+         },
+         {
+          "text": "Lunch",
+          "href": "https://www.traderjoes.com/home/recipes?page=1&categories=lunch"
+         },
+         {
+          "text": "Dinner",
+          "href": "https://www.traderjoes.com/home/recipes?page=1&categories=dinner"
+         },
+         {
+          "text": "Desserts",
+          "href": "https://www.traderjoes.com/home/recipes?page=1&categories=desserts"
+         },
+         {
+          "text": "Listen",
+          "href": "https://www.traderjoes.com/home/podcast"
+         },
+         {
+          "text": "Careers",
+          "href": "https://www.traderjoes.com/home/careers"
+         },
+         {
+          "text": "About Us",
+          "href": "https://www.traderjoes.com/home/about-us"
+         },
+         {
+          "text": "Neighborhood Shares",
+          "href": "https://www.traderjoes.com/home/neighborhood-shares"
+         },
+         {
+          "text": "Announcements",
+          "href": "https://www.traderjoes.com/home/announcements"
+         },
+         {
+          "text": "Careers",
+          "href": "https://www.traderjoes.com/home/careers"
+         },
+         {
+          "text": "Contact Us",
+          "href": "https://www.traderjoes.com/home/contact-us"
+         },
+         {
+          "text": "Find A Store",
+          "href": "https://www.traderjoes.com/home/store-search"
+         }
+        ],
+        "headings": [
+         "Fearless Flyer"
+        ],
+        "images": 7,
+        "inputs": [],
+        "buttons": [
+         "Read it!"
+        ],
+        "options": 0,
+        "rect": [
+         240,
+         126,
+         987,
+         596
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "1440-024-Click-to-open-menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Fearless Flyer",
+          "href": "https://www.traderjoes.com/home/ff"
+         },
+         {
+          "text": "Products",
+          "href": "https://www.traderjoes.com/home/products"
+         },
+         {
+          "text": "What's New",
+          "href": "https://www.traderjoes.com/home/products/category/products-2?filters=%7B%22areNewProducts%22%3Atrue%7D"
+         },
+         {
+          "text": "Food",
+          "href": "https://www.traderjoes.com/home/products/category/food-8"
+         },
+         {
+          "text": "Bakery",
+          "href": "https://www.traderjoes.com/home/products/category/bakery-11"
+         },
+         {
+          "text": "Cheese",
+          "href": "https://www.traderjoes.com/home/products/category/cheese-29"
+         },
+         {
+          "text": "Dairy & Eggs",
+          "href": "https://www.traderjoes.com/home/products/category/dairy-and-eggs-44"
+         },
+         {
+          "text": "Dips, Sauces & Dressings",
+          "href": "https://www.traderjoes.com/home/products/category/dips-sauces-and-dressings-59"
+         },
+         {
+          "text": "Fresh Prepared Foods",
+          "href": "https://www.traderjoes.com/home/products/category/fresh-prepared-foods-80"
+         },
+         {
+          "text": "From the Freezer",
+          "href": "https://www.traderjoes.com/home/products/category/from-the-freezer-95"
+         },
+         {
+          "text": "Fresh Fruits & Veggies",
+          "href": "https://www.traderjoes.com/home/products/category/fresh-fruits-and-veggies-113"
+         },
+         {
+          "text": "Meat, Seafood & Plant-based",
+          "href": "https://www.traderjoes.com/home/products/category/meat-seafood-and-plant-based-122"
+         },
+         {
+          "text": "For the Pantry",
+          "href": "https://www.traderjoes.com/home/products/category/for-the-pantry-137"
+         },
+         {
+          "text": "Snacks & Sweets",
+          "href": "https://www.traderjoes.com/home/products/category/snacks-and-sweets-167"
+         },
+         {
+          "text": "Beverages",
+          "href": "https://www.traderjoes.com/home/products/category/beverages-182"
+         },
+         {
+          "text": "Flower & Plants",
+          "href": "https://www.traderjoes.com/home/products/category/flowers-and-plants-203"
+         },
+         {
+          "text": "Everything Else",
+          "href": "https://www.traderjoes.com/home/products/category/everything-else-215"
+         },
+         {
+          "text": "Discover",
+          "href": "https://www.traderjoes.com/home/discover"
+         },
+         {
+          "text": "Entertaining",
+          "href": "https://www.traderjoes.com/home/discover/entertaining"
+         },
+         {
+          "text": "Guides",
+          "href": "https://www.traderjoes.com/home/discover/guides"
+         },
+         {
+          "text": "Stories",
+          "href": "https://www.traderjoes.com/home/discover/stories"
+         },
+         {
+          "text": "Subscribe",
+          "href": "https://www.traderjoes.com/home/subscribe"
+         },
+         {
+          "text": "Recipes",
+          "href": "https://www.traderjoes.com/home/recipes"
+         },
+         {
+          "text": "Appetizers & Sides",
+          "href": "https://www.traderjoes.com/home/recipes?categories=appetizer&page=1"
+         },
+         {
+          "text": "Beverages",
+          "href": "https://www.traderjoes.com/home/recipes?categories=beverages"
+         },
+         {
+          "text": "Breakfast",
+          "href": "https://www.traderjoes.com/home/recipes?categories=breakfast&page=1"
+         },
+         {
+          "text": "Lunch",
+          "href": "https://www.traderjoes.com/home/recipes?page=1&categories=lunch"
+         },
+         {
+          "text": "Dinner",
+          "href": "https://www.traderjoes.com/home/recipes?page=1&categories=dinner"
+         },
+         {
+          "text": "Desserts",
+          "href": "https://www.traderjoes.com/home/recipes?page=1&categories=desserts"
+         },
+         {
+          "text": "Listen",
+          "href": "https://www.traderjoes.com/home/podcast"
+         },
+         {
+          "text": "Careers",
+          "href": "https://www.traderjoes.com/home/careers"
+         },
+         {
+          "text": "About Us",
+          "href": "https://www.traderjoes.com/home/about-us"
+         },
+         {
+          "text": "Neighborhood Shares",
+          "href": "https://www.traderjoes.com/home/neighborhood-shares"
+         },
+         {
+          "text": "Announcements",
+          "href": "https://www.traderjoes.com/home/announcements"
+         },
+         {
+          "text": "Careers",
+          "href": "https://www.traderjoes.com/home/careers"
+         },
+         {
+          "text": "Contact Us",
+          "href": "https://www.traderjoes.com/home/contact-us"
+         },
+         {
+          "text": "Find A Store",
+          "href": "https://www.traderjoes.com/home/store-search"
+         }
+        ],
+        "headings": [
+         "Fearless Flyer"
+        ],
+        "images": 7,
+        "inputs": [],
+        "buttons": [
+         "Read it!"
+        ],
+        "options": 0,
+        "rect": [
+         240,
+         126,
+         987,
+         596
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "1440-025-Click-to-open-menu-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Read it!",
+       "key": "read it",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div>div:nth-of-type(1)>div>div:nth-of-type(2)>article>button",
+       "expanded": null,
+       "rect": [
+        305,
+        593,
+        147,
+        40
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 69,
+         "panel": {
+          "links": [
+           {
+            "text": "Privacy Policy",
+            "href": "https://www.traderjoes.com/home/privacy-policy"
+           },
+           {
+            "text": "My Store: Hillsboro",
+            "href": "https://www.traderjoes.com/home/ff#"
+           },
+           {
+            "text": "Stores",
+            "href": "https://www.traderjoes.com/home/store-search"
+           },
+           {
+            "text": "About Us",
+            "href": "https://www.traderjoes.com/home/about-us"
+           },
+           {
+            "text": "Careers",
+            "href": "https://www.traderjoes.com/home/careers"
+           },
+           {
+            "text": "Announcements",
+            "href": "https://www.traderjoes.com/home/announcements"
+           },
+           {
+            "text": "",
+            "href": "https://www.traderjoes.com/home"
+           },
+           {
+            "text": "Shopping List",
+            "href": "https://www.traderjoes.com/home/shopping-list"
+           },
+           {
+            "text": "Fearless Flyer",
+            "href": "https://www.traderjoes.com/home/ff"
+           },
+           {
+            "text": "Products",
+            "href": "https://www.traderjoes.com/home/products"
+           },
+           {
+            "text": "Discover",
+            "href": "https://www.traderjoes.com/home/discover"
+           },
+           {
+            "text": "Recipes",
+            "href": "https://www.traderjoes.com/home/recipes"
+           },
+           {
+            "text": "Listen",
+            "href": "https://www.traderjoes.com/home/podcast"
+           }
+          ],
+          "headings": [
+           "We use cookies on our website to improve the customer experience."
+          ],
+          "images": 7,
+          "inputs": [],
+          "buttons": [
+           "Got It",
+           "Click to open menu",
+           "Search Search"
+          ],
+          "options": 0,
+          "rect": [
+           39,
+           11,
+           1371,
+           865
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-026-Read-it--click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 69,
+         "panel": {
+          "links": [
+           {
+            "text": "Privacy Policy",
+            "href": "https://www.traderjoes.com/home/privacy-policy"
+           },
+           {
+            "text": "My Store: Hillsboro",
+            "href": "https://www.traderjoes.com/home/ff#"
+           },
+           {
+            "text": "Stores",
+            "href": "https://www.traderjoes.com/home/store-search"
+           },
+           {
+            "text": "About Us",
+            "href": "https://www.traderjoes.com/home/about-us"
+           },
+           {
+            "text": "Careers",
+            "href": "https://www.traderjoes.com/home/careers"
+           },
+           {
+            "text": "Announcements",
+            "href": "https://www.traderjoes.com/home/announcements"
+           },
+           {
+            "text": "",
+            "href": "https://www.traderjoes.com/home"
+           },
+           {
+            "text": "Shopping List",
+            "href": "https://www.traderjoes.com/home/shopping-list"
+           },
+           {
+            "text": "Fearless Flyer",
+            "href": "https://www.traderjoes.com/home/ff"
+           },
+           {
+            "text": "Products",
+            "href": "https://www.traderjoes.com/home/products"
+           },
+           {
+            "text": "Discover",
+            "href": "https://www.traderjoes.com/home/discover"
+           },
+           {
+            "text": "Recipes",
+            "href": "https://www.traderjoes.com/home/recipes"
+           },
+           {
+            "text": "Listen",
+            "href": "https://www.traderjoes.com/home/podcast"
+           }
+          ],
+          "headings": [
+           "We use cookies on our website to improve the customer experience."
+          ],
+          "images": 7,
+          "inputs": [],
+          "buttons": [
+           "Got It",
+           "Click to open menu",
+           "Search Search"
+          ],
+          "options": 0,
+          "rect": [
+           39,
+           11,
+           1371,
+           865
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-027-Read-it--key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 92,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -40,
+     "height": 92,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -40,
+     "height": 92,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 92,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 27,
+   "truncated": "request-budget",
+   "loads": 8,
+   "requests": 717,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8103,
+    "samples": 18,
+    "excluded": 0,
+    "regions": []
+   }
+  }
+ },
+ "probe": "store"
+}

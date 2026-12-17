@@ -1,0 +1,89 @@
+{
+ "url": "https://assets.adobedtm.com/6e431df7a05d/5db4ef24a88a/launch-d59077aff956.min.js",
+ "pages": 1,
+ "build": "buildInfo:{minified:!0,buildDate:\"2026-06-23T19:07:51Z\",turbineBuildDate:\"2026-06-04T21:23:22Z\",turbineVersion:\"29.1.0\"}",
+ "orgId": "B5B4708F5F4CE8D80A495ED9@AdobeOrg",
+ "extensions": [
+  "Core",
+  "Adobe Analytics",
+  "Track all Hits for Pathing",
+  "Experience Cloud ID Service"
+ ],
+ "webSdk": null,
+ "target": null,
+ "dataElements": [
+  {
+   "name": "Adobe Experience Cloud ID",
+   "type": "ecid",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Internal Search Results Returned",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "p.SearchTotal_searchTotal__amount__226Me"
+   ]
+  },
+  {
+   "name": "Internal Search Term",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "RL091990f198584dac958084c0caf1343d",
+   "name": "AA - Global Link Tracking (s.tl) - All Links",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4e4e70771a1444b99bed01130e2aa15a",
+   "name": "AA - Global Page Tag (s.t) - All Pages",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc9049b193d994c7a8d9cd93b22aeb789",
+   "name": "0 - Bot Detection",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  }
+ ]
+}

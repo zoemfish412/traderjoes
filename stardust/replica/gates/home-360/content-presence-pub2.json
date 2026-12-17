@@ -1,0 +1,7024 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T20:27:12.331Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/home-360/live-snapshot.json",
+   "capturedAt": "2026-12-16T19:21:58.656Z",
+   "contentHash": "sha256:b290f1505743e99719d51ec09fd226fef9f178876975c94c9f19cb4b0605c755"
+  }
+ },
+ "origin": {
+  "url": "https://www.traderjoes.com/home",
+  "at": "2026-12-16T19:21:58.656Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 7849,
+  "root": "main.main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Store_store__1GQWY.store > div.Store_store__text__3olPG > a",
+    "x": 117,
+    "y": 6,
+    "w": 123,
+    "h": 18,
+    "n": 24,
+    "text": "my store: portland",
+    "href": "/home"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > button.Burger_burger__1c5EC",
+    "x": 16,
+    "y": 40,
+    "w": 32,
+    "h": 32,
+    "n": 46,
+    "text": "click to open menu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.Image_imgIngredients__QwVzC > a.Link_link__1AZfr",
+    "x": 64,
+    "y": 41,
+    "w": 204,
+    "h": 22,
+    "n": 51,
+    "text": "trader joe's logo",
+    "href": "/home"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.Link_link__1AZfr > picture > img",
+    "x": 64,
+    "y": 41,
+    "w": 204,
+    "h": 22,
+    "n": 53,
+    "text": "trader joe's logo",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > button.Button_button__3Me73.Search_action__2LXEg",
+    "x": 268,
+    "y": 36,
+    "w": 32,
+    "h": 40,
+    "n": 56,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > a.Link_link__1AZfr.ShoppingList_action__cC5J2",
+    "x": 312,
+    "y": 40,
+    "w": 32,
+    "h": 32,
+    "n": 65,
+    "text": "",
+    "href": "/home/shopping-list"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBannerFull_wrapper__3l8YI > section.HeroBannerFull_heroBannerFull__3PhVt > h2.HeroBannerFull_heroBannerFull__title__3TN9x",
+    "x": 49,
+    "y": 247,
+    "w": 262,
+    "h": 66,
+    "n": 357,
+    "level": 2,
+    "text": "the fearless flyer has landed!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBannerFull_wrapper__3l8YI > section.HeroBannerFull_heroBannerFull__3PhVt > p.HeroBannerFull_heroBannerFull__description__1q7NN",
+    "x": 49,
+    "y": 329,
+    "w": 262,
+    "h": 60,
+    "n": 358,
+    "text": "The Trader Joe’s Fearless Flyer Holiday Guide is stuffed like a stocking with va"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBannerFull_wrapper__3l8YI > section.HeroBannerFull_heroBannerFull__3PhVt > a.Button_button__3Me73",
+    "x": 59,
+    "y": 413,
+    "w": 241,
+    "h": 40,
+    "n": 359,
+    "text": "see the products",
+    "href": "/home/ff"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBannerFull_wrapper__3l8YI > picture.HeroBannerFull_heroBannerFull__heroImage__BnHBT > img",
+    "x": 0,
+    "y": 82,
+    "w": 360,
+    "h": 556,
+    "n": 367,
+    "text": "trader joe's mini mushroom tartelettes; shown on white board",
+    "file": "webp-640"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > h1.text.PageTitle_title__110W0",
+    "x": 25,
+    "y": 662,
+    "w": 310,
+    "h": 33,
+    "n": 377,
+    "level": 1,
+    "text": "welcome to trader joe's!"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Section_section__oNcdC > div.Section_section__header__R8aD_.Section_section__header_withIcon__1uWai > h2.Section_section__headerText__2GTKM",
+    "x": 25,
+    "y": 751,
+    "w": 310,
+    "h": 32,
+    "n": 390,
+    "level": 2,
+    "text": "what's new?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slider.Carousel_withControls__3AjPU > div.slick-arrow.slick-prev > button.arrow",
+    "x": 116,
+    "y": 1171,
+    "w": 32,
+    "h": 32,
+    "n": 400,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.Post_post__3X_EH > a.Link_link__1AZfr.Post_post__link__1U7BH",
+    "x": -284,
+    "y": 807,
+    "w": 308,
+    "h": 262,
+    "n": 424,
+    "text": "dark & milk chocolate peanut butter & salted fudge cups",
+    "href": "/home/products/pdp/dark-milk-chocolate-peanut-butter-salted-fudge-cups-084975"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Post_post__image__3FuCg > picture.Post_image__33X7H > img.Post_image__img__LNyTs",
+    "x": -277,
+    "y": 814,
+    "w": 294,
+    "h": 200,
+    "n": 431,
+    "text": "",
+    "file": "webp-640"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Post_post__3X_EH > a.Link_link__1AZfr.Post_post__link__1U7BH > h3.Post_post__title__s50kJ",
+    "x": -284,
+    "y": 1031,
+    "w": 308,
+    "h": 30,
+    "n": 432,
+    "level": 3,
+    "text": "dark & milk chocolate peanut butter & salted fudge cups"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.Post_post__3X_EH > a.Link_link__1AZfr.Post_post__link__1U7BH",
+    "x": 26,
+    "y": 807,
+    "w": 308,
+    "h": 262,
+    "n": 439,
+    "text": "uncured calabrese salami and fresh mozzarella swirls",
+    "href": "/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Post_post__image__3FuCg > picture.Post_image__33X7H > img.Post_image__img__LNyTs",
+    "x": 33,
+    "y": 814,
+    "w": 294,
+    "h": 200,
+    "n": 446,
+    "text": "",
+    "file": "webp-640"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Post_post__3X_EH > a.Link_link__1AZfr.Post_post__link__1U7BH > h3.Post_post__title__s50kJ",
+    "x": 26,
+    "y": 1031,
+    "w": 308,
+    "h": 30,
+    "n": 447,
+    "level": 3,
+    "text": "uncured calabrese salami and fresh mozzarella swirls"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.Post_post__3X_EH > a.Link_link__1AZfr.Post_post__link__1U7BH",
+    "x": 336,
+    "y": 807,
+    "w": 308,
+    "h": 262,
+    "n": 454,
+    "text": "holiday joe-joe's",
+    "href": "/home/products/pdp/holiday-joe-joes-085091"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Post_post__image__3FuCg > picture.Post_image__33X7H > img.Post_image__img__LNyTs",
+    "x": 343,
+    "y": 814,
+    "w": 294,
+    "h": 200,
+    "n": 461,
+    "text": "",
+    "file": "webp-640"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Post_post__3X_EH > a.Link_link__1AZfr.Post_post__link__1U7BH > h3.Post_post__title__s50kJ",
+    "x": 336,
+    "y": 1031,
+    "w": 308,
+    "h": 30,
+    "n": 462,
+    "level": 3,
+    "text": "holiday joe-joe's"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slider.Carousel_withControls__3AjPU > div.slick-arrow.slick-next > button.arrow",
+    "x": 212,
+    "y": 1171,
+    "w": 32,
+    "h": 32,
+    "n": 593,
+    "text": ""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Section_section__oNcdC.margin-bottom-l > div.Section_section__header__R8aD_ > h2.Section_section__headerText__2GTKM",
+    "x": 25,
+    "y": 1315,
+    "w": 310,
+    "h": 32,
+    "n": 607,
+    "level": 2,
+    "text": "podcast"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PodcastShowcase_episodeWrapper__2E9l_ > div.PodcastShowcase_episode__ANm47 > button.Button_button__3Me73.PodcastShowcase_episode__btn__1hSuj",
+    "x": 58,
+    "y": 1420,
+    "w": 45,
+    "h": 45,
+    "n": 610,
+    "text": "play episode"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PodcastShowcase_episode__ANm47 > div > span.PodcastShowcase_episode__number__3C9sm",
+    "x": 125,
+    "y": 1407,
+    "w": 156,
+    "h": 18,
+    "n": 616,
+    "text": "Trader Joe's Wine Club"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PodcastShowcase_episode__ANm47 > div > h3.PodcastShowcase_episode__title__IeFmn",
+    "x": 125,
+    "y": 1431,
+    "w": 177,
+    "h": 81,
+    "n": 617,
+    "level": 3,
+    "text": "holiday wines for sipping and gifting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PodcastShowcase_episode__ANm47 > div > span.PodcastShowcase_episode__duration__3H-zZ",
+    "x": 125,
+    "y": 1522,
+    "w": 99,
+    "h": 24,
+    "n": 618,
+    "text": "12 min 57 sec"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PodcastShowcase_episodeWrapper__2E9l_ > picture.PodcastShowcase_episodeWrapper__image__X2hZj > img",
+    "x": 58,
+    "y": 1587,
+    "w": 244,
+    "h": 158,
+    "n": 624,
+    "text": "holiday wines for sipping and gifting image",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Section_section__oNcdC.margin-bottom-l > div.PodcastShowcase_episodeWrapper__2E9l_ > a.Button_button__3Me73",
+    "x": 88,
+    "y": 1769,
+    "w": 184,
+    "h": 40,
+    "n": 625,
+    "text": "past ‘casts",
+    "href": "/home/podcast"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Section_section__oNcdC.margin-bottom-m > div.Section_section__header__R8aD_.Section_section__header_withIcon__1uWai > h2.Section_section__headerText__2GTKM",
+    "x": 25,
+    "y": 1898,
+    "w": 310,
+    "h": 32,
+    "n": 633,
+    "level": 2,
+    "text": "believe-eat-or-not recipes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slider.slick-initialized > div.slick-arrow.slick-prev > button.arrow",
+    "x": 116,
+    "y": 2465,
+    "w": 32,
+    "h": 32,
+    "n": 643,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MoreRecipes_list__item__2tu5X > article.Recipe_recipe__1_fzi > a.Link_link__1AZfr.Recipe_recipe__link__rHl9f",
+    "x": -258,
+    "y": 1986,
+    "w": 288,
+    "h": 451,
+    "n": 675,
+    "text": "parmesan tapenade arancini these arancini are impressively easy to assemble, tha",
+    "href": "/home/recipes/parmesan-tapenade-arancini"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.Link_link__1AZfr.Recipe_recipe__link__rHl9f > header.Recipe_recipe__header__EsMPg > h3.Recipe_recipe__title__2ZNSF",
+    "x": -236,
+    "y": 2014,
+    "w": 244,
+    "h": 80,
+    "n": 679,
+    "level": 3,
+    "text": "parmesan tapenade arancini"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Recipe_recipe__img__3QcmT > picture > img",
+    "x": -258,
+    "y": 2106,
+    "w": 288,
+    "h": 170,
+    "n": 686,
+    "text": "trader joe's frozen brown rice shown in recipe for parmesan ",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MoreRecipes_list__item__2tu5X > article.Recipe_recipe__1_fzi > a.Link_link__1AZfr.Recipe_recipe__link__rHl9f",
+    "x": 36,
+    "y": 1986,
+    "w": 288,
+    "h": 451,
+    "n": 702,
+    "text": "so. good. salted dark chocolate pots de crême a pot de crème , translated from f",
+    "href": "/home/recipes/salted-pots-de-creme"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.Link_link__1AZfr.Recipe_recipe__link__rHl9f > header.Recipe_recipe__header__EsMPg > h3.Recipe_recipe__title__2ZNSF",
+    "x": 58,
+    "y": 2014,
+    "w": 244,
+    "h": 80,
+    "n": 706,
+    "level": 3,
+    "text": "salted dark chocolate pots de crême"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Recipe_recipe__img__3QcmT > picture > img",
+    "x": 36,
+    "y": 2106,
+    "w": 288,
+    "h": 170,
+    "n": 713,
+    "text": "trader joe's portuguese flor de sal used in “salted pots de ",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MoreRecipes_list__item__2tu5X > article.Recipe_recipe__1_fzi > a.Link_link__1AZfr.Recipe_recipe__link__rHl9f",
+    "x": 330,
+    "y": 1986,
+    "w": 288,
+    "h": 451,
+    "n": 729,
+    "text": "here we come a-wassailing a sweetened blend of black currant, apple, and lemon j",
+    "href": "/home/recipes/here-we-come-a-wassailing"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.Link_link__1AZfr.Recipe_recipe__link__rHl9f > header.Recipe_recipe__header__EsMPg > h3.Recipe_recipe__title__2ZNSF",
+    "x": 352,
+    "y": 2014,
+    "w": 244,
+    "h": 80,
+    "n": 733,
+    "level": 3,
+    "text": "here we come a-wassailing"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Recipe_recipe__img__3QcmT > picture > img",
+    "x": 330,
+    "y": 2106,
+    "w": 288,
+    "h": 170,
+    "n": 740,
+    "text": "trader joe's winter wassail punch; in a punch bowl, surround",
+    "file": "webp-640"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slider.slick-initialized > div.slick-arrow.slick-next > button.arrow",
+    "x": 212,
+    "y": 2465,
+    "w": 32,
+    "h": 32,
+    "n": 853,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Section_section__oNcdC.margin-bottom-m > div.MoreRecipes_btnWrap__2DDUE > a.Button_button__3Me73",
+    "x": 61,
+    "y": 2529,
+    "w": 238,
+    "h": 40,
+    "n": 861,
+    "text": "see more recipes",
+    "href": "/home/recipes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Section_section__oNcdC.RelatedContent_relatedContent__3sRT1 > div.Section_section__header__R8aD_.Section_section__header_withIcon__1uWai > h2.Section_section__headerText__2GTKM.RelatedContent_relatedContent__headerText__1eFbj",
+    "x": 25,
+    "y": 2601,
+    "w": 310,
+    "h": 36,
+    "n": 868,
+    "level": 2,
+    "text": "and there's more..."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RelatedContent_relatedContent__content__3ogG9 > article.Article_article__2yEOh.Article_article_main__2BBIa > a.Link_link__1AZfr.Article_article__imageWrapper__F0FmH",
+    "x": 25,
+    "y": 2685,
+    "w": 310,
+    "h": 205,
+    "n": 877,
+    "text": "the storefront of trader joe's #104 in cerritos, california pictured at night wi",
+    "href": "/home/discover/stories/holiday-products-2026"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.Link_link__1AZfr.Article_article__imageWrapper__F0FmH > picture > img",
+    "x": 32,
+    "y": 2692,
+    "w": 296,
+    "h": 191,
+    "n": 883,
+    "text": "the storefront of trader joe's #104 in cerritos, california ",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.Article_article__2yEOh.Article_article_main__2BBIa > div.Article_article__categoryWrap__2o3a9 > a.Link_link__1AZfr",
+    "x": 25,
+    "y": 2664,
+    "w": 47,
+    "h": 19,
+    "n": 885,
+    "text": "stories",
+    "href": "/home/discover/stories"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RelatedContent_relatedContent__content__3ogG9 > article.Article_article__2yEOh.Article_article_main__2BBIa > h3.Article_article__title__2pkuX.RelatedContent_relatedContent__mainArticleTitle__JcAQo",
+    "x": 25,
+    "y": 2927,
+    "w": 310,
+    "h": 60,
+    "n": 887,
+    "level": 3,
+    "text": "deck the halls with so much good stuff"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.Article_article__2yEOh.Article_article_main__2BBIa > h3.Article_article__title__2pkuX.RelatedContent_relatedContent__mainArticleTitle__JcAQo > a.Link_link__1AZfr.Article_article__titleLink__e4XQ5",
+    "x": 25,
+    "y": 2927,
+    "w": 310,
+    "h": 60,
+    "n": 888,
+    "text": "deck the halls with so much good stuff",
+    "href": "/home/discover/stories/holiday-products-2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RelatedContent_relatedContent__content__3ogG9 > article.Article_article__2yEOh.Article_article_main__2BBIa > span.Article_article__date__3NS5p",
+    "x": 25,
+    "y": 2901,
+    "w": 310,
+    "h": 18,
+    "n": 889,
+    "text": "November 30, 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RelatedContent_relatedContent__content__3ogG9 > article.Article_article__2yEOh.Article_article_main__2BBIa > p.Article_article__description__1BOdD",
+    "x": 25,
+    "y": 2999,
+    "w": 310,
+    "h": 240,
+    "n": 890,
+    "text": "Deck your halls with TJ’s treasures—Fa la la la la, la la la la! See the savings"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.RelatedContent_relatedContent__secondaryArticle__1ef7J > article.Article_article__2yEOh.Article_article_secondary__2fzX7 > a.Link_link__1AZfr.Article_article__imageWrapper__F0FmH",
+    "x": 25,
+    "y": 3312,
+    "w": 310,
+    "h": 200,
+    "n": 894,
+    "text": "illustrated “hot cocoa hedgehog mountain” scene featuring black-and-white hedgeh",
+    "href": "/home/discover/stories/hot-cocoa-hedgehog-mountain"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.Link_link__1AZfr.Article_article__imageWrapper__F0FmH > picture > img",
+    "x": 25,
+    "y": 3312,
+    "w": 310,
+    "h": 200,
+    "n": 900,
+    "text": "illustrated “hot cocoa hedgehog mountain” scene featuring bl",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.Article_article__2yEOh.Article_article_secondary__2fzX7 > div.Article_article__categoryWrap__2o3a9 > a.Link_link__1AZfr",
+    "x": 25,
+    "y": 3291,
+    "w": 47,
+    "h": 19,
+    "n": 902,
+    "text": "stories",
+    "href": "/home/discover/stories"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.RelatedContent_relatedContent__secondaryArticle__1ef7J > article.Article_article__2yEOh.Article_article_secondary__2fzX7 > h3.Article_article__title__2pkuX.RelatedContent_relatedContent__secondaryArticleTitle__2uXah",
+    "x": 25,
+    "y": 3552,
+    "w": 310,
+    "h": 25,
+    "n": 904,
+    "level": 3,
+    "text": "hot cocoa hedgehog mountain"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.Article_article__2yEOh.Article_article_secondary__2fzX7 > h3.Article_article__title__2pkuX.RelatedContent_relatedContent__secondaryArticleTitle__2uXah > a.Link_link__1AZfr.Article_article__titleLink__e4XQ5",
+    "x": 25,
+    "y": 3552,
+    "w": 276,
+    "h": 25,
+    "n": 905,
+    "text": "hot cocoa hedgehog mountain",
+    "href": "/home/discover/stories/hot-cocoa-hedgehog-mountain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.RelatedContent_relatedContent__secondaryArticle__1ef7J > article.Article_article__2yEOh.Article_article_secondary__2fzX7 > span.Article_article__date__3NS5p",
+    "x": 25,
+    "y": 3524,
+    "w": 310,
+    "h": 18,
+    "n": 906,
+    "text": "November 30, 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.RelatedContent_relatedContent__secondaryArticle__1ef7J > article.Article_article__2yEOh.Article_article_secondary__2fzX7 > a.Link_link__1AZfr.Article_article__imageWrapper__F0FmH",
+    "x": 25,
+    "y": 3650,
+    "w": 310,
+    "h": 200,
+    "n": 910,
+    "text": "trader joe’s “bark park!” graphic showing colorful dark chocolate bark packages ",
+    "href": "/home/discover/stories/bark-park"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.Link_link__1AZfr.Article_article__imageWrapper__F0FmH > picture > img",
+    "x": 25,
+    "y": 3650,
+    "w": 310,
+    "h": 200,
+    "n": 916,
+    "text": "trader joe’s “bark park!” graphic showing colorful dark choc",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.Article_article__2yEOh.Article_article_secondary__2fzX7 > div.Article_article__categoryWrap__2o3a9 > a.Link_link__1AZfr",
+    "x": 25,
+    "y": 3629,
+    "w": 47,
+    "h": 19,
+    "n": 918,
+    "text": "stories",
+    "href": "/home/discover/stories"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.RelatedContent_relatedContent__secondaryArticle__1ef7J > article.Article_article__2yEOh.Article_article_secondary__2fzX7 > h3.Article_article__title__2pkuX.RelatedContent_relatedContent__secondaryArticleTitle__2uXah",
+    "x": 25,
+    "y": 3889,
+    "w": 310,
+    "h": 25,
+    "n": 920,
+    "level": 3,
+    "text": "bark park"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.Article_article__2yEOh.Article_article_secondary__2fzX7 > h3.Article_article__title__2pkuX.RelatedContent_relatedContent__secondaryArticleTitle__2uXah > a.Link_link__1AZfr.Article_article__titleLink__e4XQ5",
+    "x": 25,
+    "y": 3889,
+    "w": 86,
+    "h": 25,
+    "n": 921,
+    "text": "bark park",
+    "href": "/home/discover/stories/bark-park"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.RelatedContent_relatedContent__secondaryArticle__1ef7J > article.Article_article__2yEOh.Article_article_secondary__2fzX7 > span.Article_article__date__3NS5p",
+    "x": 25,
+    "y": 3861,
+    "w": 310,
+    "h": 18,
+    "n": 922,
+    "text": "November 9, 2026"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RelatedContent_relatedContent__content__3ogG9 > picture.RelatedContent_relatedContent__sideImage__2uY8S > img",
+    "x": 25,
+    "y": 4059,
+    "w": 310,
+    "h": 221,
+    "n": 929,
+    "text": "",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RelatedContent_relatedContent__content__3ogG9 > div.RelatedContent_relatedContent__buttonWrapper__34EKS > a.Button_button__3Me73",
+    "x": 25,
+    "y": 3963,
+    "w": 220,
+    "h": 40,
+    "n": 931,
+    "text": "discover more",
+    "href": "/home/discover"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Section_section__oNcdC.margin-bottom-l > div.Section_section__header__R8aD_ > h2.Section_section__headerText__2GTKM",
+    "x": 25,
+    "y": 4350,
+    "w": 310,
+    "h": 32,
+    "n": 941,
+    "level": 2,
+    "text": "read it & eat"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.EditorialShowcase_editorialShowcase__listItem__2WySR > article > h3.EditorialShowcase_editorialShowcase__title__9stz6",
+    "x": 79,
+    "y": 4406,
+    "w": 256,
+    "h": 25,
+    "n": 945,
+    "level": 3,
+    "text": "are you cereal right now?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article > h3.EditorialShowcase_editorialShowcase__title__9stz6 > a.Link_link__1AZfr.EditorialShowcase_editorialShowcase__titleLink__33Pde",
+    "x": 79,
+    "y": 4407,
+    "w": 199,
+    "h": 24,
+    "n": 946,
+    "text": "are you cereal right now?",
+    "href": "/home/discover/stories/are-you-cereal-right-now"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.EditorialShowcase_editorialShowcase__listItem__2WySR > article > p.EditorialShowcase_editorialShowcase__description__1vn_J",
+    "x": 79,
+    "y": 4439,
+    "w": 256,
+    "h": 216,
+    "n": 947,
+    "text": "Have you seen the cereal section at your neighborhood TJ's lately? You’ll find a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.EditorialShowcase_editorialShowcase__listItem__2WySR > article > span.EditorialShowcase_editorialShowcase__date__336j9",
+    "x": 79,
+    "y": 4670,
+    "w": 84,
+    "h": 18,
+    "n": 948,
+    "text": "July 28, 2025"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.EditorialShowcase_editorialShowcase__listItem__2WySR > article > h3.EditorialShowcase_editorialShowcase__title__9stz6",
+    "x": 79,
+    "y": 4740,
+    "w": 256,
+    "h": 25,
+    "n": 951,
+    "level": 3,
+    "text": "lemon & thyme triple berry pie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article > h3.EditorialShowcase_editorialShowcase__title__9stz6 > a.Link_link__1AZfr.EditorialShowcase_editorialShowcase__titleLink__33Pde",
+    "x": 79,
+    "y": 4741,
+    "w": 244,
+    "h": 24,
+    "n": 952,
+    "text": "lemon & thyme triple berry pie",
+    "href": "/home/discover/guides/lemon-thyme-triple-berry-pie"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.EditorialShowcase_editorialShowcase__listItem__2WySR > article > p.EditorialShowcase_editorialShowcase__description__1vn_J",
+    "x": 79,
+    "y": 4773,
+    "w": 256,
+    "h": 216,
+    "n": 953,
+    "text": "We believe pie is an everyday food. The proof is in our freezers, where every da"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.EditorialShowcase_editorialShowcase__listItem__2WySR > article > span.EditorialShowcase_editorialShowcase__date__336j9",
+    "x": 79,
+    "y": 5004,
+    "w": 76,
+    "h": 18,
+    "n": 954,
+    "text": "July 7, 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.Section_section__oNcdC.margin-bottom-l > a.Button_button__3Me73.EditorialShowcase_editorialShowcase__button__3EP1n",
+    "x": 25,
+    "y": 5074,
+    "w": 288,
+    "h": 40,
+    "n": 955,
+    "text": "guide to... everything",
+    "href": "/home/discover/guides"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Image_imgIngredients__QwVzC > picture > img",
+    "x": 25,
+    "y": 5202,
+    "w": 310,
+    "h": 221,
+    "n": 972,
+    "text": "onion",
+    "file": "webp-640"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Section_section__oNcdC.margin-bottom-l > div.Section_section__header__R8aD_ > h2.Section_section__headerText__2GTKM",
+    "x": 25,
+    "y": 5423,
+    "w": 310,
+    "h": 32,
+    "n": 978,
+    "level": 2,
+    "text": "in case you missed it!"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > article.AnnouncementCard_announcementCard__1Ku8J > span.AnnouncementCard_announcementCard__category__YvyJn",
+    "x": 25,
+    "y": 5479,
+    "w": 310,
+    "h": 18,
+    "n": 982,
+    "text": "store openings"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > article.AnnouncementCard_announcementCard__1Ku8J > h3.AnnouncementCard_announcementCard__title__2Ap_w",
+    "x": 25,
+    "y": 5529,
+    "w": 310,
+    "h": 24,
+    "n": 983,
+    "level": 3,
+    "text": "syracuse, ny—now open!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > article.AnnouncementCard_announcementCard__1Ku8J > span.AnnouncementCard_announcementCard__publishDate__hdqoK",
+    "x": 25,
+    "y": 5499,
+    "w": 310,
+    "h": 18,
+    "n": 984,
+    "text": "December 8, 2026"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > article.AnnouncementCard_announcementCard__1Ku8J > span.AnnouncementCard_announcementCard__category__YvyJn",
+    "x": 25,
+    "y": 5602,
+    "w": 310,
+    "h": 18,
+    "n": 987,
+    "text": "store openings"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > article.AnnouncementCard_announcementCard__1Ku8J > h3.AnnouncementCard_announcementCard__title__2Ap_w",
+    "x": 25,
+    "y": 5652,
+    "w": 310,
+    "h": 24,
+    "n": 988,
+    "level": 3,
+    "text": "riverbank, ca—now open!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > article.AnnouncementCard_announcementCard__1Ku8J > span.AnnouncementCard_announcementCard__publishDate__hdqoK",
+    "x": 25,
+    "y": 5622,
+    "w": 310,
+    "h": 18,
+    "n": 989,
+    "text": "December 3, 2026"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > article.AnnouncementCard_announcementCard__1Ku8J > span.AnnouncementCard_announcementCard__category__YvyJn",
+    "x": 25,
+    "y": 5725,
+    "w": 310,
+    "h": 18,
+    "n": 992,
+    "text": "store openings"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > article.AnnouncementCard_announcementCard__1Ku8J > h3.AnnouncementCard_announcementCard__title__2Ap_w",
+    "x": 25,
+    "y": 5775,
+    "w": 310,
+    "h": 24,
+    "n": 993,
+    "level": 3,
+    "text": "joliet, il—now open!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > article.AnnouncementCard_announcementCard__1Ku8J > span.AnnouncementCard_announcementCard__publishDate__hdqoK",
+    "x": 25,
+    "y": 5745,
+    "w": 310,
+    "h": 18,
+    "n": 994,
+    "text": "December 3, 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Section_section__oNcdC > div.Section_section__header__R8aD_ > h2.Section_section__headerText__2GTKM",
+    "x": 25,
+    "y": 5904,
+    "w": 310,
+    "h": 32,
+    "n": 1001,
+    "level": 2,
+    "text": "so, what else is new?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slider.Carousel_withControls__3AjPU > div.slick-arrow.slick-prev > button.arrow",
+    "x": 116,
+    "y": 6387,
+    "w": 32,
+    "h": 32,
+    "n": 1006,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__imgContainer__3JsxS > picture > img.ProductCard_card__cover__19-g3",
+    "x": -181,
+    "y": 5971,
+    "w": 226,
+    "h": 164,
+    "n": 1047,
+    "text": "trader joe's avocado's number guacamole",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__info__2M2Ao > span.ProductCard_card__category__text__2bDb4 > a.Link_link__1AZfr.ProductCard_card__category__Hh3rT",
+    "x": -175,
+    "y": 6159,
+    "w": 214,
+    "h": 18,
+    "n": 1050,
+    "text": "dip/spread",
+    "href": "/home/products/category/dipspread-71"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.ProductCard_card__4WAOg.ProductCard_card_verticalCard__1qP8Z > div.ProductCard_card__info__2M2Ao > h2.ProductCard_card__title__text__uiWLe",
+    "x": -175,
+    "y": 6181,
+    "w": 214,
+    "h": 82,
+    "n": 1051,
+    "level": 2,
+    "text": "avocado's number guacamole"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__info__2M2Ao > h2.ProductCard_card__title__text__uiWLe > a.Link_link__1AZfr.ProductCard_card__title__301JH",
+    "x": -181,
+    "y": 6181,
+    "w": 226,
+    "h": 50,
+    "n": 1052,
+    "text": "avocado's number guacamole",
+    "href": "/home/products/pdp/avocados-number-guacamole-065355"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductPrice_productPrice__1Rq1r.ProductCard_card__productPrice__1W4Le > div > span.ProductPrice_productPrice__unit__2jvkA",
+    "x": -6,
+    "y": 6275,
+    "w": 45,
+    "h": 18,
+    "n": 1056,
+    "text": "/ 16 Oz"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__imgContainer__3JsxS > picture > img.ProductCard_card__cover__19-g3",
+    "x": 67,
+    "y": 5971,
+    "w": 226,
+    "h": 164,
+    "n": 1073,
+    "text": "trader joe's cranberry & caramel tarte",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__info__2M2Ao > span.ProductCard_card__category__text__2bDb4 > a.Link_link__1AZfr.ProductCard_card__category__Hh3rT",
+    "x": 73,
+    "y": 6159,
+    "w": 214,
+    "h": 18,
+    "n": 1076,
+    "text": "cool desserts",
+    "href": "/home/products/category/cool-desserts-107"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.ProductCard_card__4WAOg.ProductCard_card_verticalCard__1qP8Z > div.ProductCard_card__info__2M2Ao > h2.ProductCard_card__title__text__uiWLe",
+    "x": 73,
+    "y": 6181,
+    "w": 214,
+    "h": 82,
+    "n": 1077,
+    "level": 2,
+    "text": "cranberry & caramel tarte"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__info__2M2Ao > h2.ProductCard_card__title__text__uiWLe > a.Link_link__1AZfr.ProductCard_card__title__301JH",
+    "x": 67,
+    "y": 6181,
+    "w": 226,
+    "h": 50,
+    "n": 1078,
+    "text": "cranberry & caramel tarte",
+    "href": "/home/products/pdp/cranberry-caramel-tarte-084788"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductPrice_productPrice__1Rq1r.ProductCard_card__productPrice__1W4Le > div > span.ProductPrice_productPrice__price__3-50j",
+    "x": 198,
+    "y": 6273,
+    "w": 45,
+    "h": 21,
+    "n": 1081,
+    "text": "$5.99"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductPrice_productPrice__1Rq1r.ProductCard_card__productPrice__1W4Le > div > span.ProductPrice_productPrice__unit__2jvkA",
+    "x": 242,
+    "y": 6275,
+    "w": 45,
+    "h": 18,
+    "n": 1082,
+    "text": "/ 14 Oz"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__info__2M2Ao > div.ProductCard_card__btnWrapper__2MHVa > button.Button_button__3Me73.ProductCard_card__button__2Hn5L",
+    "x": 113,
+    "y": 6304,
+    "w": 134,
+    "h": 36,
+    "n": 1084,
+    "text": "add to list"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__imgContainer__3JsxS > picture > img.ProductCard_card__cover__19-g3",
+    "x": 315,
+    "y": 5971,
+    "w": 226,
+    "h": 164,
+    "n": 1099,
+    "text": "trader joe's foaming dish soap",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__info__2M2Ao > span.ProductCard_card__category__text__2bDb4 > a.Link_link__1AZfr.ProductCard_card__category__Hh3rT",
+    "x": 321,
+    "y": 6159,
+    "w": 214,
+    "h": 18,
+    "n": 1102,
+    "text": "household essentials",
+    "href": "/home/products/category/household-essentials-218"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.ProductCard_card__4WAOg.ProductCard_card_verticalCard__1qP8Z > div.ProductCard_card__info__2M2Ao > h2.ProductCard_card__title__text__uiWLe",
+    "x": 321,
+    "y": 6181,
+    "w": 214,
+    "h": 82,
+    "n": 1103,
+    "level": 2,
+    "text": "foaming dish soap lemon yuzu scent"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductCard_card__info__2M2Ao > h2.ProductCard_card__title__text__uiWLe > a.Link_link__1AZfr.ProductCard_card__title__301JH",
+    "x": 315,
+    "y": 6181,
+    "w": 226,
+    "h": 50,
+    "n": 1104,
+    "text": "foaming dish soap lemon yuzu scent",
+    "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slider.Carousel_withControls__3AjPU > div.slick-arrow.slick-next > button.arrow",
+    "x": 212,
+    "y": 6387,
+    "w": 32,
+    "h": 32,
+    "n": 1376,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.FeaturedProducts_featuredProducts__img__igbpf > picture > img",
+    "x": 67,
+    "y": 6449,
+    "w": 227,
+    "h": 326,
+    "n": 1389,
+    "text": "",
+    "file": "webp-640"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--4 > article.FooterButton_footerButton__CDzyk > h2.FooterButton_footerButton__text__eNfCc",
+    "x": 100,
+    "y": 6891,
+    "w": 160,
+    "h": 25,
+    "n": 1413,
+    "level": 2,
+    "text": "the fearless flyer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--4 > article.FooterButton_footerButton__CDzyk > a.Button_button__3Me73.FooterButton_footerButton__button__2PInZ",
+    "x": 25,
+    "y": 6924,
+    "w": 310,
+    "h": 38,
+    "n": 1414,
+    "text": "read it",
+    "href": "/home/ff"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--4 > article.FooterButton_footerButton__CDzyk > h2.FooterButton_footerButton__text__eNfCc",
+    "x": 126,
+    "y": 6990,
+    "w": 107,
+    "h": 25,
+    "n": 1420,
+    "level": 2,
+    "text": "the podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--4 > article.FooterButton_footerButton__CDzyk > a.Button_button__3Me73.FooterButton_footerButton__button__2PInZ",
+    "x": 25,
+    "y": 7023,
+    "w": 310,
+    "h": 38,
+    "n": 1421,
+    "text": "listen",
+    "href": "/home/podcast"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--4 > article.FooterButton_footerButton__CDzyk > h2.FooterButton_footerButton__text__eNfCc",
+    "x": 146,
+    "y": 7089,
+    "w": 67,
+    "h": 25,
+    "n": 1427,
+    "level": 2,
+    "text": "recipes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--4 > article.FooterButton_footerButton__CDzyk > a.Button_button__3Me73.FooterButton_footerButton__button__2PInZ",
+    "x": 25,
+    "y": 7122,
+    "w": 310,
+    "h": 38,
+    "n": 1428,
+    "text": "try",
+    "href": "/home/recipes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.CollapsibleSection_collapsibleSection__36TGg.LinksBlock_linksBlock__1IyGy > div.CollapsibleSection_collapsibleSection__header__3mRPw > h3.LinksBlock_linksBlock__title__2GmoT",
+    "x": 25,
+    "y": 7231,
+    "w": 74,
+    "h": 22,
+    "n": 1453,
+    "level": 3,
+    "text": "products"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.CollapsibleSection_collapsibleSection__36TGg.LinksBlock_linksBlock__1IyGy > div.CollapsibleSection_collapsibleSection__header__3mRPw > h3.LinksBlock_linksBlock__title__2GmoT",
+    "x": 25,
+    "y": 7278,
+    "w": 71,
+    "h": 22,
+    "n": 1472,
+    "level": 3,
+    "text": "discover"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.CollapsibleSection_collapsibleSection__36TGg.LinksBlock_linksBlock__1IyGy > div.CollapsibleSection_collapsibleSection__header__3mRPw > h3.LinksBlock_linksBlock__title__2GmoT",
+    "x": 25,
+    "y": 7325,
+    "w": 64,
+    "h": 22,
+    "n": 1489,
+    "level": 3,
+    "text": "recipes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.CollapsibleSection_collapsibleSection__36TGg.LinksBlock_linksBlock__1IyGy > div.CollapsibleSection_collapsibleSection__header__3mRPw > h3.LinksBlock_linksBlock__title__2GmoT",
+    "x": 25,
+    "y": 7372,
+    "w": 104,
+    "h": 22,
+    "n": 1510,
+    "level": 3,
+    "text": "who we are"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Image_imgIngredients__QwVzC > picture > img",
+    "x": 190,
+    "y": 7411,
+    "w": 400,
+    "h": 164,
+    "n": 1535,
+    "text": "",
+    "file": "webp-640"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.Image_imgIngredients__QwVzC > a.Link_link__1AZfr",
+    "x": 75,
+    "y": 7572,
+    "w": 210,
+    "h": 23,
+    "n": 1548,
+    "text": "trader joe's logo",
+    "href": "/home"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.Link_link__1AZfr > picture > img",
+    "x": 75,
+    "y": 7572,
+    "w": 210,
+    "h": 23,
+    "n": 1550,
+    "text": "trader joe's logo",
+    "file": "logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > p > b",
+    "x": 25,
+    "y": 7628,
+    "w": 77,
+    "h": 22,
+    "n": 1558,
+    "text": "Follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.SocialMediaIcons_socialMediaIcons__3bKMw > li.SocialMediaIcons_socialMediaIcons__icon__2o5uJ > a.Link_link__1AZfr.SocialIcon_socialButton__3OvXC",
+    "x": 25,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "n": 1568,
+    "text": "podcasts",
+    "href": "/home/podcast"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.Link_link__1AZfr.SocialIcon_socialButton__3OvXC > picture.SocialIcon_socialIcon__1VkzW > img",
+    "x": 25,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "n": 1570,
+    "text": "podcasts",
+    "file": "podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.SocialMediaIcons_socialMediaIcons__3bKMw > li.SocialMediaIcons_socialMediaIcons__icon__2o5uJ > a.Link_link__1AZfr.SocialIcon_socialButton__3OvXC",
+    "x": 65,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "n": 1572,
+    "text": "youtube",
+    "href": "/traderjoes"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.Link_link__1AZfr.SocialIcon_socialButton__3OvXC > picture.SocialIcon_socialIcon__1VkzW > img",
+    "x": 65,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "n": 1574,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.SocialMediaIcons_socialMediaIcons__3bKMw > li.SocialMediaIcons_socialMediaIcons__icon__2o5uJ > a.Link_link__1AZfr.SocialIcon_socialButton__3OvXC",
+    "x": 105,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "n": 1576,
+    "text": "instagram",
+    "href": "/traderjoes/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.Link_link__1AZfr.SocialIcon_socialButton__3OvXC > picture.SocialIcon_socialIcon__1VkzW > img",
+    "x": 105,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "n": 1578,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.SocialMediaIcons_socialMediaIcons__3bKMw > li.SocialMediaIcons_socialMediaIcons__icon__2o5uJ > a.Link_link__1AZfr.SocialIcon_socialButton__3OvXC",
+    "x": 145,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "n": 1580,
+    "text": "pinterest",
+    "href": "/traderjoes/_created/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.Link_link__1AZfr.SocialIcon_socialButton__3OvXC > picture.SocialIcon_socialIcon__1VkzW > img",
+    "x": 145,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "n": 1582,
+    "text": "pinterest",
+    "file": "pinterest"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--5 > div.text > p",
+    "x": 25,
+    "y": 7714,
+    "w": 310,
+    "h": 34,
+    "n": 1592,
+    "text": "Copyright © Trader Joe’s 2026. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.SubNav_subNav__1KmEp.subNav > li.SubNav_subNav__item__yoJGm.subNav__item > a.Link_link__1AZfr.SubNav_subNav__link__54qyo",
+    "x": 25,
+    "y": 7770,
+    "w": 80,
+    "h": 18,
+    "n": 1597,
+    "text": "terms of use",
+    "href": "/home/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.SubNav_subNav__1KmEp.subNav > li.SubNav_subNav__item__yoJGm.subNav__item > a.Link_link__1AZfr.SubNav_subNav__link__54qyo",
+    "x": 115,
+    "y": 7770,
+    "w": 86,
+    "h": 18,
+    "n": 1599,
+    "text": "privacy policy",
+    "href": "/home/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.SubNav_subNav__1KmEp.subNav > li.SubNav_subNav__item__yoJGm.subNav__item > a.Link_link__1AZfr.SubNav_subNav__link__54qyo",
+    "x": 211,
+    "y": 7770,
+    "w": 80,
+    "h": 18,
+    "n": 1601,
+    "text": "accessibility",
+    "href": "/home/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.SubNav_subNav__1KmEp.subNav > li.SubNav_subNav__item__yoJGm.subNav__item > a.Link_link__1AZfr.SubNav_subNav__link__54qyo",
+    "x": 25,
+    "y": 7810,
+    "w": 217,
+    "h": 18,
+    "n": 1603,
+    "text": "transparency in supply chains act",
+    "href": "/home/transparency-in-supply-chains-act"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.SubNav_subNav__1KmEp.subNav > li.SubNav_subNav__item__yoJGm.subNav__item > a.Link_link__1AZfr.SubNav_subNav__link__54qyo",
+    "x": 252,
+    "y": 7810,
+    "w": 70,
+    "h": 18,
+    "n": 1605,
+    "text": "contact us",
+    "href": "/home/contact-us"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 2,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 17,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 15,
+    "offPage": 244,
+    "textNodes": 300,
+    "controls": 106,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "h3.Post_post__title__s50kJ",
+     "path": "div > div.Post_post__3X_EH > a.Link_link__1AZfr.Post_post__link__1U7BH > h3.Post_post__title__s50kJ",
+     "text": "uncured calabrese salami and fresh mozzarella swirls",
+     "cutMin": 30,
+     "cutMax": 30
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "h3.Recipe_recipe__title__2ZNSF",
+     "path": "article.Recipe_recipe__1_fzi > a.Link_link__1AZfr.Recipe_recipe__link__rHl9f > header.Recipe_recipe__header__EsMPg > h3.Recipe_recipe__title__2ZNSF",
+     "text": "salted dark chocolate pots de crême",
+     "cutMin": 41,
+     "cutMax": 41
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 8,
+     "clipper": "p.Recipe_recipe__desc__3ktf2",
+     "path": "a.Link_link__1AZfr.Recipe_recipe__link__rHl9f > div.Recipe_recipe__footer__3D8rv > p.Recipe_recipe__desc__3ktf2 > p",
+     "text": "(plus an egg) to make the flavorful filling. consider this a",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 4,
+     "clipper": "p.Post_post__description__sPafA",
+     "path": "div > div.Post_post__3X_EH > p.Post_post__description__sPafA > p",
+     "text": "on the one hand, we understand the argument of “if it ain’t ",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 3,
+     "clipper": "p.Recipe_recipe__desc__3ktf2",
+     "path": "div.Recipe_recipe__footer__3D8rv > p.Recipe_recipe__desc__3ktf2 > p > b",
+     "text": "trader joe’s portuguese flor de sal",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.slick-list",
+     "path": "div.slick-slide.slick-cloned > div > div.Post_post__3X_EH > a.Link_link__1AZfr.Post_post__link__1U7BH",
+     "text": "dark & milk chocolate peanut butter & salted fudge cups",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 2,
+     "clipper": "p.Post_post__description__sPafA",
+     "path": "div > div.Post_post__3X_EH > p.Post_post__description__sPafA > div",
+     "text": "depending on your family’s traditions, you might decorate yo",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.slick-list",
+     "path": "div > div.MoreRecipes_list__item__2tu5X > article.Recipe_recipe__1_fzi > a.Link_link__1AZfr.Recipe_recipe__link__rHl9f",
+     "text": "delish!parmesan tapenade arancinithese arancini are impressi",
+     "cutMin": 283,
+     "cutMax": 283
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.slick-list",
+     "path": "section.ProductCard_card__4WAOg.ProductCard_card_verticalCard__1qP8Z > div.ProductCard_card__info__2M2Ao > span.ProductCard_card__category__text__2bDb4 > a.Link_link__1AZfr.ProductCard_card__category__Hh3rT",
+     "text": "dip/spread",
+     "cutMin": 175,
+     "cutMax": 175
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.slick-list",
+     "path": "section.ProductCard_card__4WAOg.ProductCard_card_verticalCard__1qP8Z > div.ProductCard_card__info__2M2Ao > h2.ProductCard_card__title__text__uiWLe > a.Link_link__1AZfr.ProductCard_card__title__301JH",
+     "text": "avocado's number guacamole",
+     "cutMin": 181,
+     "cutMax": 181
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "h3.Post_post__title__s50kJ",
+     "path": "div > div.Post_post__3X_EH > a.Link_link__1AZfr.Post_post__link__1U7BH > h3.Post_post__title__s50kJ",
+     "text": "holiday joe-joe's",
+     "cutMin": 155,
+     "cutMax": 155
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "span.Recipe_recipe__complexityItem__3Zg9y",
+     "path": "a.Link_link__1AZfr.Recipe_recipe__link__rHl9f > div.Recipe_recipe__footer__3D8rv > div.Recipe_recipe__complexity__Xy857 > span.Recipe_recipe__complexityItem__3Zg9y",
+     "text": "20 mins - 25 mins",
+     "cutMin": 98,
+     "cutMax": 98
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "h3.Recipe_recipe__title__2ZNSF",
+     "path": "article.Recipe_recipe__1_fzi > a.Link_link__1AZfr.Recipe_recipe__link__rHl9f > header.Recipe_recipe__header__EsMPg > h3.Recipe_recipe__title__2ZNSF",
+     "text": "here we come a-wassailing",
+     "cutMin": 200,
+     "cutMax": 200
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "span.Recipe_recipe__complexityItem__3Zg9y",
+     "path": "a.Link_link__1AZfr.Recipe_recipe__link__rHl9f > div.Recipe_recipe__footer__3D8rv > div.Recipe_recipe__complexity__Xy857 > span.Recipe_recipe__complexityItem__3Zg9y",
+     "text": "serves",
+     "cutMin": 32,
+     "cutMax": 32
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.slick-list",
+     "path": "div.ProductCard_card__info__2M2Ao > div.ProductPrice_productPrice__1Rq1r.ProductCard_card__productPrice__1W4Le > div > span.ProductPrice_productPrice__unit__2jvkA",
+     "text": "/",
+     "cutMin": 6,
+     "cutMax": 6
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.Link_link__1AZfr.ProductCard_card__category__Hh3rT",
+     "path": "section.ProductCard_card__4WAOg.ProductCard_card_verticalCard__1qP8Z > div.ProductCard_card__info__2M2Ao > span.ProductCard_card__category__text__2bDb4 > a.Link_link__1AZfr.ProductCard_card__category__Hh3rT",
+     "text": "household essentials",
+     "cutMin": 104,
+     "cutMax": 104
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.Link_link__1AZfr.ProductCard_card__title__301JH",
+     "path": "section.ProductCard_card__4WAOg.ProductCard_card_verticalCard__1qP8Z > div.ProductCard_card__info__2M2Ao > h2.ProductCard_card__title__text__uiWLe > a.Link_link__1AZfr.ProductCard_card__title__301JH",
+     "text": "foaming dish soap lemon yuzu scent",
+     "cutMin": 129,
+     "cutMax": 129
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--6accc8a9--aemcoder.aem.page/",
+  "at": "2026-12-16T20:27:12.277Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7848,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "span.store-text > p > a",
+    "x": 117,
+    "y": 6,
+    "w": 123,
+    "h": 18,
+    "text": "my store: portland",
+    "href": "/home/store-search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-panel > div.site-header-burger-col > button.burger",
+    "x": 16,
+    "y": 40,
+    "w": 32,
+    "h": 32,
+    "text": "click to open menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-panel > div.site-header-burger-col > button.burger",
+    "x": 16,
+    "y": 40,
+    "w": 32,
+    "h": 32,
+    "label": "click to open menu",
+    "value": "click to open menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-burger-col > button.burger > img",
+    "x": 19,
+    "y": 46,
+    "w": 26,
+    "h": 20,
+    "text": "",
+    "file": "tj-burger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-logo-col > p > a",
+    "x": 64,
+    "y": 41,
+    "w": 204,
+    "h": 22,
+    "text": "trader joe's logo",
+    "href": "/home"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > a > img",
+    "x": 64,
+    "y": 41,
+    "w": 204,
+    "h": 22,
+    "text": "",
+    "file": "tj-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.site-header-search-col > button.header-action.header-action-search",
+    "x": 268,
+    "y": 36,
+    "w": 32,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "button.header-action.header-action-search > span.header-action-icon > img",
+    "x": 268,
+    "y": 40,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "tj-search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.site-header-list-col > a.header-action.header-action-list",
+    "x": 312,
+    "y": 40,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "href": "/home/shopping-list"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.header-action.header-action-list > span.header-action-icon > img",
+    "x": 317,
+    "y": 42,
+    "w": 23,
+    "h": 27,
+    "text": "",
+    "file": "tj-list"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-card > div.hero-title > h2#the-fearless-flyer-has-landed",
+    "x": 49,
+    "y": 247,
+    "w": 262,
+    "h": 66,
+    "level": 2,
+    "text": "the fearless flyer has landed!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-card > div.hero-description > p",
+    "x": 49,
+    "y": 329,
+    "w": 262,
+    "h": 60,
+    "text": "The Trader Joe’s Fearless Flyer Holiday Guide is stuffed like a stocking with va"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-actions > p.button-wrapper > a.button.primary",
+    "x": 59,
+    "y": 413,
+    "w": 241,
+    "h": 40,
+    "text": "see the products",
+    "href": "/home/ff"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-image-mobile > picture > img",
+    "x": 0,
+    "y": 82,
+    "w": 360,
+    "h": 556,
+    "text": "trader joe's mini mushroom tartelettes; shown on white board",
+    "file": "media_1ac6c7ec828a424de6cd647ed27cf0b266"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.whats-new-container > div.default-content-wrapper > h1#welcome-to-trader-joes",
+    "x": 25,
+    "y": 662,
+    "w": 310,
+    "h": 33,
+    "level": 1,
+    "text": "welcome to trader joe's!"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-header.section-header-icon > div.section-title > h2#whats-new",
+    "x": 25,
+    "y": 751,
+    "w": 310,
+    "h": 22,
+    "level": 2,
+    "text": "what's new?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.whats-new.block > div.carousel.carousel-single > button.carousel-arrow.carousel-arrow-prev",
+    "x": 116,
+    "y": 1171,
+    "w": 32,
+    "h": 32,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.carousel-slide.slick-active > article.post > a.post-link",
+    "x": 26,
+    "y": 807,
+    "w": 308,
+    "h": 262,
+    "text": "uncured calabrese salami and fresh mozzarella swirls",
+    "href": "/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.post-image > picture > img",
+    "x": 33,
+    "y": 814,
+    "w": 294,
+    "h": 200,
+    "text": "",
+    "file": "media_19f5ab15a577be55ad03420bfb596255b5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.post-link > div.post-title > h3#uncured-calabrese-salami-and-fresh-mozzarella-swirls",
+    "x": 26,
+    "y": 1031,
+    "w": 308,
+    "h": 30,
+    "level": 3,
+    "text": "uncured calabrese salami and fresh mozzarella swirls"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.whats-new.block > div.carousel.carousel-single > button.carousel-arrow.carousel-arrow-next",
+    "x": 212,
+    "y": 1171,
+    "w": 32,
+    "h": 32,
+    "text": ""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-header > div.section-title > h2#podcast",
+    "x": 25,
+    "y": 1315,
+    "w": 310,
+    "h": 22,
+    "level": 2,
+    "text": "podcast"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.podcast-showcase > div.podcast-episode > button.btn.btn-circle",
+    "x": 58,
+    "y": 1420,
+    "w": 45,
+    "h": 45,
+    "text": "play episode"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.podcast-info > div.podcast-number > p",
+    "x": 125,
+    "y": 1407,
+    "w": 156,
+    "h": 18,
+    "text": "Trader Joe's Wine Club"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.podcast-info > div.podcast-title > h3#holiday-wines-for-sipping-and-gifting",
+    "x": 125,
+    "y": 1431,
+    "w": 177,
+    "h": 81,
+    "level": 3,
+    "text": "holiday wines for sipping and gifting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.podcast-info > div.podcast-duration > p",
+    "x": 125,
+    "y": 1522,
+    "w": 99,
+    "h": 24,
+    "text": "12 min 57 sec"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.podcast-image > picture > img",
+    "x": 58,
+    "y": 1587,
+    "w": 244,
+    "h": 157,
+    "text": "holiday wines for sipping and gifting image",
+    "file": "media_1bd03514805d66a4f3adc50036a357b1f3"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.podcast-actions > p.button-wrapper > a.button.primary",
+    "x": 88,
+    "y": 1768,
+    "w": 184,
+    "h": 40,
+    "text": "past ‘casts",
+    "href": "/home/podcast"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-header.section-header-icon > div.section-title > h2#believe-eat-or-not-recipes",
+    "x": 25,
+    "y": 1897,
+    "w": 310,
+    "h": 22,
+    "level": 2,
+    "text": "believe-eat-or-not recipes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.recipes.block > div.recipes-slider > button.carousel-arrow.carousel-arrow-prev",
+    "x": 116,
+    "y": 2464,
+    "w": 32,
+    "h": 32,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.recipes-item.recipes-item-clone > article.recipe > a.recipe-link.recipe-tan",
+    "x": -258,
+    "y": 1985,
+    "w": 288,
+    "h": 451,
+    "text": "parmesan tapenade arancini these arancini are impressively easy to assemble, tha",
+    "href": "/home/recipes/parmesan-tapenade-arancini"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.recipe-header > div.recipe-title > h3#parmesan-tapenade-arancini",
+    "x": -236,
+    "y": 2013,
+    "w": 244,
+    "h": 80,
+    "level": 3,
+    "text": "parmesan tapenade arancini"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.recipe-img > picture > img",
+    "x": -258,
+    "y": 2105,
+    "w": 288,
+    "h": 170,
+    "text": "trader joe's frozen brown rice shown in recipe for parmesan ",
+    "file": "media_1eeb640246bfdde044408f86a5009832bf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.recipes-item.recipes-item-1 > article.recipe > a.recipe-link.recipe-tan-white",
+    "x": 36,
+    "y": 1985,
+    "w": 288,
+    "h": 451,
+    "text": "so. good. salted dark chocolate pots de crême a pot de crème , translated from f",
+    "href": "/home/recipes/salted-pots-de-creme"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.recipe-header > div.recipe-title > h3#salted-dark-chocolate-pots-de-crême",
+    "x": 58,
+    "y": 2013,
+    "w": 244,
+    "h": 80,
+    "level": 3,
+    "text": "salted dark chocolate pots de crême"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.recipe-img > picture > img",
+    "x": 36,
+    "y": 2105,
+    "w": 288,
+    "h": 170,
+    "text": "trader joe's portuguese flor de sal used in “salted pots de ",
+    "file": "media_198a49ba1a28276ae71ea415e3f845e0b3"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.recipes-item.recipes-item-2 > article.recipe > a.recipe-link.recipe-tan-blue",
+    "x": 330,
+    "y": 1985,
+    "w": 288,
+    "h": 451,
+    "text": "here we come a-wassailing a sweetened blend of black currant, apple, and lemon j",
+    "href": "/home/recipes/here-we-come-a-wassailing"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.recipe-header > div.recipe-title > h3#here-we-come-a-wassailing",
+    "x": 352,
+    "y": 2013,
+    "w": 244,
+    "h": 80,
+    "level": 3,
+    "text": "here we come a-wassailing"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.recipe-img > picture > img",
+    "x": 330,
+    "y": 2105,
+    "w": 288,
+    "h": 170,
+    "text": "trader joe's winter wassail punch; in a punch bowl, surround",
+    "file": "media_175ddf561f797d6c581db21f6b52606aed"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.recipes.block > div.recipes-slider > button.carousel-arrow.carousel-arrow-next",
+    "x": 212,
+    "y": 2464,
+    "w": 32,
+    "h": 32,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.btn-wrap > p.button-wrapper > a.button.primary",
+    "x": 61,
+    "y": 2528,
+    "w": 238,
+    "h": 40,
+    "text": "see more recipes",
+    "href": "/home/recipes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-header.section-header-icon > div.section-title > h2#and-theres-more",
+    "x": 25,
+    "y": 2600,
+    "w": 310,
+    "h": 22,
+    "level": 2,
+    "text": "and there's more..."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-content > article.article.article-main > a.article-image",
+    "x": 25,
+    "y": 2684,
+    "w": 310,
+    "h": 205,
+    "text": "the storefront of trader joe's #104 in cerritos, california pictured at night wi",
+    "href": "/home/discover/stories/holiday-products-2026"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-image > picture > img",
+    "x": 32,
+    "y": 2691,
+    "w": 296,
+    "h": 191,
+    "text": "the storefront of trader joe's #104 in cerritos, california ",
+    "file": "media_1b6e866f3d53915a769a0197187c228604"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-category-wrap > p > a",
+    "x": 25,
+    "y": 2663,
+    "w": 47,
+    "h": 18,
+    "text": "stories",
+    "href": "/home/discover/stories"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article.article-main > div.article-title > h3#deck-the-halls-with-so-much-good-stuff",
+    "x": 25,
+    "y": 2927,
+    "w": 310,
+    "h": 60,
+    "level": 3,
+    "text": "deck the halls with so much good stuff"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-title > h3#deck-the-halls-with-so-much-good-stuff > a",
+    "x": 25,
+    "y": 2927,
+    "w": 310,
+    "h": 60,
+    "text": "deck the halls with so much good stuff",
+    "href": "/home/discover/stories/holiday-products-2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article.article-main > div.article-date > p",
+    "x": 25,
+    "y": 2901,
+    "w": 310,
+    "h": 18,
+    "text": "November 30, 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article.article-main > div.article-description > p",
+    "x": 25,
+    "y": 2999,
+    "w": 310,
+    "h": 240,
+    "text": "Deck your halls with TJ’s treasures—Fa la la la la, la la la la! See the savings"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.related-secondary-item > article.article.article-secondary > a.article-image",
+    "x": 25,
+    "y": 3312,
+    "w": 310,
+    "h": 200,
+    "text": "illustrated “hot cocoa hedgehog mountain” scene featuring black-and-white hedgeh",
+    "href": "/home/discover/stories/hot-cocoa-hedgehog-mountain"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-image > picture > img",
+    "x": 25,
+    "y": 3312,
+    "w": 310,
+    "h": 200,
+    "text": "illustrated “hot cocoa hedgehog mountain” scene featuring bl",
+    "file": "media_13b723429d181abf55c2fef913b88fc90c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-category-wrap > p > a",
+    "x": 25,
+    "y": 3291,
+    "w": 47,
+    "h": 18,
+    "text": "stories",
+    "href": "/home/discover/stories"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article.article-secondary > div.article-title > h3#hot-cocoa-hedgehog-mountain",
+    "x": 25,
+    "y": 3552,
+    "w": 310,
+    "h": 25,
+    "level": 3,
+    "text": "hot cocoa hedgehog mountain"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-title > h3#hot-cocoa-hedgehog-mountain > a",
+    "x": 25,
+    "y": 3552,
+    "w": 276,
+    "h": 25,
+    "text": "hot cocoa hedgehog mountain",
+    "href": "/home/discover/stories/hot-cocoa-hedgehog-mountain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article.article-secondary > div.article-date > p",
+    "x": 25,
+    "y": 3524,
+    "w": 310,
+    "h": 18,
+    "text": "November 30, 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.related-secondary-item > article.article.article-secondary > a.article-image",
+    "x": 25,
+    "y": 3650,
+    "w": 310,
+    "h": 200,
+    "text": "trader joe’s “bark park!” graphic showing colorful dark chocolate bark packages ",
+    "href": "/home/discover/stories/bark-park"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-image > picture > img",
+    "x": 25,
+    "y": 3650,
+    "w": 310,
+    "h": 200,
+    "text": "trader joe’s “bark park!” graphic showing colorful dark choc",
+    "file": "media_1ad95df9e8d79069129987fcf2caee6cba"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-category-wrap > p > a",
+    "x": 25,
+    "y": 3629,
+    "w": 47,
+    "h": 18,
+    "text": "stories",
+    "href": "/home/discover/stories"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article.article-secondary > div.article-title > h3#bark-park",
+    "x": 25,
+    "y": 3889,
+    "w": 310,
+    "h": 25,
+    "level": 3,
+    "text": "bark park"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-title > h3#bark-park > a",
+    "x": 25,
+    "y": 3889,
+    "w": 86,
+    "h": 25,
+    "text": "bark park",
+    "href": "/home/discover/stories/bark-park"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article.article-secondary > div.article-date > p",
+    "x": 25,
+    "y": 3861,
+    "w": 310,
+    "h": 18,
+    "text": "November 9, 2026"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-side-image > picture > img",
+    "x": 25,
+    "y": 4059,
+    "w": 310,
+    "h": 221,
+    "text": "",
+    "file": "media_17b2858aa302fef957e45e32c65cc6b822"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.related-button > p.button-wrapper > a.button.primary",
+    "x": 25,
+    "y": 3963,
+    "w": 220,
+    "h": 40,
+    "text": "discover more",
+    "href": "/home/discover"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-header > div.section-title > h2#read-it--eat",
+    "x": 25,
+    "y": 4350,
+    "w": 310,
+    "h": 22,
+    "level": 2,
+    "text": "read it & eat"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.editorial-item > div.editorial-title > h3#are-you-cereal-right-now",
+    "x": 79,
+    "y": 4406,
+    "w": 256,
+    "h": 25,
+    "level": 3,
+    "text": "are you cereal right now?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-title > h3#are-you-cereal-right-now > a",
+    "x": 79,
+    "y": 4407,
+    "w": 199,
+    "h": 24,
+    "text": "are you cereal right now?",
+    "href": "/home/discover/stories/are-you-cereal-right-now"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.editorial-item > div.editorial-description > p",
+    "x": 79,
+    "y": 4439,
+    "w": 256,
+    "h": 216,
+    "text": "Have you seen the cereal section at your neighborhood TJ's lately? You’ll find a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.editorial-item > div.editorial-date > p",
+    "x": 79,
+    "y": 4670,
+    "w": 84,
+    "h": 18,
+    "text": "July 28, 2025"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.editorial-item > div.editorial-title > h3#lemon--thyme-triple-berry-pie",
+    "x": 79,
+    "y": 4740,
+    "w": 256,
+    "h": 25,
+    "level": 3,
+    "text": "lemon & thyme triple berry pie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-title > h3#lemon--thyme-triple-berry-pie > a",
+    "x": 79,
+    "y": 4741,
+    "w": 244,
+    "h": 24,
+    "text": "lemon & thyme triple berry pie",
+    "href": "/home/discover/guides/lemon-thyme-triple-berry-pie"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.editorial-item > div.editorial-description > p",
+    "x": 79,
+    "y": 4773,
+    "w": 256,
+    "h": 216,
+    "text": "We believe pie is an everyday food. The proof is in our freezers, where every da"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.editorial-item > div.editorial-date > p",
+    "x": 79,
+    "y": 5004,
+    "w": 76,
+    "h": 18,
+    "text": "July 7, 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-button > p.button-wrapper > a.button.primary",
+    "x": 25,
+    "y": 5074,
+    "w": 288,
+    "h": 40,
+    "text": "guide to... everything",
+    "href": "/home/discover/guides"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.announcements-image > picture > img",
+    "x": 25,
+    "y": 5202,
+    "w": 310,
+    "h": 221,
+    "text": "onion",
+    "file": "media_1eb16573e6816f8f93c97752ae8af57165"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-header > div.section-title > h2#in-case-you-missed-it",
+    "x": 25,
+    "y": 5423,
+    "w": 310,
+    "h": 22,
+    "level": 2,
+    "text": "in case you missed it!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.announcement > div.announcement-category > p",
+    "x": 25,
+    "y": 5479,
+    "w": 310,
+    "h": 18,
+    "text": "Store Openings"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.announcement > div.announcement-title > h3#syracuse-nynow-open",
+    "x": 25,
+    "y": 5529,
+    "w": 310,
+    "h": 24,
+    "level": 3,
+    "text": "syracuse, ny—now open!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.announcement > div.announcement-date > p",
+    "x": 25,
+    "y": 5499,
+    "w": 310,
+    "h": 18,
+    "text": "December 8, 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.announcement > div.announcement-category > p",
+    "x": 25,
+    "y": 5602,
+    "w": 310,
+    "h": 18,
+    "text": "Store Openings"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.announcement > div.announcement-title > h3#riverbank-canow-open",
+    "x": 25,
+    "y": 5652,
+    "w": 310,
+    "h": 24,
+    "level": 3,
+    "text": "riverbank, ca—now open!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.announcement > div.announcement-date > p",
+    "x": 25,
+    "y": 5622,
+    "w": 310,
+    "h": 18,
+    "text": "December 3, 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.announcement > div.announcement-category > p",
+    "x": 25,
+    "y": 5725,
+    "w": 310,
+    "h": 18,
+    "text": "Store Openings"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.announcement > div.announcement-title > h3#joliet-ilnow-open",
+    "x": 25,
+    "y": 5775,
+    "w": 310,
+    "h": 24,
+    "level": 3,
+    "text": "joliet, il—now open!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.announcement > div.announcement-date > p",
+    "x": 25,
+    "y": 5745,
+    "w": 310,
+    "h": 18,
+    "text": "December 3, 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-header.featured-header > div.section-title > h2#so-what-else-is-new",
+    "x": 25,
+    "y": 5904,
+    "w": 310,
+    "h": 22,
+    "level": 2,
+    "text": "so, what else is new?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-slider > div.carousel.carousel-products > button.carousel-arrow.carousel-arrow-prev",
+    "x": 116,
+    "y": 6387,
+    "w": 32,
+    "h": 32,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.carousel-slide.carousel-slide-clone > section.product > a.product-img",
+    "x": -181,
+    "y": 5961,
+    "w": 226,
+    "h": 185,
+    "text": "trader joe's avocado's number guacamole",
+    "href": "/home/products/pdp/avocados-number-guacamole-065355"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.product-img > picture > img",
+    "x": -181,
+    "y": 5971,
+    "w": 226,
+    "h": 164,
+    "text": "trader joe's avocado's number guacamole",
+    "file": "media_14f65fe588e67330683f3ad13fae79ca1c"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-category-text > p > a",
+    "x": -175,
+    "y": 6159,
+    "w": 214,
+    "h": 18,
+    "text": "dip/spread",
+    "href": "/home/products/category/dipspread-71"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-info > div.product-title-text > h2#avocados-number-guacamole",
+    "x": -175,
+    "y": 6181,
+    "w": 214,
+    "h": 82,
+    "level": 2,
+    "text": "avocado's number guacamole"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-title-text > h2#avocados-number-guacamole > a",
+    "x": -181,
+    "y": 6181,
+    "w": 226,
+    "h": 50,
+    "text": "avocado's number guacamole",
+    "href": "/home/products/pdp/avocados-number-guacamole-065355"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-info > div.product-price > p",
+    "x": -50,
+    "y": 6272,
+    "w": 89,
+    "h": 24,
+    "text": "/16 Oz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.carousel-slide.slick-active > section.product > a.product-img",
+    "x": 67,
+    "y": 5961,
+    "w": 226,
+    "h": 185,
+    "text": "trader joe's cranberry & caramel tarte",
+    "href": "/home/products/pdp/cranberry-caramel-tarte-084788"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.product-img > picture > img",
+    "x": 67,
+    "y": 5971,
+    "w": 226,
+    "h": 164,
+    "text": "trader joe's cranberry & caramel tarte",
+    "file": "media_116b992cf473a9773cf1b19e1df92859c4"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-category-text > p > a",
+    "x": 73,
+    "y": 6159,
+    "w": 214,
+    "h": 18,
+    "text": "cool desserts",
+    "href": "/home/products/category/cool-desserts-107"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-info > div.product-title-text > h2#cranberry--caramel-tarte",
+    "x": 73,
+    "y": 6181,
+    "w": 214,
+    "h": 82,
+    "level": 2,
+    "text": "cranberry & caramel tarte"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-title-text > h2#cranberry--caramel-tarte > a",
+    "x": 67,
+    "y": 6181,
+    "w": 226,
+    "h": 50,
+    "text": "cranberry & caramel tarte",
+    "href": "/home/products/pdp/cranberry-caramel-tarte-084788"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-info > div.product-price > p",
+    "x": 198,
+    "y": 6272,
+    "w": 89,
+    "h": 24,
+    "text": "/14 Oz"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-info > div.product-btn-wrap > button.btn.btn-rounded",
+    "x": 113,
+    "y": 6304,
+    "w": 134,
+    "h": 36,
+    "text": "add to list"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.carousel-slide > section.product > a.product-img",
+    "x": 315,
+    "y": 5961,
+    "w": 226,
+    "h": 185,
+    "text": "trader joe's foaming dish soap",
+    "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.product-img > picture > img",
+    "x": 315,
+    "y": 5971,
+    "w": 226,
+    "h": 164,
+    "text": "trader joe's foaming dish soap",
+    "file": "media_14e1e7867efdec3e3c15e543fad540f955"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-category-text > p > a",
+    "x": 321,
+    "y": 6159,
+    "w": 214,
+    "h": 18,
+    "text": "household essentials",
+    "href": "/home/products/category/household-essentials-218"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-info > div.product-title-text > h2#foaming-dish-soap-lemon-yuzu-scent",
+    "x": 321,
+    "y": 6181,
+    "w": 214,
+    "h": 82,
+    "level": 2,
+    "text": "foaming dish soap lemon yuzu scent"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-title-text > h2#foaming-dish-soap-lemon-yuzu-scent > a",
+    "x": 315,
+    "y": 6181,
+    "w": 226,
+    "h": 50,
+    "text": "foaming dish soap lemon yuzu scent",
+    "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-slider > div.carousel.carousel-products > button.carousel-arrow.carousel-arrow-next",
+    "x": 212,
+    "y": 6387,
+    "w": 32,
+    "h": 32,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-img > picture > img",
+    "x": 67,
+    "y": 6449,
+    "w": 227,
+    "h": 326,
+    "text": "",
+    "file": "media_1a7d7c232180286c199903cccbaf75f33e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-button > div.footer-button-text > h2#the-fearless-flyer",
+    "x": 100,
+    "y": 6891,
+    "w": 160,
+    "h": 25,
+    "level": 2,
+    "text": "the fearless flyer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-button-button > p.button-wrapper > a.button.primary",
+    "x": 25,
+    "y": 6924,
+    "w": 310,
+    "h": 38,
+    "text": "read it",
+    "href": "/home/ff"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-button > div.footer-button-text > h2#the-podcast",
+    "x": 126,
+    "y": 6990,
+    "w": 107,
+    "h": 25,
+    "level": 2,
+    "text": "the podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-button-button > p.button-wrapper > a.button.primary",
+    "x": 25,
+    "y": 7023,
+    "w": 310,
+    "h": 38,
+    "text": "listen",
+    "href": "/home/podcast"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-button > div.footer-button-text > h2#recipes",
+    "x": 146,
+    "y": 7089,
+    "w": 67,
+    "h": 25,
+    "level": 2,
+    "text": "recipes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-button-button > p.button-wrapper > a.button.primary",
+    "x": 25,
+    "y": 7122,
+    "w": 310,
+    "h": 38,
+    "text": "try",
+    "href": "/home/recipes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.links-block > div.links-block-header > h3#products",
+    "x": 25,
+    "y": 7231,
+    "w": 74,
+    "h": 22,
+    "level": 3,
+    "text": "products"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.links-block > div.links-block-header > h3#discover",
+    "x": 25,
+    "y": 7278,
+    "w": 71,
+    "h": 22,
+    "level": 3,
+    "text": "discover"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.links-block > div.links-block-header > h3#recipes-1",
+    "x": 25,
+    "y": 7325,
+    "w": 64,
+    "h": 22,
+    "level": 3,
+    "text": "recipes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.links-block > div.links-block-header > h3#who-we-are",
+    "x": 25,
+    "y": 7372,
+    "w": 104,
+    "h": 22,
+    "level": 3,
+    "text": "who we are"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-hedgehog > picture > img",
+    "x": 190,
+    "y": 7411,
+    "w": 400,
+    "h": 164,
+    "text": "",
+    "file": "footer-hedgehog-640"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo.site-footer-logo-mobile > p > a",
+    "x": 75,
+    "y": 7572,
+    "w": 210,
+    "h": 28,
+    "text": "trader joe's logo",
+    "href": "/home"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > a > img",
+    "x": 75,
+    "y": 7572,
+    "w": 210,
+    "h": 23,
+    "text": "",
+    "file": "tj-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-follow-text > p > strong",
+    "x": 25,
+    "y": 7628,
+    "w": 77,
+    "h": 22,
+    "text": "Follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 25,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "text": "podcasts",
+    "href": "/home/podcast"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > a > img",
+    "x": 25,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "text": "podcasts",
+    "file": "podcast"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 65,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "text": "youtube",
+    "href": "/traderjoes"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > a > img",
+    "x": 65,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 105,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "text": "instagram",
+    "href": "/traderjoes/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > a > img",
+    "x": 105,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 145,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "text": "pinterest",
+    "href": "/traderjoes/_created/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > a > img",
+    "x": 145,
+    "y": 7658,
+    "w": 32,
+    "h": 32,
+    "text": "pinterest",
+    "file": "pinterest"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > div.site-footer-copyright > p",
+    "x": 25,
+    "y": 7714,
+    "w": 310,
+    "h": 34,
+    "text": "Copyright © Trader Joe’s 2026. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 25,
+    "y": 7769,
+    "w": 80,
+    "h": 18,
+    "text": "terms of use",
+    "href": "/home/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 115,
+    "y": 7769,
+    "w": 86,
+    "h": 18,
+    "text": "privacy policy",
+    "href": "/home/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 211,
+    "y": 7769,
+    "w": 80,
+    "h": 18,
+    "text": "accessibility",
+    "href": "/home/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 25,
+    "y": 7809,
+    "w": 217,
+    "h": 18,
+    "text": "transparency in supply chains act",
+    "href": "/home/transparency-in-supply-chains-act"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 252,
+    "y": 7809,
+    "w": 70,
+    "h": 18,
+    "text": "contact us",
+    "href": "/home/contact-us"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 13,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 14,
+    "offPage": 224,
+    "textNodes": 255,
+    "controls": 117,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 8,
+     "clipper": "div.recipe-desc",
+     "path": "a.recipe-link.recipe-tan > div.recipe-footer > div.recipe-desc > p",
+     "text": "(plus an egg) to make the flavorful filling. consider this a",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 4,
+     "clipper": "div.carousel-list",
+     "path": "div.product-info > div.product-category-text > p > a",
+     "text": "dip/spread",
+     "cutMin": 175,
+     "cutMax": 181
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 3,
+     "clipper": "div.recipe-desc",
+     "path": "div.recipe-footer > div.recipe-desc > p > strong",
+     "text": "trader joe’s portuguese flor de sal",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.post-description",
+     "path": "li.carousel-slide.slick-active > article.post > div.post-description > p",
+     "text": "the season of holiday gatherings is upon us, and if there’s ",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.carousel-list",
+     "path": "ul.carousel-track > li.carousel-slide.carousel-slide-clone > section.product > a.product-img",
+     "text": "",
+     "cutMin": 181,
+     "cutMax": 181
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "a",
+     "path": "div.product-info > div.product-category-text > p > a",
+     "text": "household essentials",
+     "cutMin": 104,
+     "cutMax": 129
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.recipes-viewport",
+     "path": "ul.recipes-list > li.recipes-item.recipes-item-clone > article.recipe > a.recipe-link.recipe-tan",
+     "text": "delish!parmesan tapenade arancini these arancini are impress",
+     "cutMin": 283,
+     "cutMax": 283
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "li",
+     "path": "div.recipe-footer > div.recipe-complexity > ul > li",
+     "text": "time 20 mins - 25 mins",
+     "cutMin": 131,
+     "cutMax": 131
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.recipes-viewport",
+     "path": "ul.recipes-list > li.recipes-item.recipes-item-2 > article.recipe > a.recipe-link.recipe-tan-blue",
+     "text": "yum!here we come a-wassailing a sweetened blend of black cur",
+     "cutMin": 283,
+     "cutMax": 283
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.recipes-viewport",
+     "path": "a.recipe-link.recipe-tan-blue > div.recipe-header > div.recipe-title > h3#here-we-come-a-wassailing",
+     "text": "here we come a-wassailing",
+     "cutMin": 200,
+     "cutMax": 200
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "li",
+     "path": "div.recipe-footer > div.recipe-complexity > ul > li",
+     "text": "serves 1-20",
+     "cutMin": 63,
+     "cutMax": 63
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.carousel-list",
+     "path": "section.product > div.product-info > div.product-price > p",
+     "text": "/16 oz",
+     "cutMin": 6,
+     "cutMax": 6
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 14,
+     "path": "li.carousel-slide.slick-active > article.post > div.post-description > p",
+     "text": "the season of holiday gatherings is upon us, and if there’s ",
+     "clipper": "div.post-description",
+     "rect": {
+      "l": 26,
+      "t": 1070,
+      "r": 311,
+      "b": 1092,
+      "w": 285,
+      "h": 22
+     },
+     "clip": {
+      "l": 26,
+      "t": 1069,
+      "r": 334,
+      "b": 1141,
+      "w": 308,
+      "h": 72
+     },
+     "lines": 18
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 12,
+     "path": "li.carousel-slide.slick-active > article.post > div.post-description > p",
+     "text": "these swirls make a striking and tasty addition to any charc",
+     "clipper": "div.post-description",
+     "rect": {
+      "l": 124,
+      "t": 1454,
+      "r": 325,
+      "b": 1476,
+      "w": 200,
+      "h": 22
+     },
+     "clip": {
+      "l": 26,
+      "t": 1069,
+      "r": 334,
+      "b": 1141,
+      "w": 308,
+      "h": 72
+     },
+     "lines": 12
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 283,
+     "path": "ul.recipes-list > li.recipes-item.recipes-item-clone > article.recipe > a.recipe-link.recipe-tan",
+     "text": "delish!parmesan tapenade arancini these arancini are impress",
+     "clipper": "div.recipes-viewport",
+     "rect": {
+      "l": -258,
+      "t": 1985,
+      "r": 30,
+      "b": 2436,
+      "w": 288,
+      "h": 451
+     },
+     "clip": {
+      "l": 25,
+      "t": 1953,
+      "r": 335,
+      "b": 2436,
+      "w": 310,
+      "h": 483
+     }
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "a.recipe-link.recipe-tan > div.recipe-footer > div.recipe-desc > p",
+     "text": "(plus an egg) to make the flavorful filling. consider this a",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": -170,
+      "t": 2388,
+      "r": 12,
+      "b": 2410,
+      "w": 182,
+      "h": 22
+     },
+     "clip": {
+      "l": -242,
+      "t": 2291,
+      "r": 14,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 6
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "a.recipe-link.recipe-tan > div.recipe-footer > div.recipe-desc > p",
+     "text": "this recipe was a runner-up in the",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": -194,
+      "t": 2508,
+      "r": 2,
+      "b": 2530,
+      "w": 195,
+      "h": 22
+     },
+     "clip": {
+      "l": -242,
+      "t": 2291,
+      "r": 14,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 131,
+     "path": "div.recipe-footer > div.recipe-complexity > ul > li",
+     "text": "time 20 mins - 25 mins",
+     "clipper": "li",
+     "rect": {
+      "l": -106,
+      "t": 2393,
+      "r": 39,
+      "b": 2411,
+      "w": 145,
+      "h": 18
+     },
+     "clip": {
+      "l": -106,
+      "t": 2392,
+      "r": 14,
+      "b": 2412,
+      "w": 120,
+      "h": 20
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 5,
+     "path": "a.recipe-link.recipe-tan-white > div.recipe-footer > div.recipe-desc > p",
+     "text": ", translated from french, means “pot of cream.” in our “pots",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": 148,
+      "t": 2292,
+      "r": 265,
+      "b": 2314,
+      "w": 118,
+      "h": 22
+     },
+     "clip": {
+      "l": 52,
+      "t": 2291,
+      "r": 308,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 8
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 2,
+     "path": "div.recipe-footer > div.recipe-desc > p > strong",
+     "text": "trader joe’s portuguese flor de sal",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": 52,
+      "t": 2484,
+      "r": 287,
+      "b": 2506,
+      "w": 235,
+      "h": 22
+     },
+     "clip": {
+      "l": 52,
+      "t": 2291,
+      "r": 308,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 2,
+     "path": "a.recipe-link.recipe-tan-white > div.recipe-footer > div.recipe-desc > p",
+     "text": "—the key ingredient that adds depth and balance to every bit",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": 75,
+      "t": 2508,
+      "r": 287,
+      "b": 2530,
+      "w": 212,
+      "h": 22
+     },
+     "clip": {
+      "l": 52,
+      "t": 2291,
+      "r": 308,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 4,
+     "path": "a.recipe-link.recipe-tan-white > div.recipe-footer > div.recipe-desc > p",
+     "text": "for your next dinner party, serve each guest their own pot d",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": 279,
+      "t": 2532,
+      "r": 303,
+      "b": 2554,
+      "w": 24,
+      "h": 22
+     },
+     "clip": {
+      "l": 52,
+      "t": 2291,
+      "r": 308,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 4
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 2,
+     "path": "div.recipe-footer > div.recipe-desc > p > strong",
+     "text": "portuguese flor de sal",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": 178,
+      "t": 2604,
+      "r": 297,
+      "b": 2626,
+      "w": 119,
+      "h": 22
+     },
+     "clip": {
+      "l": 52,
+      "t": 2291,
+      "r": 308,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 3,
+     "path": "a.recipe-link.recipe-tan-white > div.recipe-footer > div.recipe-desc > p",
+     "text": "crock on the table so they can sprinkle these delicate flake",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": 96,
+      "t": 2628,
+      "r": 280,
+      "b": 2650,
+      "w": 184,
+      "h": 22
+     },
+     "clip": {
+      "l": 52,
+      "t": 2291,
+      "r": 308,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 3
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 283,
+     "path": "ul.recipes-list > li.recipes-item.recipes-item-2 > article.recipe > a.recipe-link.recipe-tan-blue",
+     "text": "yum!here we come a-wassailing a sweetened blend of black cur",
+     "clipper": "div.recipes-viewport",
+     "rect": {
+      "l": 330,
+      "t": 1985,
+      "r": 618,
+      "b": 2436,
+      "w": 288,
+      "h": 451
+     },
+     "clip": {
+      "l": 25,
+      "t": 1953,
+      "r": 335,
+      "b": 2436,
+      "w": 310,
+      "h": 483
+     }
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 200,
+     "path": "a.recipe-link.recipe-tan-blue > div.recipe-header > div.recipe-title > h3#here-we-come-a-wassailing",
+     "text": "here we come a-wassailing",
+     "clipper": "div.recipes-viewport",
+     "rect": {
+      "l": 352,
+      "t": 2011,
+      "r": 560,
+      "b": 2054,
+      "w": 208,
+      "h": 43
+     },
+     "clip": {
+      "l": 25,
+      "t": 1953,
+      "r": 335,
+      "b": 2436,
+      "w": 310,
+      "h": 483
+     },
+     "lines": 2
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "a.recipe-link.recipe-tan-blue > div.recipe-footer > div.recipe-desc > p",
+     "text": "a sweetened blend of black currant, apple, and lemon juices,",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": 346,
+      "t": 2292,
+      "r": 597,
+      "b": 2314,
+      "w": 251,
+      "h": 22
+     },
+     "clip": {
+      "l": 346,
+      "t": 2291,
+      "r": 602,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 4
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "div.recipe-footer > div.recipe-desc > p > strong",
+     "text": "trader joe's winter wassail",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": 346,
+      "t": 2388,
+      "r": 553,
+      "b": 2410,
+      "w": 207,
+      "h": 22
+     },
+     "clip": {
+      "l": 346,
+      "t": 2291,
+      "r": 602,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 8,
+     "path": "a.recipe-link.recipe-tan-blue > div.recipe-footer > div.recipe-desc > p",
+     "text": "is a fruit punch whose flavors and aromas evoke the holidays",
+     "clipper": "div.recipe-desc",
+     "rect": {
+      "l": 553,
+      "t": 2388,
+      "r": 580,
+      "b": 2410,
+      "w": 27,
+      "h": 22
+     },
+     "clip": {
+      "l": 346,
+      "t": 2291,
+      "r": 602,
+      "b": 2363,
+      "w": 256,
+      "h": 72
+     },
+     "lines": 9
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 63,
+     "path": "div.recipe-footer > div.recipe-complexity > ul > li",
+     "text": "serves 1-20",
+     "clipper": "li",
+     "rect": {
+      "l": 346,
+      "t": 2393,
+      "r": 423,
+      "b": 2411,
+      "w": 77,
+      "h": 18
+     },
+     "clip": {
+      "l": 346,
+      "t": 2392,
+      "r": 423,
+      "b": 2412,
+      "w": 77,
+      "h": 20
+     },
+     "lines": 1
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 181,
+     "path": "ul.carousel-track > li.carousel-slide.carousel-slide-clone > section.product > a.product-img",
+     "text": "",
+     "clipper": "div.carousel-list",
+     "rect": {
+      "l": -181,
+      "t": 5961,
+      "r": 45,
+      "b": 6146,
+      "w": 226,
+      "h": 185
+     },
+     "clip": {
+      "l": 0,
+      "t": 5960,
+      "r": 360,
+      "b": 6357,
+      "w": 360,
+      "h": 397
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 175,
+     "path": "div.product-info > div.product-category-text > p > a",
+     "text": "dip/spread",
+     "clipper": "div.carousel-list",
+     "rect": {
+      "l": -175,
+      "t": 6159,
+      "r": 39,
+      "b": 6177,
+      "w": 214,
+      "h": 18
+     },
+     "clip": {
+      "l": 0,
+      "t": 5960,
+      "r": 360,
+      "b": 6357,
+      "w": 360,
+      "h": 397
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 181,
+     "path": "div.product-info > div.product-title-text > h2#avocados-number-guacamole > a",
+     "text": "avocado's number guacamole",
+     "clipper": "div.carousel-list",
+     "rect": {
+      "l": -181,
+      "t": 6181,
+      "r": 45,
+      "b": 6231,
+      "w": 226,
+      "h": 50
+     },
+     "clip": {
+      "l": 0,
+      "t": 5960,
+      "r": 360,
+      "b": 6357,
+      "w": 360,
+      "h": 397
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 6,
+     "path": "section.product > div.product-info > div.product-price > p",
+     "text": "/16 oz",
+     "clipper": "div.carousel-list",
+     "rect": {
+      "l": -6,
+      "t": 6275,
+      "r": 39,
+      "b": 6293,
+      "w": 45,
+      "h": 18
+     },
+     "clip": {
+      "l": 0,
+      "t": 5960,
+      "r": 360,
+      "b": 6357,
+      "w": 360,
+      "h": 397
+     },
+     "lines": 1
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 181,
+     "path": "ul.carousel-track > li.carousel-slide > section.product > a.product-img",
+     "text": "",
+     "clipper": "div.carousel-list",
+     "rect": {
+      "l": 315,
+      "t": 5961,
+      "r": 541,
+      "b": 6146,
+      "w": 226,
+      "h": 185
+     },
+     "clip": {
+      "l": 0,
+      "t": 5960,
+      "r": 360,
+      "b": 6357,
+      "w": 360,
+      "h": 397
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 175,
+     "path": "div.product-info > div.product-category-text > p > a",
+     "text": "household essentials",
+     "clipper": "div.carousel-list",
+     "rect": {
+      "l": 321,
+      "t": 6159,
+      "r": 535,
+      "b": 6177,
+      "w": 214,
+      "h": 18
+     },
+     "clip": {
+      "l": 0,
+      "t": 5960,
+      "r": 360,
+      "b": 6357,
+      "w": 360,
+      "h": 397
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 104,
+     "path": "div.product-info > div.product-category-text > p > a",
+     "text": "household essentials",
+     "clipper": "a",
+     "rect": {
+      "l": 321,
+      "t": 6159,
+      "r": 464,
+      "b": 6177,
+      "w": 143,
+      "h": 18
+     },
+     "clip": {
+      "l": 321,
+      "t": 6159,
+      "r": 535,
+      "b": 6177,
+      "w": 214,
+      "h": 18
+     },
+     "lines": 1
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 181,
+     "path": "div.product-info > div.product-title-text > h2#foaming-dish-soap-lemon-yuzu-scent > a",
+     "text": "foaming dish soap lemon yuzu scent",
+     "clipper": "div.carousel-list",
+     "rect": {
+      "l": 315,
+      "t": 6181,
+      "r": 541,
+      "b": 6231,
+      "w": 226,
+      "h": 50
+     },
+     "clip": {
+      "l": 0,
+      "t": 5960,
+      "r": 360,
+      "b": 6357,
+      "w": 360,
+      "h": 397
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 129,
+     "path": "div.product-info > div.product-title-text > h2#foaming-dish-soap-lemon-yuzu-scent > a",
+     "text": "foaming dish soap lemon yuzu scent",
+     "clipper": "a",
+     "rect": {
+      "l": 321,
+      "t": 6180,
+      "r": 489,
+      "b": 6206,
+      "w": 168,
+      "h": 26
+     },
+     "clip": {
+      "l": 315,
+      "t": 6181,
+      "r": 541,
+      "b": 6231,
+      "w": 226,
+      "h": 50
+     },
+     "lines": 2
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "the fearless flyer has landed!",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "welcome to trader joe's!",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "what's new?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "uncured calabrese salami and fresh mozzarella swirls",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "podcast",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "holiday wines for sipping and gifting",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "believe-eat-or-not recipes",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 2,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "salted dark chocolate pots de crême",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 2,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 2
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "and there's more...",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "deck the halls with so much good stuff",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "hot cocoa hedgehog mountain",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "bark park",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "read it & eat",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "are you cereal right now?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "lemon & thyme triple berry pie",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "in case you missed it!",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 17,
+   "heading": "syracuse, ny—now open!",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 18,
+   "heading": "riverbank, ca—now open!",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 19,
+   "heading": "joliet, il—now open!",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 20,
+   "heading": "so, what else is new?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 4,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 2
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 21,
+   "heading": "cranberry & caramel tarte",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 3,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 2,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 1,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"store openings\" in band \"in case you missed it!\" (origin y 5479) not on the served page",
+   "band": 16,
+   "n": 1,
+   "text": "store openings"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"store openings\" in band \"syracuse, ny—now open!\" (origin y 5602) not on the served page",
+   "band": 17,
+   "n": 1,
+   "text": "store openings"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"store openings\" in band \"riverbank, ca—now open!\" (origin y 5725) not on the served page",
+   "band": 18,
+   "n": 1,
+   "text": "store openings"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"trader joe's cranberry & caramel tarte\" served in band \"so, what else is new?\", no origin link or button",
+   "band": 20,
+   "n": 1,
+   "text": "trader joe's cranberry & caramel tarte"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 3,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 4,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 117,
+    "y": 6,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 182,
+    "y": 6,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 68,
+    "y": 245,
+    "w": 224,
+    "h": 37
+   },
+   {
+    "x": 104,
+    "y": 278,
+    "w": 152,
+    "h": 37
+   },
+   {
+    "x": 60,
+    "y": 330,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 71,
+    "y": 350,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 159,
+    "y": 370,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 96,
+    "y": 422,
+    "w": 167,
+    "h": 21
+   },
+   {
+    "x": 26,
+    "y": 660,
+    "w": 308,
+    "h": 37
+   },
+   {
+    "x": 25,
+    "y": 751,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": -284,
+    "y": 1094,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": -284,
+    "y": 1118,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1030,
+    "w": 277,
+    "h": 31
+   },
+   {
+    "x": 26,
+    "y": 1060,
+    "w": 296,
+    "h": 31
+   },
+   {
+    "x": 26,
+    "y": 1070,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1094,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1118,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1118,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 336,
+    "y": 1030,
+    "w": 179,
+    "h": 31
+   },
+   {
+    "x": 336,
+    "y": 1070,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 336,
+    "y": 1094,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 336,
+    "y": 1118,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 336,
+    "y": 1118,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 1315,
+    "w": 66,
+    "h": 22
+   },
+   {
+    "x": 125,
+    "y": 1407,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 125,
+    "y": 1430,
+    "w": 174,
+    "h": 29
+   },
+   {
+    "x": 125,
+    "y": 1457,
+    "w": 114,
+    "h": 29
+   },
+   {
+    "x": 125,
+    "y": 1484,
+    "w": 68,
+    "h": 29
+   },
+   {
+    "x": 125,
+    "y": 1523,
+    "w": 52,
+    "h": 21
+   },
+   {
+    "x": 177,
+    "y": 1523,
+    "w": 47,
+    "h": 21
+   },
+   {
+    "x": 125,
+    "y": 1778,
+    "w": 110,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 1898,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": -73,
+    "y": 2394,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 207,
+    "y": 1961,
+    "w": 82,
+    "h": 18
+   },
+   {
+    "x": 58,
+    "y": 2012,
+    "w": 132,
+    "h": 43
+   },
+   {
+    "x": 58,
+    "y": 2052,
+    "w": 205,
+    "h": 43
+   },
+   {
+    "x": 58,
+    "y": 2092,
+    "w": 71,
+    "h": 43
+   },
+   {
+    "x": 52,
+    "y": 2293,
+    "w": 14,
+    "h": 22
+   },
+   {
+    "x": 66,
+    "y": 2293,
+    "w": 82,
+    "h": 22
+   },
+   {
+    "x": 148,
+    "y": 2293,
+    "w": 118,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 2317,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 2341,
+    "w": 208,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 2394,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 98,
+    "y": 2394,
+    "w": 8,
+    "h": 18
+   },
+   {
+    "x": 203,
+    "y": 2394,
+    "w": 33,
+    "h": 18
+   },
+   {
+    "x": 236,
+    "y": 2394,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 352,
+    "y": 2012,
+    "w": 208,
+    "h": 43
+   },
+   {
+    "x": 352,
+    "y": 2052,
+    "w": 116,
+    "h": 43
+   },
+   {
+    "x": 346,
+    "y": 2293,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 346,
+    "y": 2317,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 346,
+    "y": 2341,
+    "w": 180,
+    "h": 22
+   },
+   {
+    "x": 346,
+    "y": 2394,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 98,
+    "y": 2538,
+    "w": 164,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 2601,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 2664,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 2926,
+    "w": 302,
+    "h": 31
+   },
+   {
+    "x": 25,
+    "y": 2956,
+    "w": 114,
+    "h": 31
+   },
+   {
+    "x": 25,
+    "y": 2901,
+    "w": 124,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 3000,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3024,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3048,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3072,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3096,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3120,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3144,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3168,
+    "w": 210,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3192,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3216,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3291,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 3551,
+    "w": 276,
+    "h": 26
+   },
+   {
+    "x": 25,
+    "y": 3524,
+    "w": 124,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 3629,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 3888,
+    "w": 86,
+    "h": 26
+   },
+   {
+    "x": 25,
+    "y": 3861,
+    "w": 116,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 3972,
+    "w": 146,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 4350,
+    "w": 105,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4408,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4440,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4464,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4488,
+    "w": 245,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4512,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4536,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4560,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4584,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4608,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4632,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4670,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 79,
+    "y": 4742,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4774,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4798,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4822,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4846,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4870,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4894,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4918,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4942,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4966,
+    "w": 49,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 5004,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 5083,
+    "w": 214,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 5423,
+    "w": 180,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 5479,
+    "w": 105,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5530,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 5499,
+    "w": 116,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5602,
+    "w": 105,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5653,
+    "w": 205,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 5622,
+    "w": 116,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5725,
+    "w": 105,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5776,
+    "w": 164,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 5745,
+    "w": 116,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5904,
+    "w": 181,
+    "h": 22
+   },
+   {
+    "x": -6,
+    "y": 6275,
+    "w": 8,
+    "h": 18
+   },
+   {
+    "x": 2,
+    "y": 6275,
+    "w": 16,
+    "h": 18
+   },
+   {
+    "x": 22,
+    "y": 6275,
+    "w": 17,
+    "h": 18
+   },
+   {
+    "x": 73,
+    "y": 6159,
+    "w": 94,
+    "h": 18
+   },
+   {
+    "x": 73,
+    "y": 6180,
+    "w": 189,
+    "h": 26
+   },
+   {
+    "x": 73,
+    "y": 6205,
+    "w": 47,
+    "h": 26
+   },
+   {
+    "x": 198,
+    "y": 6273,
+    "w": 45,
+    "h": 21
+   },
+   {
+    "x": 242,
+    "y": 6275,
+    "w": 8,
+    "h": 18
+   },
+   {
+    "x": 250,
+    "y": 6275,
+    "w": 16,
+    "h": 18
+   },
+   {
+    "x": 270,
+    "y": 6275,
+    "w": 17,
+    "h": 18
+   },
+   {
+    "x": 145,
+    "y": 6314,
+    "w": 81,
+    "h": 16
+   },
+   {
+    "x": 321,
+    "y": 6159,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 321,
+    "y": 6180,
+    "w": 168,
+    "h": 26
+   },
+   {
+    "x": 321,
+    "y": 6205,
+    "w": 163,
+    "h": 26
+   },
+   {
+    "x": 100,
+    "y": 6890,
+    "w": 160,
+    "h": 26
+   },
+   {
+    "x": 147,
+    "y": 6932,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 126,
+    "y": 6989,
+    "w": 107,
+    "h": 26
+   },
+   {
+    "x": 151,
+    "y": 7031,
+    "w": 59,
+    "h": 21
+   },
+   {
+    "x": 146,
+    "y": 7088,
+    "w": 67,
+    "h": 26
+   },
+   {
+    "x": 164,
+    "y": 7130,
+    "w": 31,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 7231,
+    "w": 74,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7278,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7325,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7372,
+    "w": 104,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7628,
+    "w": 77,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7713,
+    "w": 255,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 7730,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 7769,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 115,
+    "y": 7769,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 211,
+    "y": 7769,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 7809,
+    "w": 217,
+    "h": 18
+   },
+   {
+    "x": 252,
+    "y": 7809,
+    "w": 70,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 117,
+    "y": 6,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 182,
+    "y": 6,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 68,
+    "y": 245,
+    "w": 224,
+    "h": 37
+   },
+   {
+    "x": 104,
+    "y": 278,
+    "w": 152,
+    "h": 37
+   },
+   {
+    "x": 60,
+    "y": 330,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 71,
+    "y": 350,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 159,
+    "y": 370,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 96,
+    "y": 422,
+    "w": 167,
+    "h": 21
+   },
+   {
+    "x": 26,
+    "y": 660,
+    "w": 308,
+    "h": 37
+   },
+   {
+    "x": 25,
+    "y": 751,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1030,
+    "w": 277,
+    "h": 31
+   },
+   {
+    "x": 26,
+    "y": 1060,
+    "w": 296,
+    "h": 31
+   },
+   {
+    "x": 26,
+    "y": 1070,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1094,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1118,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1118,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 1315,
+    "w": 66,
+    "h": 22
+   },
+   {
+    "x": 125,
+    "y": 1407,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 125,
+    "y": 1430,
+    "w": 174,
+    "h": 29
+   },
+   {
+    "x": 125,
+    "y": 1457,
+    "w": 114,
+    "h": 29
+   },
+   {
+    "x": 125,
+    "y": 1484,
+    "w": 68,
+    "h": 29
+   },
+   {
+    "x": 125,
+    "y": 1523,
+    "w": 99,
+    "h": 21
+   },
+   {
+    "x": 125,
+    "y": 1777,
+    "w": 110,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 1897,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": -106,
+    "y": 2393,
+    "w": 145,
+    "h": 18
+   },
+   {
+    "x": 207,
+    "y": 1960,
+    "w": 82,
+    "h": 18
+   },
+   {
+    "x": 58,
+    "y": 2011,
+    "w": 132,
+    "h": 43
+   },
+   {
+    "x": 58,
+    "y": 2051,
+    "w": 205,
+    "h": 43
+   },
+   {
+    "x": 58,
+    "y": 2091,
+    "w": 71,
+    "h": 43
+   },
+   {
+    "x": 52,
+    "y": 2292,
+    "w": 14,
+    "h": 22
+   },
+   {
+    "x": 66,
+    "y": 2292,
+    "w": 82,
+    "h": 22
+   },
+   {
+    "x": 148,
+    "y": 2292,
+    "w": 118,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 2316,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 2340,
+    "w": 208,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 2393,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 203,
+    "y": 2393,
+    "w": 105,
+    "h": 18
+   },
+   {
+    "x": 352,
+    "y": 2011,
+    "w": 208,
+    "h": 43
+   },
+   {
+    "x": 352,
+    "y": 2051,
+    "w": 116,
+    "h": 43
+   },
+   {
+    "x": 346,
+    "y": 2292,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 346,
+    "y": 2316,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 346,
+    "y": 2340,
+    "w": 180,
+    "h": 22
+   },
+   {
+    "x": 346,
+    "y": 2393,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 98,
+    "y": 2537,
+    "w": 164,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 2600,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 2663,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 2926,
+    "w": 302,
+    "h": 31
+   },
+   {
+    "x": 25,
+    "y": 2956,
+    "w": 114,
+    "h": 31
+   },
+   {
+    "x": 25,
+    "y": 2901,
+    "w": 124,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 3000,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3024,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3048,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3072,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3096,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3120,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3144,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3168,
+    "w": 210,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3192,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3216,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 3291,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 3551,
+    "w": 276,
+    "h": 26
+   },
+   {
+    "x": 25,
+    "y": 3524,
+    "w": 124,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 3629,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 3888,
+    "w": 86,
+    "h": 26
+   },
+   {
+    "x": 25,
+    "y": 3861,
+    "w": 116,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 3972,
+    "w": 146,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 4350,
+    "w": 105,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4408,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4440,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4464,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4488,
+    "w": 245,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4512,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4536,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4560,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4584,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4608,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4632,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4670,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 79,
+    "y": 4742,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4774,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4798,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4822,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4846,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4870,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4894,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4918,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4942,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4966,
+    "w": 49,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 5004,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 5083,
+    "w": 214,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 5423,
+    "w": 180,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 5479,
+    "w": 105,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5530,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 5499,
+    "w": 116,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5602,
+    "w": 105,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5653,
+    "w": 205,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 5622,
+    "w": 116,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5725,
+    "w": 105,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5776,
+    "w": 164,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 5745,
+    "w": 116,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 5904,
+    "w": 181,
+    "h": 22
+   },
+   {
+    "x": -6,
+    "y": 6275,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 73,
+    "y": 6159,
+    "w": 94,
+    "h": 18
+   },
+   {
+    "x": 73,
+    "y": 6180,
+    "w": 189,
+    "h": 26
+   },
+   {
+    "x": 73,
+    "y": 6205,
+    "w": 47,
+    "h": 26
+   },
+   {
+    "x": 198,
+    "y": 6273,
+    "w": 45,
+    "h": 21
+   },
+   {
+    "x": 242,
+    "y": 6275,
+    "w": 45,
+    "h": 18
+   },
+   {
+    "x": 145,
+    "y": 6314,
+    "w": 81,
+    "h": 16
+   },
+   {
+    "x": 321,
+    "y": 6159,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 321,
+    "y": 6180,
+    "w": 168,
+    "h": 26
+   },
+   {
+    "x": 321,
+    "y": 6205,
+    "w": 163,
+    "h": 26
+   },
+   {
+    "x": 100,
+    "y": 6890,
+    "w": 160,
+    "h": 26
+   },
+   {
+    "x": 147,
+    "y": 6932,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 126,
+    "y": 6989,
+    "w": 107,
+    "h": 26
+   },
+   {
+    "x": 151,
+    "y": 7031,
+    "w": 59,
+    "h": 21
+   },
+   {
+    "x": 146,
+    "y": 7088,
+    "w": 67,
+    "h": 26
+   },
+   {
+    "x": 164,
+    "y": 7130,
+    "w": 31,
+    "h": 21
+   },
+   {
+    "x": 25,
+    "y": 7231,
+    "w": 74,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7278,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7325,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7372,
+    "w": 104,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7628,
+    "w": 77,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 7713,
+    "w": 255,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 7730,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 7769,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 115,
+    "y": 7769,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 211,
+    "y": 7769,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": 7809,
+    "w": 217,
+    "h": 18
+   },
+   {
+    "x": 252,
+    "y": 7809,
+    "w": 70,
+    "h": 18
+   }
+  ]
+ }
+}

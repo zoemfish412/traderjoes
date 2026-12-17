@@ -1,0 +1,435 @@
+{
+  "a": "stardust/replica/gates/all-1440/home/origin.png",
+  "b": "stardust/replica/gates/all-1440/home/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5924,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 5466,
+  "pct": 0.06,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/home/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0.27,
+  "textBoxes": 217,
+  "textPixels": 826652,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.1
+    },
+    {
+      "y0": 5500,
+      "y1": 5924,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.06,
+    "differingPixels": 5466,
+    "compared": {
+      "width": 1440,
+      "height": 5924,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 5500,
+        "y1": 5924,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 0.08,
+      "steps": 1,
+      "totalShift": 1
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--6accc8a9--aemcoder.aem.page/",
+    "key": {
+      "v": 3,
+      "build": "https://main--6accc8a9--aemcoder.aem.page/",
+      "source": "https://www.traderjoes.com/home",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "770e28f1c9cb5af9",
+      "options": "6e1c66debcc9236f",
+      "reference": "b268b21b7d7f9a8c",
+      "archetype": "b64fc5fac3c6555d",
+      "captures": "a7fc60d540b66758",
+      "instruments": "5014c7b0f991df80",
+      "page content": "704377a883fa5b81",
+      "shared code": "46cad677f2795715",
+      "block announcements": "7fa95b2cee06e08f",
+      "block hero": "8cd58960130f2751",
+      "block more-articles": "4203622805c82298",
+      "block podcast": "75671c19cc7e7683",
+      "block product-carousel": "6efd8eafeaeae0a0",
+      "block read-it-eat": "4c4ba344be12c3f6",
+      "block recipes": "b2d41102ff99e60a",
+      "block whats-new": "cc7fcbdb0bfb4c4b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 3,
+          "missingButtons": 3,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 3,
+          "findings": 9,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 11,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 34,
+          "offPage": 109,
+          "textNodes": 242,
+          "controls": 151,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 8,
+            "clipper": "div.post-description",
+            "path": "li.carousel-slide.carousel-slide-clone > article.post > div.post-description > p",
+            "text": "on the one hand, we understand the argument of “if it ain’t ",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 6,
+            "clipper": "div.carousel-list",
+            "path": "div.product-info > div.product-category-text > p > a",
+            "text": "dip/spread",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 6,
+            "clipper": "a",
+            "path": "div.product-info > div.product-category-text > p > a",
+            "text": "dip/spread",
+            "cutMin": 0,
+            "cutMax": 8
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.carousel-list",
+            "path": "ul.carousel-track > li.carousel-slide.carousel-slide-clone > article.post > a.post-link",
+            "text": "dark & milk chocolate peanut butter & salted fudge cups",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.carousel-list",
+            "path": "li.carousel-slide.carousel-slide-clone > section.product > div.product-img > a.product-img-link",
+            "text": "",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.carousel-list",
+            "path": "div.product-info > div.product-price > p > strong.product-price-value",
+            "text": "$4.99",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.carousel-list",
+            "path": "div.product-info > div.product-price > p > span.product-price-unit",
+            "text": "/16 oz",
+            "cutMin": 0,
+            "cutMax": 36
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.carousel-list",
+            "path": "section.product > div.product-info > div.product-btn-wrap > button.btn.btn-rounded",
+            "text": "add to list",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.carousel-list",
+            "path": "section.product > div.product-info > div.product-btn-wrap > button.btn.btn-rounded",
+            "text": "add to list",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.recipe-desc",
+            "path": "a.recipe-link.recipe-tan-blue > div.recipe-footer > div.recipe-desc > p",
+            "text": "a sweetened blend of black currant, apple, and lemon juices,",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "article.post > a.post-link > div.post-title > h3#dark--milk-chocolate-peanut-butter--salted-fudge-cups",
+            "text": "dark & milk chocolate peanut butter & salted fudge cups",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "article.post > a.post-link > div.post-title > h3#holiday-joe-joes",
+            "text": "holiday joe-joe's",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "article.post > a.post-link > div.post-title > h3#organic-pomegranate-twist-drink-mixer",
+            "text": "organic pomegranate twist drink mixer",
+            "cutMin": 487,
+            "cutMax": 487
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.recipe-desc",
+            "path": "div.recipe-footer > div.recipe-desc > p > strong",
+            "text": "trader joe's winter wassail",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "li",
+            "path": "div.recipe-footer > div.recipe-complexity > ul > li",
+            "text": "time 20 mins - 25 mins",
+            "cutMin": 25,
+            "cutMax": 25
+          }
+        ],
+        "origin": {
+          "textClipped": 8,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 26,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 33,
+          "offPage": 120,
+          "textNodes": 279,
+          "controls": 139,
+          "total": 8
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 16,
+          "within": 117,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T22:50:53.350Z"
+  }
+}

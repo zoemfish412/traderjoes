@@ -1,0 +1,91 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/home-360/live-snapshot.json (frozen 2026-12-16T19:21:58.656Z) — no live navigation
+root "main"
+  source: 219 text nodes — 33 headings, 22 eyebrows, 41 CTAs, 123 body; 45 img
+  build: 187 text nodes — 27 headings, 18 eyebrows, 43 CTAs, 99 body; 41 img
+  editable texts (outermost h*/p/ul/ol): source 70 / build 21
+  attributes (placeholder/aria-label/title): source 52 / build 44; icons: source 21 / build 22
+root "header"
+  source: 57 text nodes — 0 headings, 1 eyebrows, 47 CTAs, 9 body; 18 img
+  build: 57 text nodes — 0 headings, 1 eyebrows, 47 CTAs, 9 body; 18 img
+  editable texts (outermost h*/p/ul/ol): source 11 / build 11
+  attributes (placeholder/aria-label/title): source 41 / build 41; icons: source 4 / build 4
+root "footer"
+  source: 38 text nodes — 7 headings, 0 eyebrows, 29 CTAs, 2 body; 8 img
+  build: 38 text nodes — 7 headings, 0 eyebrows, 29 CTAs, 2 body; 8 img
+  editable texts (outermost h*/p/ul/ol): source 14 / build 14
+  attributes (placeholder/aria-label/title): source 36 / build 36; icons: source 4 / build 4
+
+Findings: 70 (11 structural 🔴)
+Tiers: looks-same 🔴 11 · nothing-lost 🟡 5 · accepted 🟢 0 (owner 0, auto 0) · advisory 54
+  🔴 MISSING HEADING [main]: source heading "Chocolat Glacé Frozen Dessert" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [main]: source eyebrow "Yum!" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING HEADING [main]: source heading "Here We Come A-Wassailing" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [main]: source eyebrow "Delish!" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING HEADING [main]: source heading "Parmesan Tapenade Arancini" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [main]: source eyebrow "So. Good." has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING HEADING [main]: source heading "Salted Dark Chocolate Pots de Crême" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [main]: source eyebrow "Yum!" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING HEADING [main]: source heading "Here We Come A-Wassailing" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [main]: source eyebrow "Delish!" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING HEADING [main]: source heading "Parmesan Tapenade Arancini" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🟠 EXTRA [main]: build cta "Juices & More" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Sparkling Apple Cider" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build eyebrow "add to list" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [main]: source body "Arranged in lovely, wave-like layers, a bit like"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Whether you need a fun dessert for a big holiday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "A sweetened blend of black currant, apple, and l"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Trader Joe's Winter Wassail"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Serves 1-20"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Time 10 mins"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "These Arancini are impressively easy to assemble"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Trader Joe's Frozen Brown Rice"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "TJ’s Parmesan Tapenade"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "This recipe was a runner-up in the and was creat"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "2026 Store Recipe Contest"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Store #132"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Serves 7"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Time 20 mins - 25 mins"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "A , translated from French, means “pot of cream."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "pot de crème"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Trader Joe’s Portuguese Flor de Sal"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "For your next dinner party, serve each guest the"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Portuguese Flor de Sal"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Serves 6"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Time 2 h 40 mins"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "A sweetened blend of black currant, apple, and l"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Trader Joe's Winter Wassail"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Serves 1-20"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Time 10 mins"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "These Arancini are impressively easy to assemble"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Trader Joe's Frozen Brown Rice"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "TJ’s Parmesan Tapenade"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "This recipe was a runner-up in the and was creat"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "2026 Store Recipe Contest"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Store #132"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Serves 7"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Time 20 mins - 25 mins"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [main]: build body "1" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "2" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "3" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "4" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "5" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "$3.49" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "/ 25.4 Fl Oz" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "1" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "2" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [main]: build has 21 outermost editable element(s) vs 70 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING ARIA-LABEL [main]: source <a> aria-label="Yum! Here We Come A-Wassailing" has no build <a> with that aria-label (build <a> aria-labels: "So. Good. Salted Dark Chocolate Pots de ", "Yum! Here We Come A-Wassailing", "Delish! Parmesan Tapenade Arancini"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <img> title="Trader Joe's Winter Wassail Punch; in a punch bo" has no build <img> with that title (build <img> titles: "Trader Joe's Mini Mushroom Tartelettes; ", "What's New?", "Holiday Wines for Sipping and Gifting im"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <a> aria-label="Delish! Parmesan Tapenade Arancini" has no build <a> with that aria-label (build <a> aria-labels: "So. Good. Salted Dark Chocolate Pots de ", "Yum! Here We Come A-Wassailing", "Delish! Parmesan Tapenade Arancini"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <img> title="Trader Joe's frozen Brown Rice shown in recipe f" has no build <img> with that title (build <img> titles: "Trader Joe's Mini Mushroom Tartelettes; ", "What's New?", "Holiday Wines for Sipping and Gifting im"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <a> aria-label="So. Good. Salted Dark Chocolate Pots de Crême" has no build <a> with that aria-label (build <a> aria-labels: "So. Good. Salted Dark Chocolate Pots de ", "Yum! Here We Come A-Wassailing", "Delish! Parmesan Tapenade Arancini"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <img> title="Trader Joe's Portuguese Flor de Sal used in “Sal" has no build <img> with that title (build <img> titles: "Trader Joe's Mini Mushroom Tartelettes; ", "What's New?", "Holiday Wines for Sipping and Gifting im"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <a> aria-label="Yum! Here We Come A-Wassailing" has no build <a> with that aria-label (build <a> aria-labels: "So. Good. Salted Dark Chocolate Pots de ", "Yum! Here We Come A-Wassailing", "Delish! Parmesan Tapenade Arancini"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <img> title="Trader Joe's Winter Wassail Punch; in a punch bo" has no build <img> with that title (build <img> titles: "Trader Joe's Mini Mushroom Tartelettes; ", "What's New?", "Holiday Wines for Sipping and Gifting im"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <a> aria-label="Delish! Parmesan Tapenade Arancini" has no build <a> with that aria-label (build <a> aria-labels: "So. Good. Salted Dark Chocolate Pots de ", "Yum! Here We Come A-Wassailing", "Delish! Parmesan Tapenade Arancini"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <img> title="Trader Joe's frozen Brown Rice shown in recipe f" has no build <img> with that title (build <img> titles: "Trader Joe's Mini Mushroom Tartelettes; ", "What's New?", "Holiday Wines for Sipping and Gifting im"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA TITLE [main]: build <img> title="Trader Joe's Sparkling Apple Cider" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <span> title="category Juices & More" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [main]: build inline svg 0 0 22 22 / 1 shape(s) (22×22) at "add to list" has no source source. Build-only icon — confirm it is intended.

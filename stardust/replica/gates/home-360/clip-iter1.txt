@@ -1,0 +1,5 @@
+clip-probe http://localhost:8791/home-proposed.html @ 360px — docH 7848, 218 text nodes, 118 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×1     in h3.post__title  li.carousel__slide.is-active > article.post > a.post__link > h3.post__title  "uncured calabrese salami and fresh mozzarella swirls"  cut 30px
+  🔴 TEXT CLIPPED           ×1     in h3.recipe__title  article.recipe > a.recipe__link.recipe--tan-white > header.recipe__header > h3.recipe__title  "salted dark chocolate pots de crême"  cut 41px
+Clipped: 2 (text clipped 2, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 11, collapsed 0, scroll-hidden 0, horizontal 12)
+json → stardust/replica/gates/home-360/clip-iter1.json

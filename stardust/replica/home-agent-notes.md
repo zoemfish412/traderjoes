@@ -1,0 +1,25 @@
+# home agent notes
+- 18:21 start Phase 3/4 for home
+- cap-probe --write-sizing done: shell 1074 (pad 25 → content 1024)
+- curl to traderjoes.com assets 403 (Akamai); harvested via live-session page responses (stardust/.work/tools/harvest.mjs) → stardust/.work/harvest, CSS → stardust/.work/source-css
+- assets copied to stardust/prototypes/assets/{img,fonts}; fonts: Cerebri Sans R/B, Kalam R (clientlib), freight-text-pro 400/500/500i/700 (Typekit)
+- cookie banner is fixed-bottom outside main; gate built-in consent list lacks 'Got It' → plan --consent 'button:has-text("Got It")' both sides
+- lifted CSS read via css-rules (header, bookmark nav, hero, button, cookie, section, post, slick/wrap, podcast, recipe, editorial, related, article, announcement, product card, footer)
+- recipe-card data-URI backgrounds extracted → assets/img/recipe-lines-{a,b}.png, recipe-tape.png; icons = live inline SVGs (stardust/.work/svgs/clean-N.svg)
+- authoring home-proposed.html in parts; SVG placeholders @@SVG:n@@ substituted by perl after
+- 18:36 HTML/CSS/JS authored (first pass)
+- server: python3 http.server 8791 PID 4296
+- 18:39 source-spec compare 1440 exit 0
+- fonts: self-hosted captured faces; R-01 register entry (deferred) + fonts-licensing.md
+- 18:43 source-spec compare exit 0 at 1440 and 360 (deviation: one leading product clone carries text because the live clone is unclipped & in the spec)
+- 18:43 gate 1440 iter1 started (--full --main main --consent 'button:has-text("Got It")')
+- mirrored live hidden DOM per granularity-parity policy: slick clones (aria-hidden, like live) for What's New/products, hidden mega-nav in header (burger toggles it); recipe card parts as block elements
+- iter1 1440: pixel 0.02% PASS, |Δh| 1, overflow ok, content-diff 81🔴/38🟡 (clones + hidden mega-nav + img titles), chrome-parity 3 deltas, Clipped 7 → fixed off-round with snapshot-backed probes (content-diff 0/0, chrome-parity quiet)
+- iter2 1440: pixel 0.04%, content-diff 0/0, chrome ✓, Clipped 7 (6 = rotated-card AABB artifact, 1 = 84px Kalam h3) → max-height 80 + contain:paint on rotated cards; clip-probe 0 verified on test copy, band diff 0.23% AA only
+- NOTE: --full rounds spawn up to 6 Chromiums; use RUN_BG_SLOTS=3 from now on
+- 1440 iter3: all probes pass except header contract NOT RECORDED → chrome-explore contract recorded; header compare 3 rounds then CAPPED (9 owner: store-locator API panel; 5 accept-residual: FF flipbook, mega-nav open crop); rounds.mjs decide extend for 1440
+- 19:18 1440 iter4 PASS (exit 0): pixel see log, content-diff 0/0, chrome ✓, Clipped 0, header CAPPED
+- cap-probe --against: FAIL (products slider 786 vs 762) → wrapped carousel in 762px slider → PASS; complexity-item clip via overflow-x:clip
+- 360 iter1: pixel 0.11%, Δh 1, content-diff 11🔴/5🟡 (live 360 slick clones differ per breakpoint; dots absent), Clipped 2 → JS rebuilds clones per breakpoint, contain:paint clamps; off-round probes clean
+- motion: observed live (header_sticky top .25s, 2 carousel track transform .5s, recipe hover lift+shadow .25s, slick-active/current class states); implemented; motion-compare 7 parity / 0 missing; 7 dead on live (button/post/product/article hovers, widget frames)
+- 19:33 final: 1440 iter5 PASS (0.13%), 360 iter3 PASS (0.11%), gate-all PASS both, progress.json written, server PID 4296 stopped

@@ -1,0 +1,223 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-16T19:54:41.975Z",
+ "source": "https://www.traderjoes.com/home",
+ "build": "http://localhost:3000/",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  360,
+  1440
+ ],
+ "stage": "local-build",
+ "round": {
+  "label": "compare-2",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 13,
+  "warn": 4,
+  "decided": 0,
+  "classed": 13
+ },
+ "findings": [
+  {
+   "key": "panel-content@360 My Store: Portland [click]",
+   "width": 360,
+   "path": "My Store: Portland",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "error",
+   "detail": "the source panel has an input, the build none",
+   "classed": {
+    "class": "owner",
+    "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+   }
+  },
+  {
+   "key": "keyboard@360 My Store: Portland [key]",
+   "width": 360,
+   "path": "My Store: Portland",
+   "action": "key",
+   "id": "keyboard",
+   "severity": "error",
+   "detail": "Tab moves into the panel on the source, not on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+   }
+  },
+  {
+   "key": "control-missing@360 My Store: Portland > Search",
+   "width": 360,
+   "path": "My Store: Portland > Search",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source search control opens on click; the build has no control named \"Search\" or of family search",
+   "classed": {
+    "class": "owner",
+    "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+   }
+  },
+  {
+   "key": "control-missing@360 Click to open menu > Read it!",
+   "width": 360,
+   "path": "Click to open menu > Read it!",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source menu control opens on key; the build has no control named \"Read it!\"",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Read it! opens the Fearless Flyer flipbook viewer on the source (a JS widget, dynamics row); at delivery it is an authored /nav link to /home/ff styled as the button — same residual as the prototype stage (state-missing/keyboard Read it!), now seen as a link instead of an inert button"
+   }
+  },
+  {
+   "key": "link-href@360 search [submit]",
+   "width": 360,
+   "path": "search",
+   "id": "link-href",
+   "action": "submit",
+   "severity": "warn",
+   "detail": "submits to /home on the source, /home/search?q={q} on the build"
+  },
+  {
+   "key": "budget-truncated@360 (source)",
+   "width": 360,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "panel-content@1440 My Store: Portland [click]",
+   "width": 1440,
+   "path": "My Store: Portland",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "error",
+   "detail": "the source panel has an input, the build none",
+   "classed": {
+    "class": "owner",
+    "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+   }
+  },
+  {
+   "key": "keyboard@1440 My Store: Portland [key]",
+   "width": 1440,
+   "path": "My Store: Portland",
+   "action": "key",
+   "id": "keyboard",
+   "severity": "error",
+   "detail": "Tab moves into the panel on the source, not on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+   }
+  },
+  {
+   "key": "control-missing@1440 My Store: Portland > Search",
+   "width": 1440,
+   "path": "My Store: Portland > Search",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source search control opens on click; the build has no control named \"Search\" or of family search",
+   "classed": {
+    "class": "owner",
+    "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+   }
+  },
+  {
+   "key": "control-missing@1440 My Store: Portland > Close",
+   "width": 1440,
+   "path": "My Store: Portland > Close",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source menu control opens on hover; the build has no control named \"Close\"",
+   "classed": {
+    "class": "owner",
+    "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+   }
+  },
+  {
+   "key": "control-missing@1440 Click to open menu > Read it!",
+   "width": 1440,
+   "path": "Click to open menu > Read it!",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source menu control opens on click; the build has no control named \"Read it!\"",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Read it! opens the Fearless Flyer flipbook viewer on the source (a JS widget, dynamics row); at delivery it is an authored /nav link to /home/ff styled as the button — same residual as the prototype stage (state-missing/keyboard Read it!), now seen as a link instead of an inert button"
+   }
+  },
+  {
+   "key": "link-href@1440 search [submit]",
+   "width": 1440,
+   "path": "search",
+   "id": "link-href",
+   "action": "submit",
+   "severity": "warn",
+   "detail": "submits to /home on the source, /home/search?q={q} on the build"
+  },
+  {
+   "key": "budget-truncated@1440 (source)",
+   "width": 1440,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "panel-visual@360 My Store: Portland [click]",
+   "width": 360,
+   "path": "My Store: Portland",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 68.0% (bar 2%; source 360×40, build 360×120; texture 15% thick)",
+   "classed": {
+    "class": "owner",
+    "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+   }
+  },
+  {
+   "key": "panel-visual@360 Click to open menu [click]",
+   "width": 360,
+   "path": "Click to open menu",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 22.0% (bar 2%; source 310×767, build 360×762; texture 36% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "mega-nav open state implemented with the full captured link set and lifted CSS, but its panel geometry (source crop 987x596 / 310x767) is approximated; residual open-state pixel delta logged"
+   }
+  },
+  {
+   "key": "panel-visual@1440 My Store: Portland [click]",
+   "width": 1440,
+   "path": "My Store: Portland",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 84.7% (bar 2%; source 1440×40, build 674×120; texture 15% thick)",
+   "classed": {
+    "class": "owner",
+    "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+   }
+  },
+  {
+   "key": "panel-visual@1440 Click to open menu [click]",
+   "width": 1440,
+   "path": "Click to open menu",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 56.7% (bar 2%; source 987×596, build 1440×808; texture 74% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "mega-nav open state implemented with the full captured link set and lifted CSS, but its panel geometry (source crop 987x596 / 310x767) is approximated; residual open-state pixel delta logged"
+   }
+  }
+ ]
+}

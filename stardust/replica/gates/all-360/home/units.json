@@ -1,0 +1,3146 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T22:51:45.114Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.traderjoes.com/home",
+  "at": "2026-12-16T19:21:58.656Z",
+  "docH": 7849
+ },
+ "eds": {
+  "url": "https://main--6accc8a9--aemcoder.aem.page/",
+  "at": "2026-12-16T22:51:45.054Z",
+  "docH": 7848
+ },
+ "results": [
+  {
+   "sel": "[class*=\"Carousel_single\"] .slick-slide:not(.slick-cloned)=.whats-new .carousel-slide:not(.carousel-slide-clone)",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list > div.slick-track > div.slick-slide.slick-active"
+     },
+     "eds": {
+      "path": "div.carousel-list > ul.carousel-track > li.carousel-slide.slick-active"
+     },
+     "rows": [
+      {
+       "key": "link:uncured calabrese salami and fresh mozza",
+       "role": "link",
+       "text": "uncured calabrese salami and fresh mozzarella swirls",
+       "edsText": "uncured calabrese salami and fresh mozzarella swirls",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 0,
+        "w": 308,
+        "h": 262
+       },
+       "eds": {
+        "x": 1,
+        "y": 0,
+        "w": 308,
+        "h": 262,
+        "sel": "a.post-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture.Post_image__33X7H#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 0,
+        "w": 308,
+        "h": 214
+       },
+       "eds": {
+        "x": 1,
+        "y": 0,
+        "w": 308,
+        "h": 214,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.Post_image__img__LNyTs#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 8,
+        "y": 7,
+        "w": 294,
+        "h": 200
+       },
+       "eds": {
+        "x": 8,
+        "y": 7,
+        "w": 294,
+        "h": 200,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:uncured calabrese salami and fresh mozza",
+       "role": "heading",
+       "text": "uncured calabrese salami and fresh mozzarella swirls",
+       "edsText": "uncured calabrese salami and fresh mozzarella swirls",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 224,
+        "w": 308,
+        "h": 30
+       },
+       "eds": {
+        "x": 1,
+        "y": 224,
+        "w": 308,
+        "h": 30,
+        "sel": "h3#uncured-calabrese-salami-and-fresh-mozzarella-swirls",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/30/700",
+        "eds": "24/30/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 25,
+       "y": 807,
+       "w": 310,
+       "h": 334
+      },
+      "eds": {
+       "x": 25,
+       "y": 807,
+       "w": 310,
+       "h": 334
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list > div.slick-track > div.slick-slide"
+     },
+     "eds": {
+      "path": "div.carousel-list > ul.carousel-track > li.carousel-slide"
+     },
+     "rows": [
+      {
+       "key": "link:holiday joe-joe's",
+       "role": "link",
+       "text": "holiday joe-joe's",
+       "edsText": "holiday joe-joe's",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 0,
+        "w": 308,
+        "h": 262
+       },
+       "eds": {
+        "x": 1,
+        "y": 0,
+        "w": 308,
+        "h": 262,
+        "sel": "a.post-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture.Post_image__33X7H#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 0,
+        "w": 308,
+        "h": 214
+       },
+       "eds": {
+        "x": 1,
+        "y": 0,
+        "w": 308,
+        "h": 214,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.Post_image__img__LNyTs#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 8,
+        "y": 7,
+        "w": 294,
+        "h": 200
+       },
+       "eds": {
+        "x": 8,
+        "y": 7,
+        "w": 294,
+        "h": 200,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:holiday joe-joe's",
+       "role": "heading",
+       "text": "holiday joe-joe's",
+       "edsText": "holiday joe-joe's",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 224,
+        "w": 308,
+        "h": 30
+       },
+       "eds": {
+        "x": 1,
+        "y": 224,
+        "w": 308,
+        "h": 30,
+        "sel": "h3#holiday-joe-joes",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "24/30/700",
+        "eds": "24/30/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 335,
+       "y": 807,
+       "w": 310,
+       "h": 334
+      },
+      "eds": {
+       "x": 335,
+       "y": 807,
+       "w": 310,
+       "h": 334
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".slick-slide:not(.slick-cloned) [class*=\"ProductCard_card__4WAOg\"]=.product-carousel .carousel-slide:not(.carousel-slide-clone) .product",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > section.ProductCard_card__4WAOg.ProductCard_card_verticalCard__1qP8Z"
+     },
+     "eds": {
+      "path": "ul.carousel-track > li.carousel-slide.slick-active > section.product"
+     },
+     "rows": [
+      {
+       "key": "box:div.ProductCard_card__imgContainer__3JsxS#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 246,
+        "h": 185
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 246,
+        "h": 185,
+        "sel": "div.product-img",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 11,
+        "y": 11,
+        "w": 226,
+        "h": 164
+       },
+       "eds": {
+        "x": 11,
+        "y": 11,
+        "w": 226,
+        "h": 164,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:trader joe's cranberry & caramel tarte",
+       "role": "image",
+       "text": "trader joe's cranberry & caramel tarte",
+       "edsText": "trader joe's cranberry & caramel tarte",
+       "byPosition": false,
+       "origin": {
+        "x": 11,
+        "y": 11,
+        "w": 226,
+        "h": 164
+       },
+       "eds": {
+        "x": 11,
+        "y": 11,
+        "w": 226,
+        "h": 164,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:cool desserts",
+       "role": "link",
+       "text": "cool desserts",
+       "edsText": "cool desserts",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 199,
+        "w": 214,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 199,
+        "w": 214,
+        "h": 18,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/700",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "link:cranberry & caramel tarte",
+       "role": "link",
+       "text": "cranberry & caramel tarte",
+       "edsText": "cranberry & caramel tarte",
+       "byPosition": false,
+       "origin": {
+        "x": 11,
+        "y": 221,
+        "w": 226,
+        "h": 50
+       },
+       "eds": {
+        "x": 11,
+        "y": 221,
+        "w": 226,
+        "h": 50,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/700",
+        "eds": "20/25/700"
+       }
+      },
+      {
+       "key": "heading:cranberry & caramel tarte",
+       "role": "heading",
+       "text": "cranberry & caramel tarte",
+       "edsText": "cranberry & caramel tarte",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 221,
+        "w": 214,
+        "h": 82
+       },
+       "eds": {
+        "x": 17,
+        "y": 221,
+        "w": 214,
+        "h": 82,
+        "sel": "h2#cranberry--caramel-tarte",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/30/700",
+        "eds": "24/30/700"
+       }
+      },
+      {
+       "key": "text:$5.99",
+       "role": "text",
+       "text": "$5.99",
+       "edsText": "$5.99",
+       "byPosition": false,
+       "origin": {
+        "x": 142,
+        "y": 313,
+        "w": 45,
+        "h": 21
+       },
+       "eds": {
+        "x": 142,
+        "y": 313,
+        "w": 45,
+        "h": 21,
+        "sel": "strong.product-price-value",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:/ 14 oz",
+       "role": "text",
+       "text": "/ 14 oz",
+       "edsText": "/14 oz",
+       "byPosition": true,
+       "origin": {
+        "x": 186,
+        "y": 315,
+        "w": 45,
+        "h": 18
+       },
+       "eds": {
+        "x": 186,
+        "y": 315,
+        "w": 45,
+        "h": 18,
+        "sel": "span.product-price-unit",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      },
+      {
+       "key": "button:add to list",
+       "role": "button",
+       "text": "add to list",
+       "edsText": "add to list",
+       "byPosition": false,
+       "origin": {
+        "x": 57,
+        "y": 344,
+        "w": 134,
+        "h": 36
+       },
+       "eds": {
+        "x": 57,
+        "y": 344,
+        "w": 134,
+        "h": 36,
+        "sel": "button.btn.btn-rounded",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/18/700",
+        "eds": "12/18/700"
+       }
+      },
+      {
+       "key": "box:div.Button_button__leftArrow__3x-00#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 61,
+        "y": 348,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 61,
+        "y": 348,
+        "w": 16,
+        "h": 16,
+        "sel": "span.btn-arrow-left",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/18/700",
+        "eds": "12/18/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 65,
+        "y": 351,
+        "w": 22,
+        "h": 22
+       },
+       "eds": {
+        "x": 65,
+        "y": 351,
+        "w": 22,
+        "h": 22,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/18/700",
+        "eds": "12/18/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.product-img-link",
+       "text": "",
+       "boxed": false,
+       "x": 11,
+       "y": 11,
+       "w": 226,
+       "h": 164,
+       "absY": 5971,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(33, 37, 41)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a.product-img-link#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 56,
+       "y": 5960,
+       "w": 248,
+       "h": 397
+      },
+      "eds": {
+       "x": 56,
+       "y": 5960,
+       "w": 248,
+       "h": 397
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 11,
+      "within": 11,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide > div > section.ProductCard_card__4WAOg.ProductCard_card_verticalCard__1qP8Z"
+     },
+     "eds": {
+      "path": "ul.carousel-track > li.carousel-slide > section.product"
+     },
+     "rows": [
+      {
+       "key": "box:div.ProductCard_card__imgContainer__3JsxS#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 246,
+        "h": 185
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 246,
+        "h": 185,
+        "sel": "div.product-img",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 11,
+        "y": 11,
+        "w": 226,
+        "h": 164
+       },
+       "eds": {
+        "x": 11,
+        "y": 11,
+        "w": 226,
+        "h": 164,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:trader joe's foaming dish soap",
+       "role": "image",
+       "text": "trader joe's foaming dish soap",
+       "edsText": "trader joe's foaming dish soap",
+       "byPosition": false,
+       "origin": {
+        "x": 11,
+        "y": 11,
+        "w": 226,
+        "h": 164
+       },
+       "eds": {
+        "x": 11,
+        "y": 11,
+        "w": 226,
+        "h": 164,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:household essentials",
+       "role": "link",
+       "text": "household essentials",
+       "edsText": "household essentials",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 199,
+        "w": 214,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 199,
+        "w": 214,
+        "h": 18,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/700",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "link:foaming dish soap lemon yuzu scent",
+       "role": "link",
+       "text": "foaming dish soap lemon yuzu scent",
+       "edsText": "foaming dish soap lemon yuzu scent",
+       "byPosition": false,
+       "origin": {
+        "x": 11,
+        "y": 221,
+        "w": 226,
+        "h": 50
+       },
+       "eds": {
+        "x": 11,
+        "y": 221,
+        "w": 226,
+        "h": 50,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "20/25/700",
+        "eds": "20/25/700"
+       }
+      },
+      {
+       "key": "heading:foaming dish soap lemon yuzu scent",
+       "role": "heading",
+       "text": "foaming dish soap lemon yuzu scent",
+       "edsText": "foaming dish soap lemon yuzu scent",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 221,
+        "w": 214,
+        "h": 82
+       },
+       "eds": {
+        "x": 17,
+        "y": 221,
+        "w": 214,
+        "h": 82,
+        "sel": "h2#foaming-dish-soap-lemon-yuzu-scent",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "24/30/700",
+        "eds": "24/30/700"
+       }
+      },
+      {
+       "key": "text:$4.99",
+       "role": "text",
+       "text": "$4.99",
+       "edsText": "$4.99",
+       "byPosition": false,
+       "origin": {
+        "x": 127,
+        "y": 313,
+        "w": 45,
+        "h": 21
+       },
+       "eds": {
+        "x": 127,
+        "y": 313,
+        "w": 45,
+        "h": 21,
+        "sel": "strong.product-price-value",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:/ 17 fl oz",
+       "role": "text",
+       "text": "/ 17 fl oz",
+       "edsText": "/17 fl oz",
+       "byPosition": true,
+       "origin": {
+        "x": 172,
+        "y": 315,
+        "w": 59,
+        "h": 18
+       },
+       "eds": {
+        "x": 172,
+        "y": 315,
+        "w": 59,
+        "h": 18,
+        "sel": "span.product-price-unit",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      },
+      {
+       "key": "button:button.Button_button__3Me73.ProductCard_card__button__2Hn5L#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 57,
+        "y": 344,
+        "w": 134,
+        "h": 36
+       },
+       "eds": {
+        "x": 57,
+        "y": 344,
+        "w": 134,
+        "h": 36,
+        "sel": "button.btn.btn-rounded",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/18/700",
+        "eds": "12/18/700"
+       }
+      },
+      {
+       "key": "box:div.Button_button__leftArrow__3x-00#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 61,
+        "y": 348,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 61,
+        "y": 348,
+        "w": 16,
+        "h": 16,
+        "sel": "span.btn-arrow-left",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/18/700",
+        "eds": "12/18/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 65,
+        "y": 351,
+        "w": 22,
+        "h": 22
+       },
+       "eds": {
+        "x": 65,
+        "y": 351,
+        "w": 22,
+        "h": 22,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/18/700",
+        "eds": "12/18/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.product-img-link",
+       "text": "",
+       "boxed": false,
+       "x": 11,
+       "y": 11,
+       "w": 226,
+       "h": 164,
+       "absY": 5971,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(33, 37, 41)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a.product-img-link#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 304,
+       "y": 5960,
+       "w": 248,
+       "h": 397
+      },
+      "eds": {
+       "x": 304,
+       "y": 5960,
+       "w": 248,
+       "h": 397
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 11,
+      "within": 11,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=\"MoreRecipes_list__item\"]:not(.slick-cloned *)=.recipes .recipes-item:not(.recipes-item-clone)",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.MoreRecipes_list__item__2tu5X"
+     },
+     "eds": {
+      "path": "div.recipes-viewport > ul.recipes-list > li.recipes-item.recipes-item-1"
+     },
+     "rows": [
+      {
+       "key": "box:div.Recipe_recipe__label__3Dy0m#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 163,
+        "y": 0,
+        "w": 104,
+        "h": 32
+       },
+       "eds": {
+        "x": 163,
+        "y": 0,
+        "w": 104,
+        "h": 32,
+        "sel": "div.recipe-label",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/700",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "text:so. good.",
+       "role": "text",
+       "text": "so. good.",
+       "edsText": "so. good.",
+       "byPosition": false,
+       "origin": {
+        "x": 174,
+        "y": 7,
+        "w": 82,
+        "h": 18
+       },
+       "eds": {
+        "x": 174,
+        "y": 7,
+        "w": 82,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/700",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "link:so. good. salted dark chocolate pots de ",
+       "role": "link",
+       "text": "so. good. salted dark chocolate pots de crême a pot de crème",
+       "edsText": "so. good. salted dark chocolate pots de crême a pot de crème",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 32,
+        "w": 288,
+        "h": 451
+       },
+       "eds": {
+        "x": 3,
+        "y": 32,
+        "w": 288,
+        "h": 451,
+        "sel": "a.recipe-link.recipe-tan-white",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:header.Recipe_recipe__header__EsMPg#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 32,
+        "w": 288,
+        "h": 120
+       },
+       "eds": {
+        "x": 3,
+        "y": 32,
+        "w": 288,
+        "h": 120,
+        "sel": "header.recipe-header",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:salted dark chocolate pots de crême",
+       "role": "heading",
+       "text": "salted dark chocolate pots de crême",
+       "edsText": "salted dark chocolate pots de crême",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 60,
+        "w": 244,
+        "h": 80
+       },
+       "eds": {
+        "x": 25,
+        "y": 60,
+        "w": 244,
+        "h": 80,
+        "sel": "h3#salted-dark-chocolate-pots-de-crême",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "27/40/100",
+        "eds": "27/40/100"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 152,
+        "w": 288,
+        "h": 170
+       },
+       "eds": {
+        "x": 3,
+        "y": 152,
+        "w": 288,
+        "h": 170,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:trader joe's portuguese flor de sal used",
+       "role": "image",
+       "text": "trader joe's portuguese flor de sal used in “salted pots de ",
+       "edsText": "trader joe's portuguese flor de sal used in “salted pots de ",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 152,
+        "w": 288,
+        "h": 170
+       },
+       "eds": {
+        "x": 3,
+        "y": 152,
+        "w": 288,
+        "h": 170,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.Recipe_recipe__complexity__Xy857#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 13,
+        "y": 432,
+        "w": 268,
+        "h": 34
+       },
+       "eds": {
+        "x": 13,
+        "y": 432,
+        "w": 268,
+        "h": 34,
+        "sel": "ul",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:serves 6",
+       "role": "text",
+       "text": "serves 6",
+       "edsText": "serves 6",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 439,
+        "w": 54,
+        "h": 20
+       },
+       "eds": {
+        "x": 19,
+        "y": 439,
+        "w": 54,
+        "h": 20,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:time 2 h 40 mins",
+       "role": "text",
+       "text": "time 2 h 40 mins",
+       "edsText": "time 2 h 40 mins",
+       "byPosition": false,
+       "origin": {
+        "x": 170,
+        "y": 439,
+        "w": 105,
+        "h": 20
+       },
+       "eds": {
+        "x": 170,
+        "y": 439,
+        "w": 105,
+        "h": 20,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 33,
+       "y": 1954,
+       "w": 294,
+       "h": 483
+      },
+      "eds": {
+       "x": 33,
+       "y": 1953,
+       "w": 294,
+       "h": 483
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 10,
+      "within": 10,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide > div > div.MoreRecipes_list__item__2tu5X"
+     },
+     "eds": {
+      "path": "div.recipes-viewport > ul.recipes-list > li.recipes-item.recipes-item-2"
+     },
+     "rows": [
+      {
+       "key": "box:div.Recipe_recipe__label__3Dy0m#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 163,
+        "y": 0,
+        "w": 104,
+        "h": 32
+       },
+       "eds": {
+        "x": 163,
+        "y": 0,
+        "w": 104,
+        "h": 32,
+        "sel": "div.recipe-label",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/700",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "text:yum!",
+       "role": "text",
+       "text": "yum!",
+       "edsText": "yum!",
+       "byPosition": false,
+       "origin": {
+        "x": 195,
+        "y": 7,
+        "w": 40,
+        "h": 18
+       },
+       "eds": {
+        "x": 195,
+        "y": 7,
+        "w": 40,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/700",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "link:here we come a-wassailing a sweetened bl",
+       "role": "link",
+       "text": "here we come a-wassailing a sweetened blend of black currant",
+       "edsText": "here we come a-wassailing a sweetened blend of black currant",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 32,
+        "w": 288,
+        "h": 451
+       },
+       "eds": {
+        "x": 3,
+        "y": 32,
+        "w": 288,
+        "h": 451,
+        "sel": "a.recipe-link.recipe-tan-blue",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:header.Recipe_recipe__header__EsMPg#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 32,
+        "w": 288,
+        "h": 120
+       },
+       "eds": {
+        "x": 3,
+        "y": 32,
+        "w": 288,
+        "h": 120,
+        "sel": "header.recipe-header",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:here we come a-wassailing",
+       "role": "heading",
+       "text": "here we come a-wassailing",
+       "edsText": "here we come a-wassailing",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 60,
+        "w": 244,
+        "h": 80
+       },
+       "eds": {
+        "x": 25,
+        "y": 60,
+        "w": 244,
+        "h": 80,
+        "sel": "h3#here-we-come-a-wassailing",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "27/40/100",
+        "eds": "27/40/100"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 152,
+        "w": 288,
+        "h": 170
+       },
+       "eds": {
+        "x": 3,
+        "y": 152,
+        "w": 288,
+        "h": 170,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:trader joe's winter wassail punch; in a ",
+       "role": "image",
+       "text": "trader joe's winter wassail punch; in a punch bowl, surround",
+       "edsText": "trader joe's winter wassail punch; in a punch bowl, surround",
+       "byPosition": false,
+       "origin": {
+        "x": 3,
+        "y": 152,
+        "w": 288,
+        "h": 170
+       },
+       "eds": {
+        "x": 3,
+        "y": 152,
+        "w": 288,
+        "h": 170,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.Recipe_recipe__complexity__Xy857#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 13,
+        "y": 432,
+        "w": 268,
+        "h": 34
+       },
+       "eds": {
+        "x": 13,
+        "y": 432,
+        "w": 268,
+        "h": 34,
+        "sel": "ul",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:serves 1-20",
+       "role": "text",
+       "text": "serves 1-20",
+       "edsText": "serves 1-20",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 439,
+        "w": 77,
+        "h": 20
+       },
+       "eds": {
+        "x": 19,
+        "y": 439,
+        "w": 77,
+        "h": 20,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:time 10 mins",
+       "role": "text",
+       "text": "time 10 mins",
+       "edsText": "time 10 mins",
+       "byPosition": false,
+       "origin": {
+        "x": 193,
+        "y": 439,
+        "w": 82,
+        "h": 20
+       },
+       "eds": {
+        "x": 193,
+        "y": 439,
+        "w": 82,
+        "h": 20,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 327,
+       "y": 1954,
+       "w": 294,
+       "h": 483
+      },
+      "eds": {
+       "x": 327,
+       "y": 1953,
+       "w": 294,
+       "h": 483
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 10,
+      "within": 10,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=\"Article_article__2yEOh\"]=.more-articles .article",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Section_section__oNcdC.RelatedContent_relatedContent__3sRT1 > div.RelatedContent_relatedContent__content__3ogG9 > article.Article_article__2yEOh.Article_article_main__2BBIa"
+     },
+     "eds": {
+      "path": "div.more-articles.block > div.related-content > article.article.article-main"
+     },
+     "rows": [
+      {
+       "key": "link:stories",
+       "role": "link",
+       "text": "stories",
+       "edsText": "stories",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 3,
+        "w": 47,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 3,
+        "w": 47,
+        "h": 18,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "link:a.Link_link__1AZfr.Article_article__imageWrapper__F0FmH#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 205
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 205,
+        "sel": "a.article-image",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 7,
+        "y": 31,
+        "w": 296,
+        "h": 191
+       },
+       "eds": {
+        "x": 7,
+        "y": 31,
+        "w": 296,
+        "h": 191,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:the storefront of trader joe's #104 in c",
+       "role": "image",
+       "text": "the storefront of trader joe's #104 in cerritos, california ",
+       "edsText": "the storefront of trader joe's #104 in cerritos, california ",
+       "byPosition": false,
+       "origin": {
+        "x": 7,
+        "y": 31,
+        "w": 296,
+        "h": 191
+       },
+       "eds": {
+        "x": 7,
+        "y": 31,
+        "w": 296,
+        "h": 191,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:november 30, 2026",
+       "role": "text",
+       "text": "november 30, 2026",
+       "edsText": "november 30, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 241,
+        "w": 310,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 241,
+        "w": 310,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      },
+      {
+       "key": "heading:deck the halls with so much good stuff",
+       "role": "heading",
+       "text": "deck the halls with so much good stuff",
+       "edsText": "deck the halls with so much good stuff",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 267,
+        "w": 310,
+        "h": 60
+       },
+       "eds": {
+        "x": 0,
+        "y": 267,
+        "w": 310,
+        "h": 60,
+        "sel": "h3#deck-the-halls-with-so-much-good-stuff",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/700",
+        "eds": "20/25/700"
+       }
+      },
+      {
+       "key": "link:deck the halls with so much good stuff",
+       "role": "link",
+       "text": "deck the halls with so much good stuff",
+       "edsText": "deck the halls with so much good stuff",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 267,
+        "w": 310,
+        "h": 60
+       },
+       "eds": {
+        "x": 0,
+        "y": 267,
+        "w": 310,
+        "h": 60,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/30/700",
+        "eds": "24/30/700"
+       }
+      },
+      {
+       "key": "text:deck your halls with tj’s treasures—fa l",
+       "role": "text",
+       "text": "deck your halls with tj’s treasures—fa la la la la, la la la",
+       "edsText": "deck your halls with tj’s treasures—fa la la la la, la la la",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 339,
+        "w": 310,
+        "h": 240
+       },
+       "eds": {
+        "x": 0,
+        "y": 339,
+        "w": 310,
+        "h": 240,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/24/400",
+        "eds": "17/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 25,
+       "y": 2661,
+       "w": 310,
+       "h": 604
+      },
+      "eds": {
+       "x": 25,
+       "y": 2660,
+       "w": 310,
+       "h": 604
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "ul.RelatedContent_relatedContent__secondaryArticles__1Afnd > li.RelatedContent_relatedContent__secondaryArticle__1ef7J > article.Article_article__2yEOh.Article_article_secondary__2fzX7"
+     },
+     "eds": {
+      "path": "ul.related-secondary > li.related-secondary-item > article.article.article-secondary"
+     },
+     "rows": [
+      {
+       "key": "link:stories",
+       "role": "link",
+       "text": "stories",
+       "edsText": "stories",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 3,
+        "w": 47,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 3,
+        "w": 47,
+        "h": 18,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "link:a.Link_link__1AZfr.Article_article__imageWrapper__F0FmH#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200,
+        "sel": "a.article-image",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:illustrated “hot cocoa hedgehog mountain",
+       "role": "image",
+       "text": "illustrated “hot cocoa hedgehog mountain” scene featuring bl",
+       "edsText": "illustrated “hot cocoa hedgehog mountain” scene featuring bl",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:november 30, 2026",
+       "role": "text",
+       "text": "november 30, 2026",
+       "edsText": "november 30, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 310,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 310,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      },
+      {
+       "key": "heading:hot cocoa hedgehog mountain",
+       "role": "heading",
+       "text": "hot cocoa hedgehog mountain",
+       "edsText": "hot cocoa hedgehog mountain",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 264,
+        "w": 310,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 264,
+        "w": 310,
+        "h": 25,
+        "sel": "h3#hot-cocoa-hedgehog-mountain",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/700",
+        "eds": "20/25/700"
+       }
+      },
+      {
+       "key": "link:hot cocoa hedgehog mountain",
+       "role": "link",
+       "text": "hot cocoa hedgehog mountain",
+       "edsText": "hot cocoa hedgehog mountain",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 264,
+        "w": 276,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 264,
+        "w": 276,
+        "h": 25,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/700",
+        "eds": "20/25/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 25,
+       "y": 3288,
+       "w": 310,
+       "h": 289
+      },
+      "eds": {
+       "x": 25,
+       "y": 3288,
+       "w": 310,
+       "h": 289
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "ul.RelatedContent_relatedContent__secondaryArticles__1Afnd > li.RelatedContent_relatedContent__secondaryArticle__1ef7J > article.Article_article__2yEOh.Article_article_secondary__2fzX7"
+     },
+     "eds": {
+      "path": "ul.related-secondary > li.related-secondary-item > article.article.article-secondary"
+     },
+     "rows": [
+      {
+       "key": "link:stories",
+       "role": "link",
+       "text": "stories",
+       "edsText": "stories",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 3,
+        "w": 47,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 3,
+        "w": 47,
+        "h": 18,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "link:a.Link_link__1AZfr.Article_article__imageWrapper__F0FmH#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200,
+        "sel": "a.article-image",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:trader joe’s “bark park!” graphic showin",
+       "role": "image",
+       "text": "trader joe’s “bark park!” graphic showing colorful dark choc",
+       "edsText": "trader joe’s “bark park!” graphic showing colorful dark choc",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 200,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:november 9, 2026",
+       "role": "text",
+       "text": "november 9, 2026",
+       "edsText": "november 9, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 236,
+        "w": 310,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 236,
+        "w": 310,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      },
+      {
+       "key": "heading:bark park",
+       "role": "heading",
+       "text": "bark park",
+       "edsText": "bark park",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 264,
+        "w": 310,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 264,
+        "w": 310,
+        "h": 25,
+        "sel": "h3#bark-park",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/700",
+        "eds": "20/25/700"
+       }
+      },
+      {
+       "key": "link:bark park",
+       "role": "link",
+       "text": "bark park",
+       "edsText": "bark park",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 264,
+        "w": 86,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 264,
+        "w": 86,
+        "h": 25,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/700",
+        "eds": "20/25/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 25,
+       "y": 3626,
+       "w": 310,
+       "h": 289
+      },
+      "eds": {
+       "x": 25,
+       "y": 3626,
+       "w": 310,
+       "h": 289
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".AnnouncementCard_announcementCard__1Ku8J=.announcements .announcement",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "ul.MoreAnnouncements_moreAnnouncements__list__3Xebu > li > article.AnnouncementCard_announcementCard__1Ku8J"
+     },
+     "eds": {
+      "path": "ul.announcements-list > li > article.announcement"
+     },
+     "rows": [
+      {
+       "key": "button:store openings",
+       "role": "button",
+       "text": "store openings",
+       "edsText": "store openings",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 310,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 310,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/700",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "text:december 8, 2026",
+       "role": "text",
+       "text": "december 8, 2026",
+       "edsText": "december 8, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 20,
+        "w": 310,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 20,
+        "w": 310,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      },
+      {
+       "key": "heading:syracuse, ny—now open!",
+       "role": "heading",
+       "text": "syracuse, ny—now open!",
+       "edsText": "syracuse, ny—now open!",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 50,
+        "w": 310,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 50,
+        "w": 310,
+        "h": 24,
+        "sel": "h3#syracuse-nynow-open",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/24/700",
+        "eds": "17/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 25,
+       "y": 5479,
+       "w": 310,
+       "h": 99
+      },
+      "eds": {
+       "x": 25,
+       "y": 5479,
+       "w": 310,
+       "h": 99
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "ul.MoreAnnouncements_moreAnnouncements__list__3Xebu > li > article.AnnouncementCard_announcementCard__1Ku8J"
+     },
+     "eds": {
+      "path": "ul.announcements-list > li > article.announcement"
+     },
+     "rows": [
+      {
+       "key": "button:store openings",
+       "role": "button",
+       "text": "store openings",
+       "edsText": "store openings",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/700",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "text:december 3, 2026",
+       "role": "text",
+       "text": "december 3, 2026",
+       "edsText": "december 3, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 44,
+        "w": 310,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 44,
+        "w": 310,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      },
+      {
+       "key": "heading:riverbank, ca—now open!",
+       "role": "heading",
+       "text": "riverbank, ca—now open!",
+       "edsText": "riverbank, ca—now open!",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 74,
+        "w": 310,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 74,
+        "w": 310,
+        "h": 24,
+        "sel": "h3#riverbank-canow-open",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/24/700",
+        "eds": "17/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 25,
+       "y": 5578,
+       "w": 310,
+       "h": 123
+      },
+      "eds": {
+       "x": 25,
+       "y": 5578,
+       "w": 310,
+       "h": 123
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "ul.MoreAnnouncements_moreAnnouncements__list__3Xebu > li > article.AnnouncementCard_announcementCard__1Ku8J"
+     },
+     "eds": {
+      "path": "ul.announcements-list > li > article.announcement"
+     },
+     "rows": [
+      {
+       "key": "button:store openings",
+       "role": "button",
+       "text": "store openings",
+       "edsText": "store openings",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 310,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/700",
+        "eds": "14/18/700"
+       }
+      },
+      {
+       "key": "text:december 3, 2026",
+       "role": "text",
+       "text": "december 3, 2026",
+       "edsText": "december 3, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 44,
+        "w": 310,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 44,
+        "w": 310,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      },
+      {
+       "key": "heading:joliet, il—now open!",
+       "role": "heading",
+       "text": "joliet, il—now open!",
+       "edsText": "joliet, il—now open!",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 74,
+        "w": 310,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 74,
+        "w": 310,
+        "h": 24,
+        "sel": "h3#joliet-ilnow-open",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/24/700",
+        "eds": "17/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 25,
+       "y": 5701,
+       "w": 310,
+       "h": 123
+      },
+      "eds": {
+       "x": 25,
+       "y": 5701,
+       "w": 310,
+       "h": 123
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 12,
+  "within": 81,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

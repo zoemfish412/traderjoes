@@ -1,0 +1,199 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-16T22:52:53.200Z"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "slug": "home",
+      "file": "content/index.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": []
+        },
+        {
+          "name": "whats-new",
+          "variants": []
+        },
+        {
+          "name": "podcast",
+          "variants": []
+        },
+        {
+          "name": "recipes",
+          "variants": []
+        },
+        {
+          "name": "more-articles",
+          "variants": []
+        },
+        {
+          "name": "read-it-eat",
+          "variants": []
+        },
+        {
+          "name": "announcements",
+          "variants": []
+        },
+        {
+          "name": "product-carousel",
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "other": [
+    {
+      "path": "/footer",
+      "slug": null,
+      "file": "content/footer.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/nav",
+      "slug": null,
+      "file": "content/nav.html",
+      "kind": "chrome",
+      "blocks": []
+    }
+  ],
+  "blocks": {
+    "announcements": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "more-articles": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "podcast": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "product-carousel": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "read-it-eat": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "recipes": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "whats-new": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      }
+    ],
+    "workflows": []
+  }
+}

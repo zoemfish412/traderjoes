@@ -1,0 +1,120 @@
+{
+  "containerMaxWidth": "1074px",
+  "probeWidth": 2560,
+  "shellMaxWidth": "1074px",
+  "caps": [
+    {
+      "kind": "shell",
+      "px": 1074,
+      "via": "max-width",
+      "selector": "div.Container_fullContainer__aBTs5.fullContainer > div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > div.defaultContainer",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 762,
+      "via": "max-width",
+      "selector": "div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > div.margin-bottom-l > div",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 674,
+      "via": "fixed",
+      "selector": "div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > div.HeroBannerFull_wrapper__3l8YI > section",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 590,
+      "via": "fixed",
+      "selector": "div.aem-GridColumn.aem-GridColumn--default--12 > div.HeroBannerFull_wrapper__3l8YI > section > h2",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 499,
+      "via": "fixed",
+      "selector": "div.Section_section__oNcdC > div > article.Article_article__2yEOh.Article_article_main__2BBIa > a.Link_link__1AZfr",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 427,
+      "via": "fixed",
+      "selector": "div.aem-GridColumn.aem-GridColumn--default--12 > div.defaultContainer > div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--5",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 341,
+      "via": "fixed",
+      "selector": "div.aem-GridColumn.aem-GridColumn--default--12 > div.defaultContainer > div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--4",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 296,
+      "via": "fixed",
+      "selector": "div.Section_section__oNcdC.margin-bottom-m > div.MoreRecipes_list__20bf3 > div.MoreRecipes_list__item__2tu5X > article.Recipe_recipe__1_fzi",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 262,
+      "via": "fixed",
+      "selector": "div.slick-slider.Carousel_withControls__3AjPU > div.slick-list > div.slick-track > div.slick-slide.slick-cloned",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 241,
+      "via": "fixed",
+      "selector": "div.aem-GridColumn.aem-GridColumn--default--12 > div.HeroBannerFull_wrapper__3l8YI > section > a.Button_button__3Me73",
+      "pages": [
+        "https://www.traderjoes.com/home"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.traderjoes.com/home",
+      "section": 0,
+      "selector": "main.main > div.Container_fullContainer__aBTs5.fullContainer > div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12",
+      "px": 674
+    },
+    {
+      "url": "https://www.traderjoes.com/home",
+      "section": 1,
+      "selector": "main.main > div.Container_fullContainer__aBTs5.fullContainer > div.aem-container.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12",
+      "px": 762
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-16T18:21:10.649Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.traderjoes.com/home"
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-16T19:33:23.255Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 13,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 14,
+   "offPage": 236,
+   "textNodes": 269,
+   "controls": 120,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 8,
+    "clipper": "div.recipe__desc",
+    "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__desc > p",
+    "text": "(plus an egg) to make the flavorful filling. consider this a",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.recipe__desc",
+    "path": "div.recipe__footer > div.recipe__desc > p > b",
+    "text": "trader joe’s portuguese flor de sal",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.post__description",
+    "path": "li.carousel__slide.slick-active > article.post > div.post__description > p",
+    "text": "the season of holiday gatherings is upon us, and if there’s ",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel__list",
+    "path": "ul.carousel__track > li.carousel__slide.carousel__slide--clone > section.product > a.product__img",
+    "text": "trader joe's avocado's number guacamole",
+    "cutMin": 181,
+    "cutMax": 181
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel__list",
+    "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+    "text": "dip/spread",
+    "cutMin": 175,
+    "cutMax": 175
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel__list",
+    "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+    "text": "avocado's number guacamole",
+    "cutMin": 181,
+    "cutMax": 181
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.recipes__viewport",
+    "path": "ul.recipes__list > li.recipes__item.recipes__item--clone > article.recipe > a.recipe__link.recipe--tan",
+    "text": "delish! parmesan tapenade arancini these arancini are impres",
+    "cutMin": 283,
+    "cutMax": 283
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "span.recipe__complexity-item",
+    "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__complexity > span.recipe__complexity-item",
+    "text": "time 20 mins - 25 mins",
+    "cutMin": 131,
+    "cutMax": 131
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.recipes__viewport",
+    "path": "ul.recipes__list > li.recipes__item > article.recipe > a.recipe__link.recipe--tan-blue",
+    "text": "yum! here we come a-wassailing a sweetened blend of black cu",
+    "cutMin": 283,
+    "cutMax": 283
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.recipes__viewport",
+    "path": "article.recipe > a.recipe__link.recipe--tan-blue > header.recipe__header > h3.recipe__title",
+    "text": "here we come a-wassailing",
+    "cutMin": 200,
+    "cutMax": 200
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "span.recipe__complexity-item",
+    "path": "a.recipe__link.recipe--tan-blue > div.recipe__footer > div.recipe__complexity > span.recipe__complexity-item",
+    "text": "serves 1-20",
+    "cutMin": 63,
+    "cutMax": 63
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel__list",
+    "path": "div.product__info > div.product__price > div > span.product__price-unit",
+    "text": "/",
+    "cutMin": 6,
+    "cutMax": 6
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.product__category",
+    "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+    "text": "household essentials",
+    "cutMin": 104,
+    "cutMax": 104
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.product__title",
+    "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+    "text": "foaming dish soap lemon yuzu scent",
+    "cutMin": 129,
+    "cutMax": 129
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "anatomy": [
+    { "part": "buttons", "selector": ".site-footer-buttons", "description": "Footer buttons row (section style buttons)" },
+    { "part": "footer-button", "selector": ".footer-button", "repeats": true, "description": "Heading + primary button, one per heading" },
+    { "part": "navigation", "selector": ".site-footer-navigation", "description": "Fearless Flyer illustration and link blocks (section style navigation)" },
+    { "part": "flyer", "selector": ".site-footer-ff", "description": "Illustration moved into the link that follows it" },
+    { "part": "links-block", "selector": ".links-block", "repeats": true, "description": "Heading + link list; collapsible below 1024px" },
+    { "part": "hedgehog", "selector": ".site-footer-hedgehog", "description": "Decorative illustration, code-asset <picture> (640/1280 webp), alt empty" },
+    { "part": "bottom", "selector": ".site-footer-bottom", "description": "Follow, legal and logo grid (section style bottom)" },
+    { "part": "follow", "selector": ".site-footer-follow", "description": "Follow us label + social icon links" },
+    { "part": "legal", "selector": ".site-footer-legal", "description": "Copyright line + legal link list" },
+    { "part": "logo", "selector": ".site-footer-logo", "description": "Home link with the logo (first on mobile, last on desktop)" }
+  ],
+  "properties": [
+    { "name": "buttons", "type": "list", "part": "footer-button", "of": [{ "name": "title", "type": "text", "required": true }, { "name": "button", "type": "link", "required": true, "description": "Bold link" }] },
+    { "name": "flyer-image", "type": "image", "part": "flyer" },
+    { "name": "flyer-link", "type": "link", "part": "flyer", "description": "Its text is visually hidden; the image becomes the link" },
+    { "name": "link-blocks", "type": "list", "part": "links-block", "of": [{ "name": "title", "type": "text", "required": true }, { "name": "links", "type": "list", "of": [{ "name": "link", "type": "link", "required": true }] }] },
+    { "name": "logo-link", "type": "link", "part": "logo", "description": "Home link; its text is the accessible name" },
+    { "name": "follow-label", "type": "text", "part": "follow" },
+    { "name": "social-links", "type": "list", "part": "follow", "description": "Link text names the network (Podcasts, YouTube, Instagram, Pinterest) and picks its icon; external links get target _blank and aria-label \"<name>, open in a new tab\"", "of": [{ "name": "link", "type": "link", "required": true }] },
+    { "name": "copyright", "type": "text", "part": "legal" },
+    { "name": "legal-links", "type": "list", "part": "legal", "of": [{ "name": "link", "type": "link", "required": true }] }
+  ],
+  "looks": [
+    { "name": "default" }
+  ],
+  "related": { "uses": ["fragment"] }
+}

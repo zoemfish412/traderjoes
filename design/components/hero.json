@@ -1,0 +1,69 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero",
+  "title": "Hero",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "card",
+      "selector": ".hero-card",
+      "description": "Double-ruled card over the cover image"
+    },
+    {
+      "part": "title",
+      "selector": ".hero-title",
+      "description": "Authored heading"
+    },
+    {
+      "part": "lede",
+      "selector": ".hero-description",
+      "description": "Lede paragraph"
+    },
+    {
+      "part": "actions",
+      "selector": ".hero-actions",
+      "description": "CTA paragraph"
+    },
+    {
+      "part": "image",
+      "selector": ".hero-image",
+      "description": "Cover image; desktop/mobile art direction"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "part": "image",
+      "required": true,
+      "description": "First picture: desktop cover"
+    },
+    {
+      "name": "mobile-image",
+      "type": "image",
+      "part": "image",
+      "description": "Second picture: cover below 848px"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true
+    },
+    {
+      "name": "lede",
+      "type": "richtext",
+      "part": "lede"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "actions",
+      "description": "Bold link (primary button)"
+    }
+  ]
+}

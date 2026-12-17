@@ -1,0 +1,9 @@
+{
+ "cache-control": "max-age=300, max-age=300",
+ "strict-transport-security": "max-age=86400",
+ "x-content-type-options": "nosniff",
+ "x-frame-options": "SAMEORIGIN",
+ "x-served-by": "cache-iad-kiad7000032-IAD",
+ "x-timer": "S1797445059.409669,VS0,VS0,VE3",
+ "x-vhost": "publish"
+}

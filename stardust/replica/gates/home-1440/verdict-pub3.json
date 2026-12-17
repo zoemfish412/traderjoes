@@ -1,0 +1,57 @@
+{
+  "round": "pub3",
+  "width": 1440,
+  "stage": "published",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/home-1440/diff-pub3.png",
+    "json": "stardust/replica/gates/home-1440/pixel-pub3.json",
+    "pct": 7.67,
+    "alignedPct": 7.67,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-16T18:44:58.201Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/home-1440/content-diff-pub3.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/home-1440/visual-diff-pub3.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/home-1440/chrome-parity-pub3.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/home-1440/clip-pub3.txt"
+    },
+    "content-presence": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/home-1440/content-presence-pub3.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/home-1440/live-snapshot.json",
+    "capturedAt": "2026-12-16T18:44:50.564Z",
+    "contentHash": "sha256:0bf44cea669ae7c0e51788d3a7951c32519252104a1876f70771a27cb9e8800c"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-16T20:28:52.112Z"
+}

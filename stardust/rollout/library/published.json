@@ -1,0 +1,32 @@
+{
+  "org": "aemcoder",
+  "site": "6accc8a9",
+  "blocks": [
+    "announcements",
+    "hero",
+    "more-articles",
+    "podcast",
+    "product-carousel",
+    "read-it-eat",
+    "recipes",
+    "whats-new"
+  ],
+  "variants": 8,
+  "templates": [
+    "Home"
+  ],
+  "pages": [
+    "/"
+  ],
+  "rows": [
+    {
+      "title": "Blocks",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/blocks.json"
+    },
+    {
+      "title": "Templates",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/templates.json"
+    }
+  ],
+  "at": "2026-12-16T20:44:33.168Z"
+}

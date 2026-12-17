@@ -1,0 +1,44 @@
+[live-session] waiting to pace live navigations to main--6accc8a9--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+content-presence @ 1440px (chrome) — origin https://www.traderjoes.com/home (docH 5925, 208 items, HTTP 200) vs served https://main--6accc8a9--aemcoder.aem.page/ (docH 5924, 210 items, HTTP 200)
+origin side: the live snapshot stardust/replica/gates/home-1440/live-snapshot.json (frozen 2026-12-16T18:44:50.564Z) — no live navigation
+scope: main.main vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 0/0 | 1/1 | - |
+| 1 | the fearless flyer has landed! | 1/1 | 0/0 | 1/1 | 0/0 | - |
+| 2 | welcome to trader joe's! | 0/0 | 0/0 | 0/0 | 1/1 | - |
+| 3 | what's new? | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 4 | podcast | 1/1 (+2) | 1/1 | 1/1 | 1/1 | - |
+| 5 | holiday wines for sipping and gifting | 0/0 | 0/0 | 1/1 | 1/1 | - |
+| 6 | uncured calabrese salami and fresh mozza | 1/1 | 7/7 | 0/0 | 1/1 | - |
+| 7 | believe-eat-or-not recipes | 2/2 | 0/0 | 0/0 | 0/0 | - |
+| 8 | here we come a-wassailing | 1/1 | 0/0 | 0/0 | 0/0 | - |
+| 9 | parmesan tapenade arancini | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 10 | salted dark chocolate pots de crême | 1/1 | 0/0 | 0/0 | 4/4 | - |
+| 11 | and there's more... | 2/2 | 0/0 | 1/1 | 1/1 | - |
+| 12 | deck the halls with so much good stuff | 3/3 | 0/0 | 2/2 | 2/2 | - |
+| 13 | hot cocoa hedgehog mountain | 3/3 | 0/0 | 1/1 | 1/1 | - |
+| 14 | bark park | 2/2 | 0/0 | 0/0 | 0/0 | - |
+| 15 | read it & eat | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 16 | are you cereal right now? | 1/1 | 0/0 | 2/2 | 0/0 | - |
+| 17 | lemon & thyme triple berry pie | 2/2 | 0/0 | 2/2 | 1/1 | - |
+| 18 | in case you missed it! | 0/0 | 1/0 | 1/2 | 0/0 | MISSING BUTTON |
+| 19 | syracuse, ny—now open! | 0/0 | 1/0 | 1/2 | 0/0 | MISSING BUTTON |
+| 20 | riverbank, ca—now open! | 0/0 | 1/0 | 1/2 | 0/0 | MISSING BUTTON |
+| 21 | joliet, il—now open! | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 22 | so, what else is new? | 3/6 (+6) | 0/0 | 0/0 | 4/4 | EXTRA LINK, COUNT IMAGES |
+| 23 | cranberry & caramel tarte | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 24 | foaming dish soap lemon yuzu scent | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 25 | just like your grandma's stuffing chicke | 3/3 (+3) | 7/7 (+3) | 6/3 | 0/0 | COUNT TEXT |
+  🟠 MISSING BUTTON: "store openings" in band "in case you missed it!" (origin y 4224) not on the served page
+  🟠 MISSING BUTTON: "store openings" in band "syracuse, ny—now open!" (origin y 4347) not on the served page
+  🟠 MISSING BUTTON: "store openings" in band "riverbank, ca—now open!" (origin y 4470) not on the served page
+  🟡 EXTRA LINK: "trader joe's cranberry & caramel tarte" served in band "so, what else is new?", no origin link or button
+  🟡 EXTRA LINK: "trader joe's foaming dish soap" served in band "so, what else is new?", no origin link or button
+  🟡 EXTRA LINK: "trader joe's just like your grandma's stuffing chicken sausage" served in band "so, what else is new?", no origin link or button
+  🟡 COUNT IMAGES: band "so, what else is new?": 4 origin → 4 served visible (+3 clipped away)
+  🟡 COUNT TEXT: band "just like your grandma's stuffing chicken sausage": 6 origin → 3 served visible (+3 clipped away)
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 3 hidden 0 / moved 0 extra 3 / count deltas 2
+Findings: 8 (0 structural 🔴)
+Clipped (served side): 0 — origin side 8
+json → stardust/replica/gates/home-1440/content-presence-pub1.json

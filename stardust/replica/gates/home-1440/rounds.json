@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-16T18:46:24.527Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-16T18:53:29.115Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-16T18:57:26.993Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-16T19:18:07.455Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter5",
+          "at": "2026-12-16T19:30:25.558Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "iter3 failed only on 'header contract: NOT RECORDED' (stardust/replica/gates/home-1440/verdict-iter3.json, header-contract-iter3.txt) — the header contract had never been recorded (setup gap, not a prototype defect); every other probe passed (pixel 0.06%, content-diff 0/0, chrome-parity quiet, Clipped 0). Contract now recorded and CAPPED.",
+          "at": "2026-12-16T19:17:16.187Z",
+          "counted": 3
+        }
+      ]
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "pub1",
+          "at": "2026-12-16T20:14:58.502Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "pub2",
+          "at": "2026-12-16T20:27:01.929Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "pub3",
+          "at": "2026-12-16T20:28:52.146Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-16T20-30-55-663Z",
+          "at": "2026-12-16T20:31:56.792Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T20-37-21-641Z",
+          "at": "2026-12-16T20:38:00.710Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T20-39-04-266Z",
+          "at": "2026-12-16T20:39:43.440Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T21-04-39-304Z",
+          "at": "2026-12-16T21:05:18.833Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T21-08-58-535Z",
+          "at": "2026-12-16T21:09:37.664Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T21-23-43-601Z",
+          "at": "2026-12-16T21:24:31.479Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T21-26-39-935Z",
+          "at": "2026-12-16T21:27:27.885Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T21-36-00-704Z",
+          "at": "2026-12-16T21:36:48.510Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T21-38-16-205Z",
+          "at": "2026-12-16T21:39:03.836Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T22-50-04-389Z",
+          "at": "2026-12-16T22:50:53.329Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

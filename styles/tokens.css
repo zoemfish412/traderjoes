@@ -1,0 +1,21 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --ink: #2c2c2c;
+  --red: #af0006;
+  --red-bright: #c81e24;
+  --brown: #834427;
+  --button-border: #a5684d;
+  --cream: #f8f8f2;
+  --rule: #d8d8d8;
+  --sans: "Cerebri Sans", cerebri-sans-fallback, helvetica, sans-serif;
+  --serif: "freight-text-pro", freight-text-pro-fallback, serif;
+  --hand: "Kalam", helvetica, sans-serif;
+  --header-h: 82px;
+}
+
+@media (width >= 848px) {
+  :root {
+    --header-h: 92px;
+  }
+}

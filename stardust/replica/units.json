@@ -1,0 +1,7 @@
+{
+  "whats-new-slides": { "origin": "[class*=\"Carousel_single\"] .slick-slide:not(.slick-cloned)", "eds": ".whats-new .carousel-slide:not(.carousel-slide-clone)", "n": 2, "required": true, "pages": ["home"] },
+  "product-cards": { "origin": ".slick-slide:not(.slick-cloned) [class*=\"ProductCard_card__4WAOg\"]", "eds": ".product-carousel .carousel-slide:not(.carousel-slide-clone) .product", "n": 4, "required": true, "pages": ["home"] },
+  "recipe-cards": { "origin": "[class*=\"MoreRecipes_list__item\"]:not(.slick-cloned *)", "eds": ".recipes .recipes-item:not(.recipes-item-clone)", "n": 3, "required": true, "pages": ["home"] },
+  "more-articles-cards": { "origin": "[class*=\"Article_article__2yEOh\"]", "eds": ".more-articles .article", "n": 3, "required": true, "pages": ["home"] },
+  "announcement-cards": { "origin": ".AnnouncementCard_announcementCard__1Ku8J", "eds": ".announcements .announcement", "n": 3, "required": true, "pages": ["home"] }
+}

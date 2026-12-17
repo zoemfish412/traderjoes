@@ -1,0 +1,25 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:qa/inventory",
+    "stardustVersion": "1.0.0",
+    "writtenAt": "2026-12-16T21:11:16.980Z",
+    "againstInput": "https://main--6accc8a9--aemcoder.aem.live"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "url": "/",
+      "sources": [
+        "paths-file"
+      ],
+      "template": null
+    }
+  ],
+  "sitemapPaths": [
+    "/"
+  ],
+  "fragments": [
+    "/nav",
+    "/footer"
+  ]
+}

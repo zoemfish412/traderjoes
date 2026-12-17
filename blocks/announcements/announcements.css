@@ -1,0 +1,134 @@
+/* announcements — lifted from the approved prototype (.row--announcements, .announcement),
+ * mobile-first */
+.announcements .announcements-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-bottom: 80px;
+}
+
+.announcements .announcements-image,
+.announcements .announcements-main {
+  width: 100%;
+  min-width: 0;
+}
+
+.announcements .announcements-image picture,
+.announcements .announcements-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.announcements .section-header {
+  position: relative;
+  padding: 0 0 24px;
+}
+
+.announcements .section-title {
+  position: relative;
+  min-height: 32px;
+  margin: 0;
+  padding: 0 0 0.625rem;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.375rem;
+}
+
+.announcements .section-title :is(h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.announcements .section-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.announcements .announcements-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.announcements .announcement {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.announcements .announcements-list li:first-child > .announcement {
+  padding-top: 0;
+}
+
+.announcements .announcement p {
+  margin: 0;
+}
+
+.announcements .announcement-category {
+  order: 1;
+  margin-bottom: 0.125rem;
+  color: var(--brown);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.125rem;
+  cursor: pointer;
+}
+
+.announcements .announcement-date {
+  order: 2;
+  margin-bottom: 0.75rem;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.125rem;
+}
+
+.announcements .announcement-title {
+  order: 3;
+}
+
+.announcements .announcement-title :is(h3, h4) {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  cursor: pointer;
+}
+
+@media (width >= 848px) {
+  .announcements .announcements-row {
+    margin-bottom: 104px;
+  }
+
+  .announcements .announcements-image {
+    width: 41.6667%;
+    padding-top: 32px;
+  }
+
+  .announcements .announcements-main {
+    width: 58.3333%;
+    padding-top: 5rem;
+  }
+
+  .announcements .section-header {
+    padding: 0 0 32px;
+  }
+}

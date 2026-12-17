@@ -1,0 +1,84 @@
+{
+ "decisions": [
+  {
+   "finding": "panel-content@360 My Store: Portland [click]",
+   "class": "owner",
+   "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+  },
+  {
+   "finding": "keyboard@360 My Store: Portland [key]",
+   "class": "owner",
+   "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+  },
+  {
+   "finding": "control-missing@360 My Store: Portland > Search",
+   "class": "owner",
+   "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+  },
+  {
+   "finding": "keyboard@360 Click to open menu > Read it! [key]",
+   "class": "accept-residual",
+   "reason": "Read it! opens the Fearless Flyer flipbook viewer (13 links) — a JS widget not carried by the static prototype; implement via dynamics/widget at delivery"
+  },
+  {
+   "finding": "panel-content@1440 My Store: Portland [click]",
+   "class": "owner",
+   "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+  },
+  {
+   "finding": "keyboard@1440 My Store: Portland [key]",
+   "class": "owner",
+   "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+  },
+  {
+   "finding": "control-missing@1440 My Store: Portland > Search",
+   "class": "owner",
+   "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+  },
+  {
+   "finding": "control-missing@1440 My Store: Portland > Close",
+   "class": "owner",
+   "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+  },
+  {
+   "finding": "state-missing@1440 Click to open menu > Read it! [click]",
+   "class": "accept-residual",
+   "reason": "Read it! opens the Fearless Flyer flipbook viewer (13 links) — a JS widget not carried by the static prototype; implement via dynamics/widget at delivery"
+  },
+  {
+   "finding": "keyboard@1440 Click to open menu > Read it! [key]",
+   "class": "accept-residual",
+   "reason": "Read it! opens the Fearless Flyer flipbook viewer (13 links) — a JS widget not carried by the static prototype; implement via dynamics/widget at delivery"
+  },
+  {
+   "finding": "panel-visual@360 My Store: Portland [click]",
+   "class": "owner",
+   "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+  },
+  {
+   "finding": "panel-visual@360 Click to open menu [click]",
+   "class": "accept-residual",
+   "reason": "mega-nav open state implemented with the full captured link set and lifted CSS, but its panel geometry (source crop 987x596 / 310x767) is approximated; residual open-state pixel delta logged"
+  },
+  {
+   "finding": "panel-visual@1440 My Store: Portland [click]",
+   "class": "owner",
+   "reason": "My Store opens the store-locator panel (store search input + geolocated Suggested Stores list) fed by the first-party store API (stardust/current/_dynamics.json data endpoints) — a dynamics row to be wired at delivery, not static prototype content"
+  },
+  {
+   "finding": "panel-visual@1440 Click to open menu [click]",
+   "class": "accept-residual",
+   "reason": "mega-nav open state implemented with the full captured link set and lifted CSS, but its panel geometry (source crop 987x596 / 310x767) is approximated; residual open-state pixel delta logged"
+  },
+  {
+   "finding": "control-missing@360 Click to open menu > Read it!",
+   "class": "accept-residual",
+   "reason": "Read it! opens the Fearless Flyer flipbook viewer on the source (a JS widget, dynamics row); at delivery it is an authored /nav link to /home/ff styled as the button — same residual as the prototype stage (state-missing/keyboard Read it!), now seen as a link instead of an inert button"
+  },
+  {
+   "finding": "control-missing@1440 Click to open menu > Read it!",
+   "class": "accept-residual",
+   "reason": "Read it! opens the Fearless Flyer flipbook viewer on the source (a JS widget, dynamics row); at delivery it is an authored /nav link to /home/ff styled as the button — same residual as the prototype stage (state-missing/keyboard Read it!), now seen as a link instead of an inert button"
+  }
+ ]
+}

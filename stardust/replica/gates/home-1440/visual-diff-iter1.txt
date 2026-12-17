@@ -1,0 +1,1711 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/home-1440/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/home-1440/live-snapshot.json (frozen 2026-12-16T18:44:50.564Z) — no live navigation; proto-full.png = stardust/replica/gates/home-1440/baseline.png
+
+build red flags (advisory): 
+  • CONTENT GAP: source 47 headings / 11 content-boxes / main 5220px vs build 33 / 11 / 5312px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+  • HEADING FACE ×12: "freight-text-pro" → "Cerebri Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Avocado's Number Guacamole" is 24px Cerebri Sans in build vs 35px freight-text-pro in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Cranberry & Caramel Tarte" is 24px Cerebri Sans in build vs 35px freight-text-pro in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Foaming Dish Soap Lemon Yuzu Sce" is 24px Cerebri Sans in build vs 35px freight-text-pro in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Just Like Your Grandma's Stuffin" is 24px Cerebri Sans in build vs 35px freight-text-pro in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Sparkling Apple Cider" is 24px Cerebri Sans in build vs 35px freight-text-pro in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Uncured Pastrami" is 24px Cerebri Sans in build vs 35px freight-text-pro in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Avocado's Number Guacamole" is 24px Cerebri Sans in build vs 35px freight-text-pro in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5220,
+  "textLen": 16257,
+  "images": [
+   {
+    "src": "logo.svg",
+    "natural": "210x23",
+    "rendered": "210x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "1440x706",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "384x384",
+    "rendered": "128x128",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280.jpeg",
+    "natural": "0x0",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cq5dam.web.1280.1280.jpeg",
+    "natural": "0x0",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1041x672",
+    "rendered": "275x178",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "384x384",
+    "rendered": "128x128",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "291x175",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "288x170",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "294x180",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "384x384",
+    "rendered": "128x128",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "972x626",
+    "rendered": "485x311",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "972x626",
+    "rendered": "190x123",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "972x626",
+    "rendered": "190x123",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "700x500",
+    "rendered": "499x356",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "700x500",
+    "rendered": "427x305",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "255x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "648x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "571x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "870x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "422x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1104x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "255x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "648x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "571x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "870x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "422x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1104x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "255x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "648x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "571x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "227x326",
+    "rendered": "227x326",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "147x267",
+    "rendered": "147x267",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "webp-1280.webp",
+    "natural": "1620x664",
+    "rendered": "874x358",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo.svg",
+    "natural": "210x23",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "podcast.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "instagram.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pinterest.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo.svg",
+    "natural": "210x23",
+    "rendered": "210x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "The Fearless Flyer Has Landed!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "48px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Welcome to Trader Joe's!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "48px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What's New?",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dark & Milk Chocolate Peanut But",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Uncured Calabrese Salami and Fre",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Holiday Joe-Joe's",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Organic Pomegranate Twist Drink ",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Chocolat Glacé Frozen Dessert",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dark & Milk Chocolate Peanut But",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Uncured Calabrese Salami and Fre",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Holiday Joe-Joe's",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Organic Pomegranate Twist Drink ",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Chocolat Glacé Frozen Dessert",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dark & Milk Chocolate Peanut But",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Podcast",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Holiday Wines for Sipping and Gi",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Believe-Eat-Or-Not Recipes",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Salted Dark Chocolate Pots de Cr",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "27px",
+    "family": "Kalam",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Here We Come A-Wassailing",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "27px",
+    "family": "Kalam",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Parmesan Tapenade Arancini",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "27px",
+    "family": "Kalam",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "And There's More...",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deck the Halls with So Much Good",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Hot Cocoa Hedgehog Mountain",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bark Park",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Read It & Eat",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Are You Cereal Right Now?",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lemon & Thyme Triple Berry Pie",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "In Case You Missed It!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Syracuse, NY—Now Open!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Riverbank, CA—Now Open!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Joliet, IL—Now Open!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "So, What Else Is New?",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sparkling Apple Cider",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Uncured Pastrami",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Avocado's Number Guacamole",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Cranberry & Caramel Tarte",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Foaming Dish Soap Lemon Yuzu Sce",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Just Like Your Grandma's Stuffin",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sparkling Apple Cider",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Uncured Pastrami",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Avocado's Number Guacamole",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Cranberry & Caramel Tarte",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Foaming Dish Soap Lemon Yuzu Sce",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Just Like Your Grandma's Stuffin",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sparkling Apple Cider",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Uncured Pastrami",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Avocado's Number Guacamole",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "So. Good.",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Yum!",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Delish!",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [
+   {
+    "tag": "h3",
+    "text": "Dark & Milk Chocolate Peanut",
+    "left": -388
+   },
+   {
+    "tag": "p",
+    "text": "On the one hand, we understa",
+    "left": -388
+   },
+   {
+    "tag": "h2",
+    "text": "Sparkling Apple Cider",
+    "left": -3132
+   },
+   {
+    "tag": "h2",
+    "text": "Uncured Pastrami",
+    "left": -2870
+   },
+   {
+    "tag": "h2",
+    "text": "Avocado's Number Guacamole",
+    "left": -2608
+   },
+   {
+    "tag": "h2",
+    "text": "Cranberry & Caramel Tarte",
+    "left": -2346
+   },
+   {
+    "tag": "h2",
+    "text": "Foaming Dish Soap Lemon Yuzu",
+    "left": -2084
+   },
+   {
+    "tag": "h2",
+    "text": "Just Like Your Grandma's Stu",
+    "left": -1822
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "HeroBannerFull_wrapper__3l8YI",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "aem-GridColumn",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "slick-track",
+    "width": 6567,
+    "left": -389
+   },
+   {
+    "sel": "Section_section__header__R8aD_",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "MoreRecipes_list__20bf3",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "Section_section__header__R8aD_",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "Article_article__2yEOh",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "Section_section__header__R8aD_",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "EditorialShowcase_editorialShowcase__listItem__2WySR",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "EditorialShowcase_editorialShowcase__listItem__2WySR",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "slick-track",
+    "width": 3930,
+    "left": -3162
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5312,
+  "textLen": 9212,
+  "images": [
+   {
+    "src": "logo.svg",
+    "natural": "210x23",
+    "rendered": "210x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bookmarknav-ff-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bookmarknav-products-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bookmarknav-discover-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bookmarknav-recipes-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bookmarknav-listen-1280.webp",
+    "natural": "192x192",
+    "rendered": "76x76",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "79108-mushroom-tartelettes-pdp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "1440x706",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "more-bell-1280.webp",
+    "natural": "384x384",
+    "rendered": "128x128",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "84787-calabrese-mozzarella-swirls-pdp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "85091-holiday-joe-joes-pdp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "84839-org-pom-twist-mixer-pdp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "84783-chocolat-glace-pdp-640.webp",
+    "natural": "955x640",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "84975-dark-milk-PB-fudge-cups-pdp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "581x311",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image-podcast-1280.webp",
+    "natural": "1041x672",
+    "rendered": "275x178",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "more-pitcher-1280.webp",
+    "natural": "384x384",
+    "rendered": "128x128",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "93756-brown-rice-pdp-640.webp",
+    "natural": "955x640",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "74632-portuguese-flor-de-sal-pdp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "291x175",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "55354-winter-wassail-pdp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "288x170",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "93756-brown-rice-pdp-1280.webp",
+    "natural": "1370x918",
+    "rendered": "294x180",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "more-book-1280.webp",
+    "natural": "384x384",
+    "rendered": "128x128",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2025-deck-the-halls_main-image-1280.webp",
+    "natural": "972x626",
+    "rendered": "485x311",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hot-cocoa-hedgehog-mtn_main-image-1280.webp",
+    "natural": "972x626",
+    "rendered": "190x123",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Bark-Park_main-image-v3-1280.webp",
+    "natural": "972x626",
+    "rendered": "190x123",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "blue-candy-cane-side-1280.webp",
+    "natural": "700x500",
+    "rendered": "499x356",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mushroom-side-1280.webp",
+    "natural": "700x500",
+    "rendered": "427x305",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "65355-1280.webp",
+    "natural": "571x918",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "84788-1280.webp",
+    "natural": "870x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "84083-1280.webp",
+    "natural": "422x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "84852-1280.webp",
+    "natural": "1104x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "12493-1280.webp",
+    "natural": "255x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "86861-1280.webp",
+    "natural": "648x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "65355-1280.webp",
+    "natural": "571x918",
+    "rendered": "214x164",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Picture-Content-Left-1280.webp",
+    "natural": "227x326",
+    "rendered": "227x326",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FF-2x-1280.webp",
+    "natural": "147x267",
+    "rendered": "147x267",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "footer-hedgehog-1280.webp",
+    "natural": "1620x664",
+    "rendered": "874x358",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "podcast.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "youtube.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "instagram.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pinterest.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo.svg",
+    "natural": "210x23",
+    "rendered": "210x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "The Fearless Flyer Has Landed!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "48px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Welcome to Trader Joe's!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "48px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What's New?",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Uncured Calabrese Salami and Fre",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Holiday Joe-Joe's",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Organic Pomegranate Twist Drink ",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Chocolat Glacé Frozen Dessert",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dark & Milk Chocolate Peanut But",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "35px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Podcast",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Holiday Wines for Sipping and Gi",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Believe-Eat-Or-Not Recipes",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Salted Dark Chocolate Pots de Cr",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "27px",
+    "family": "Kalam",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Here We Come A-Wassailing",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "27px",
+    "family": "Kalam",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Parmesan Tapenade Arancini",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "27px",
+    "family": "Kalam",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "And There's More...",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deck the Halls with So Much Good",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Hot Cocoa Hedgehog Mountain",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bark Park",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Read It & Eat",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Are You Cereal Right Now?",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lemon & Thyme Triple Berry Pie",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "22px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "In Case You Missed It!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Syracuse, NY—Now Open!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Riverbank, CA—Now Open!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Joliet, IL—Now Open!",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "freight-text-pro",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "So, What Else Is New?",
+    "color": "rgb(44, 44, 44)",
+    "fontSize": "17px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Avocado's Number Guacamole",
+    "color": "rgb(33, 37, 41)",
+    "fontSize": "24px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Cranberry & Caramel Tarte",
+    "color": "rgb(33, 37, 41)",
+    "fontSize": "24px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Foaming Dish Soap Lemon Yuzu Sce",
+    "color": "rgb(33, 37, 41)",
+    "fontSize": "24px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Just Like Your Grandma's Stuffin",
+    "color": "rgb(33, 37, 41)",
+    "fontSize": "24px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sparkling Apple Cider",
+    "color": "rgb(33, 37, 41)",
+    "fontSize": "24px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Uncured Pastrami",
+    "color": "rgb(33, 37, 41)",
+    "fontSize": "24px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Avocado's Number Guacamole",
+    "color": "rgb(33, 37, 41)",
+    "fontSize": "24px",
+    "family": "Cerebri Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "So. Good.",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Yum!",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Delish!",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "row",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "section__header",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "recipes__list",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "section__header",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "article",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "section__header",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "editorial__item",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "editorial__item",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "row",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "featured__body",
+    "width": 1024,
+    "left": 208
+   }
+  ]
+ }
+}

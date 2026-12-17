@@ -1,0 +1,150 @@
+/* read-it-eat — lifted from the approved prototype (.editorial), mobile-first */
+.read-it-eat {
+  margin-bottom: 88px;
+  padding-top: 13px;
+}
+
+.read-it-eat .section-header {
+  position: relative;
+  padding: 0 0 1.5rem;
+}
+
+.read-it-eat .section-title {
+  position: relative;
+  min-height: 32px;
+  margin: 0;
+  padding: 0 0 0.625rem;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.375rem;
+}
+
+.read-it-eat .section-title :is(h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.read-it-eat .section-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.read-it-eat .editorial-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: list;
+}
+
+.read-it-eat .editorial-item {
+  position: relative;
+  padding: 1.5rem 0 1.5rem 3.375rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.read-it-eat .editorial-item:first-child {
+  padding-top: 0;
+}
+
+.read-it-eat .editorial-item::before {
+  content: counter(list) ".";
+  position: absolute;
+  top: 24px;
+  left: 0;
+  width: 44px;
+  height: 46px;
+  color: #000;
+  font-family: var(--sans);
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 2.9375rem;
+  counter-increment: list;
+}
+
+.read-it-eat .editorial-item:first-child::before {
+  top: 0;
+}
+
+.read-it-eat .editorial-title {
+  margin: 0 0 0.5rem;
+}
+
+.read-it-eat .editorial-title :is(h3, h4) {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5625rem;
+}
+
+.read-it-eat .editorial-title a {
+  display: inline-block;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+}
+
+.read-it-eat .editorial-description p {
+  margin: 0 0 0.75rem;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 1.5rem;
+}
+
+.read-it-eat .editorial-date p {
+  display: inline;
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.125rem;
+}
+
+.read-it-eat .editorial-button p {
+  margin: 0;
+}
+
+.read-it-eat .editorial-button a.button:any-link {
+  min-width: 209px;
+  margin-top: 1.5rem;
+}
+
+@media (width >= 848px) {
+  .read-it-eat {
+    margin-bottom: 80px;
+  }
+
+  .read-it-eat .section-header {
+    padding: 0 0 2rem;
+  }
+
+  .read-it-eat .editorial-item {
+    padding-left: 5rem;
+  }
+
+  .read-it-eat .editorial-item::before {
+    left: 14px;
+  }
+
+  .read-it-eat .editorial-title :is(h3, h4) {
+    font-size: 1.375rem;
+    line-height: 1.6875rem;
+  }
+}

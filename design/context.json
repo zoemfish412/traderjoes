@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "pageTypes": [
+    { "name": "landing", "title": "Home page", "description": "The Trader Joe's home page (bounded-single replica; synthesized from stardust/current/pages/home.json and stardust/prototypes/home-proposed.css)." }
+  ]
+}

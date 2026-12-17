@@ -1,0 +1,673 @@
+{
+  "slug": "home",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "whats-new",
+    "podcast",
+    "recipes",
+    "more-articles",
+    "read-it-eat",
+    "announcements",
+    "product-carousel"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-wrap",
+    "container"
+  ],
+  "canonShas": {
+    "header": "01706643dd1a",
+    "footer": "9ba9ed967e76",
+    "css": "0e29e89cbc54"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Home | Trader Joe's",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Home | Trader Joe's",
+    "url": "https://www.traderjoes.com/home"
+  },
+  "migratedAt": "2026-12-16T19:35:37Z",
+  "designSha": "c1dd51709e1a",
+  "migrationJsonSha": null,
+  "directionJsonSha": null,
+  "sourceCurrentSha": "2664dcc109aa",
+  "sourceProposedSha": "473c65fa86d8",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 81,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/home/store-search",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/about-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/announcements",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/shopping-list",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/ff",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/ff",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/products-2?filters=%7B&quot;areNewProducts&quot;%3Atrue%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/food-8",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/bakery-11",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/cheese-29",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/dairy-and-eggs-44",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/dips-sauces-and-dressings-59",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/fresh-prepared-foods-80",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/from-the-freezer-95",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/fresh-fruits-and-veggies-113",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/meat-seafood-and-plant-based-122",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/for-the-pantry-137",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/snacks-and-sweets-167",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/beverages-182",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/flowers-and-plants-203",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/everything-else-215",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/entertaining",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/guides",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/subscribe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?categories=appetizer&page=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?categories=beverages",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?categories=breakfast&page=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?page=1&categories=lunch",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?page=1&categories=dinner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?page=1&categories=desserts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/about-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/neighborhood-shares",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/announcements",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/contact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/store-search",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/ff",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/dark-milk-chocolate-peanut-butter-salted-fudge-cups-084975",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/holiday-joe-joes-085091",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/organic-pomegranate-twist-drink-mixer-084839",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/chocolat-glace-frozen-dessert-084783",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/dark-milk-chocolate-peanut-butter-salted-fudge-cups-084975",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/holiday-joe-joes-085091",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/organic-pomegranate-twist-drink-mixer-084839",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/chocolat-glace-frozen-dessert-084783",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/dark-milk-chocolate-peanut-butter-salted-fudge-cups-084975",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes/salted-pots-de-creme",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes/here-we-come-a-wassailing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes/parmesan-tapenade-arancini",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories/holiday-products-2026",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories/holiday-products-2026",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories/hot-cocoa-hedgehog-mountain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories/hot-cocoa-hedgehog-mountain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories/bark-park",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories/bark-park",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories/are-you-cereal-right-now",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/guides/lemon-thyme-triple-berry-pie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/guides",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/sparkling-apple-cider-012493",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/juices-more-185",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/sparkling-apple-cider-012493",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/uncured-pastrami-086861",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/beef-pork-lamb-125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/uncured-pastrami-086861",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/avocados-number-guacamole-065355",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/dipspread-71",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/avocados-number-guacamole-065355",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/cranberry-caramel-tarte-084788",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/cool-desserts-107",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/cranberry-caramel-tarte-084788",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/household-essentials-218",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/beef-pork-lamb-125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/sparkling-apple-cider-012493",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/juices-more-185",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/sparkling-apple-cider-012493",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/uncured-pastrami-086861",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/beef-pork-lamb-125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/uncured-pastrami-086861",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/avocados-number-guacamole-065355",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/dipspread-71",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/avocados-number-guacamole-065355",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/cranberry-caramel-tarte-084788",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/cool-desserts-107",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/cranberry-caramel-tarte-084788",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/household-essentials-218",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/beef-pork-lamb-125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/sparkling-apple-cider-012493",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/juices-more-185",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/sparkling-apple-cider-012493",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/uncured-pastrami-086861",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/beef-pork-lamb-125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/uncured-pastrami-086861",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/avocados-number-guacamole-065355",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/dipspread-71",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/pdp/avocados-number-guacamole-065355",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/ff",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/ff",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category?filters=%7B%22areNewProducts%22%3Atrue%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/food-8",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/beverages-182",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/flowers-and-plants-203",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/products/category/everything-else-215",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/stories",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/entertaining",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/discover/guides",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/subscribe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?categories=appetizer&page=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?page=1&categories=beverages",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?categories=breakfast&page=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?page=1&categories=lunch",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?page=1&categories=dinner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/recipes?page=1&categories=desserts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/about-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/neighborhood-shares",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/FAQ",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/gift-card-balance-inquiry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/contact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/terms-of-use",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/accessibility",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/transparency-in-supply-chains-act",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home/contact-us",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "home/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "home/_meta.json",
+  "driverVersion": "1"
+}

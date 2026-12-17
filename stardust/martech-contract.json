@@ -1,0 +1,119 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-16T18:18:44.348Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.traderjoes.com"
+ ],
+ "consent": {
+  "cmp": null,
+  "model": "owner-decision",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": {
+   "pages": 0,
+   "of": 1,
+   "libraries": [
+    "tags/www.googletagmanager.com-gtm-GTM-PK37XV6.js"
+   ]
+  }
+ },
+ "routes": [
+  {
+   "id": "adobe-launch",
+   "vendor": "Adobe Launch",
+   "src": "https://assets.adobedtm.com/6e431df7a05d/5db4ef24a88a/launch-d59077aff956.min.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-PK37XV6",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: Google Analytics / Ads"
+ ],
+ "tagManagers": [
+  "Adobe Launch",
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "adobeDataLayer",
+  "dataLayer"
+ ],
+ "tagNotes": {
+  "google-tag-manager": {
+   "rules": [
+    {
+     "name": "tagTJ_GoogleAnalytics (Universal Analytics __ua, TRACK_PAGEVIEW)",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "gtm.js (page view)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-PK37XV6.js — tag {\"function\":\"__ua\",\"vtp_trackType\":\"TRACK_PAGEVIEW\"}; tracking id via __smm lookup Live/Staging/Pre-Production → UA-15671700-1 / UA-15671700-2"
+    },
+    {
+     "name": "Google tag G-2HMPBJHQ41 (__googtag, send_page_view true)",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "page view"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-PK37XV6.js — tag {\"function\":\"__googtag\",\"vtp_tagId\":\"G-2HMPBJHQ41\"}"
+    }
+   ],
+   "dataElements": [
+    {
+     "name": "GA settings (__gas)",
+     "selectors": [],
+     "source": "lookup table on environment (Live / tjs.com Staging / tjs.com Pre-Production)",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-PK37XV6.js — {\"function\":\"__gas\"} and {\"function\":\"__smm\"}"
+    }
+   ],
+   "notes": [
+    "Container also issues Google Consent Mode calls (see consent-mode.json); no CMP detected on the source.",
+    "The __smm environment lookup keys on hostname labels; the new host needs the owner to map it to Live before page views report.",
+    "Klaviyo onsite (static.klaviyo.com/onsite/js/klaviyo.js?company_id=YyBHyr) is in the rendered DOM but not in the server HTML, the GTM library or the Launch library: injected by the source app bundle. Not routed; the owner adds a route if it is kept."
+   ]
+  }
+ },
+ "rewrite": {
+  "rules": [
+   {
+    "id": "RL091990f198584dac958084c0caf1343d",
+    "name": "AA - Global Link Tracking (s.tl) - All Links",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   }
+  ],
+  "dataElements": [
+   {
+    "name": "Internal Search Results Returned",
+    "selectors": [
+     "p.SearchTotal_searchTotal__amount__226Me"
+    ]
+   }
+  ],
+  "library": "Adobe Launch",
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": null
+}

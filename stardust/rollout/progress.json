@@ -1,0 +1,114 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "home"
+      ],
+      "pages": 0,
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "pixel": "0.50% aligned PASS",
+          "dh": 1,
+          "contentRed": 0,
+          "nothingLost": 0,
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "7.67% PASS (hero image decode artifact in capture; pub1 1.59%)",
+          "dh": 1,
+          "contentRed": 0,
+          "nothingLost": 0,
+          "clipped": 0
+        },
+        "crop": "header 0.12%/0.55%, footer 0.03%/0.01% (1440/360)",
+        "chrome": "4/5 icon-signature notes only (inline svg vs /icons file names), accept-residual"
+      },
+      "startedAt": "2026-12-16T19:38:28.650Z",
+      "endedAt": "2026-12-16T20:29:57.239Z",
+      "verdict": "foundation: fixed 4/4 items, docs republished none, lint clean; published gate pub3 PASS 1440 7.67% / 360 0.50%, crop header 0.12/0.55 footer 0.03/0.01"
+    },
+    "archetype": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "home"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-16T19:58:32.188Z",
+      "endedAt": "2026-12-16T20:37:04.673Z",
+      "verdict": "home: gate 1440 0.06% / 360 0.50% aligned, |Δh| 1/1, content 0/0, clipped 0, rounds 1, requests 0",
+      "gates": {
+        "360": {
+          "pixel": "0.50% aligned",
+          "dh": 1,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.06%",
+          "dh": 1,
+          "content": "0/0",
+          "clipped": 0
+        },
+        "motion": "6 matched; header-sticky class rename only",
+        "aiReadability": "58% advisory — carousel clones repeat text as on the live site (kept: replica, no register entry)"
+      },
+      "blocks": 8
+    },
+    "cluster": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "home"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "gates": {},
+      "startedAt": "2026-12-16T20:37:12.814Z",
+      "endedAt": "2026-12-16T20:37:12.814Z",
+      "verdict": "landing: pages 0/0 live (bounded single — no siblings), blocks 0, gate n/a, requests 0"
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "home"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-16T20:37:21.383Z",
+      "endedAt": "2026-12-16T20:40:36.329Z",
+      "gates": {
+        "360": {
+          "pixel": "0.50% aligned",
+          "dh": 1,
+          "text": "0.85%"
+        },
+        "1440": {
+          "pixel": "0.06%",
+          "dh": 1,
+          "text": "0.27%"
+        },
+        "hosts": "aem.page roster + aem.live --eds-host, identical"
+      },
+      "verdict": "gate-all: 1 PASS / 0 FAIL / 0 error of 1 at 1440 and 360 (aem.page and aem.live)"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "home"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-16T20:40:51.579Z",
+      "endedAt": "2026-12-16T20:43:40.137Z",
+      "gates": {
+        "wide": "2560px: 1.5% Δh 1 PASS (report)",
+        "coverage": "update-coverage --gate 1440/360: 1/1 rows matched, 0 flips"
+      },
+      "verdict": "final: freeze check unchanged, 0 foundation requests, refrozen as delivered; wide 2560px: 1 PASS 1.5%; coverage gated 1/1"
+    }
+  }
+}

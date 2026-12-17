@@ -1,0 +1,325 @@
+/* whats-new — lifted from the approved prototype (.row--news, .page-title, .section__header,
+ * .carousel--single, .post), mobile-first. The section row (h1 + What's New + Podcast) is laid
+ * out here because this block owns the section's first column. */
+main > .section.whats-new-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1074px;
+  margin: 0 auto;
+  padding: 24px 25px 0;
+}
+
+main > .section.whats-new-container > div {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.whats-new-container .default-content-wrapper h1 {
+  display: flex;
+  justify-content: center;
+  margin: 0 0 56px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 2.0625rem;
+}
+
+.whats-new .section-header {
+  position: relative;
+  padding: 0 0 1.5rem;
+}
+
+.whats-new .section-title {
+  position: relative;
+  min-height: 32px;
+  margin: 0;
+  padding: 0 0 0.625rem;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.375rem;
+}
+
+.whats-new .section-title :is(h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.whats-new .section-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.whats-new .section-image {
+  position: absolute;
+  top: 0;
+  right: 6px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 128px;
+  height: 128px;
+}
+
+.whats-new .section-image img {
+  max-height: 100%;
+}
+
+/* carousel (slick wrap) */
+.whats-new .carousel {
+  position: relative;
+  margin: 0 0 3.5rem;
+  padding: 0 0 3.875rem;
+}
+
+.whats-new .carousel-list {
+  position: relative;
+  overflow: hidden;
+}
+
+.whats-new .carousel-track {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transform: translateX(-200%);
+  transition: transform 0.5s ease;
+}
+
+.whats-new .carousel-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  padding: 0;
+}
+
+.whats-new .carousel-arrow {
+  position: absolute;
+  top: calc(100% - 32px);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.whats-new .carousel-arrow-prev {
+  left: calc(50% - 64px);
+}
+
+.whats-new .carousel-arrow-next {
+  right: calc(50% - 64px);
+}
+
+.whats-new .carousel-arrow svg {
+  width: 23px;
+  height: 20px;
+  fill: #000;
+}
+
+.whats-new .carousel-dots {
+  position: absolute;
+  bottom: 0;
+  display: none;
+  justify-content: center;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.whats-new .carousel-dots button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  cursor: pointer;
+}
+
+.whats-new .carousel-dots .slick-active button {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--red-bright);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  pointer-events: none;
+}
+
+/* post */
+.whats-new .post {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0.0625rem;
+}
+
+.whats-new .post-link {
+  display: block;
+  width: 100%;
+}
+
+.whats-new .post-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 214px;
+  margin: 0 0 0.625rem;
+}
+
+.whats-new .post-image picture,
+.whats-new .post-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* source: the <picture> itself is the framed box (Post_image) */
+.whats-new .post-image > :is(picture, img) {
+  padding: 0.375rem;
+  border: 1px solid #000;
+  background-color: #fff;
+}
+
+.whats-new .post-image img {
+  object-fit: cover;
+}
+
+.whats-new .post-title :is(h2, h3, h4) {
+  display: -webkit-box;
+  overflow: visible;
+  max-height: 1.875rem;
+  margin: 0 0 0.5rem;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.875rem;
+  letter-spacing: 0;
+  contain: paint;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+.whats-new .post-description {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  letter-spacing: 0;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.whats-new .post-description p {
+  display: contents;
+}
+
+.whats-new .post-description p::after {
+  content: "\a\a";
+}
+
+@media (width >= 848px) {
+  main > .section.whats-new-container > .whats-new-wrapper {
+    width: 58.3333%;
+  }
+
+  main > .section.whats-new-container > .podcast-wrapper {
+    width: 33.3333%;
+    margin-left: 8.3333%;
+  }
+
+  .whats-new-container .default-content-wrapper h1 {
+    font-size: 3rem;
+    line-height: 3.75rem;
+  }
+
+  .whats-new .section-header {
+    padding: 0 0 2rem;
+  }
+
+  .whats-new .section-header-icon {
+    padding: 3rem 0;
+  }
+
+  .whats-new .section-image {
+    display: flex;
+  }
+
+  .whats-new .carousel {
+    margin: 0 0 5rem;
+    padding: 0 0 4.625rem;
+  }
+
+  .whats-new .carousel-track {
+    transform: translateX(-100%);
+  }
+
+  .whats-new .carousel-arrow {
+    top: auto;
+    bottom: 0;
+    width: 14px;
+    height: 14px;
+    transform: translateY(-50%);
+  }
+
+  .whats-new .carousel-arrow-prev {
+    left: calc(50% - 105px);
+  }
+
+  .whats-new .carousel-arrow-next {
+    right: calc(50% - 105px);
+  }
+
+  .whats-new .carousel-arrow svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .whats-new .carousel-arrow:hover svg {
+    fill: var(--red-bright);
+  }
+
+  .whats-new .carousel-dots {
+    display: flex;
+  }
+
+  .whats-new .post-image {
+    height: 325px;
+  }
+
+  .whats-new .post-title :is(h2, h3, h4) {
+    max-height: 3rem;
+    font-size: 2.1875rem;
+    line-height: 3rem;
+  }
+}

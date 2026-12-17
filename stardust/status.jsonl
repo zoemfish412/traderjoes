@@ -1,0 +1,34 @@
+{"ts":"2026-12-16T18:15:53Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"bounded single: https://www.traderjoes.com/home --single --dynamics"}
+{"ts":"2026-12-16T18:16:53Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"1/1 captured live (home, HTTP 200, chrome headless); provenance 1/1; dynamics reach: 3 same-site endpoints, hydrated"}
+{"ts":"2026-12-16T18:17:05Z","skill":"stardust:replica","phase":"preserve-direction","event":"start","detail":"bounded-single promotion; empty register; dynamics triage"}
+{"ts":"2026-12-16T18:18:52Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"bounded-single; register empty; dynamics 12 rows all dispositioned; martech contract 2 routes disabled, no CMP"}
+{"ts":"2026-12-16T18:19:00Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"archetype home (landing): source-spec capture 1440,360, author prototype"}
+{"ts":"2026-12-16T19:34:26Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"home archetype authored; source-spec compare exit 0 at 1440,360; design/ synthesized bounded-single"}
+{"ts":"2026-12-16T19:34:26Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"home 1440,360 (rounds run inside recreate by the archetype worker)"}
+{"ts":"2026-12-16T19:34:26Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"home 1440: pixel 0.13% |Δh| 1 content 0/0 clipped 0 cap-probe PASS; 360: pixel 0.11% |Δh| 1 content 0/0 clipped 0; motion 7/7; approved hands-off"}
+{"ts":"2026-12-16T19:34:41Z","skill":"stardust:replica","phase":"handoff","event":"start","detail":"bounded single: deploy home, foundation, publish, gate on published origin"}
+{"ts":"2026-12-16T19:35:40Z","skill":"stardust:rollout","phase":"A-inventory","event":"start","detail":"single page home (landing), bounded-single"}
+{"ts":"2026-12-16T19:36:07Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"1 page (home/landing), 1 template","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-12-16T19:36:08Z","skill":"stardust:rollout","phase":"B-block","event":"start","detail":"blocks.mjs + plan.mjs"}
+{"ts":"2026-12-16T19:36:11Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"8 distinct blocks, 1 rep page","artifact":"stardust/rollout/plan.json"}
+{"ts":"2026-12-16T19:36:13Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"start","detail":"verify dynamic-features.md against fresh evidence"}
+{"ts":"2026-12-16T19:36:50Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"end","detail":"23 fresh findings, 0 new rows; 12 curated rows dispositioned","artifact":"stardust/dynamic-features.md"}
+{"ts":"2026-12-16T19:36:52Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"units: foundation, archetype(landing), cluster(landing, empty), gate-all, final"}
+{"ts":"2026-12-16T20:43:40Z","skill":"stardust:rollout","phase":"C-deliver","event":"end","detail":"units foundation, archetype(home), cluster(empty), gate-all, final all done; published gate 1440 0.06% / 360 0.50% aligned, wide 2560 1.5%; foundation frozen, 0 requests"}
+{"ts":"2026-12-16T20:43:53Z","skill":"stardust:rollout","phase":"D-site","event":"start","detail":"sitemap, robots, redirects sheet, DA library, root 200"}
+{"ts":"2026-12-16T20:44:38Z","skill":"stardust:rollout","phase":"D-site","event":"end","detail":"served sitemap 1 url (/) matches; redirects sheet live (/home 301 → /); chrome noindex+live; da-library exit 0; root 200"}
+{"ts":"2026-12-16T20:44:51Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"start","detail":"dynamics Phases 4-5: implement self rows, owner batch, parity rows, dynamics-check incl. martech"}
+{"ts":"2026-12-16T21:01:11Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"end","detail":"12 rows (4 self done, 5 interim, owner batch); parity 15/15 PASS on preview after header Escape fix (live 14/15 pending CDN refresh, re-run before H); martech 2/2 parts disabled, no CMP"}
+{"ts":"2026-12-16T21:01:23Z","skill":"stardust:rollout","phase":"E-full-site","event":"start","detail":"full-site verify of the delivered root page on aem.live"}
+{"ts":"2026-12-16T21:06:10Z","skill":"stardust:rollout","phase":"E-full-site","event":"end","detail":"1/1 verified on aem.live (30 out-of-scope /home/* body links repointed to source); render 1440/360 clean; re-gate 0.06% / 0.50%"}
+{"ts":"2026-12-16T21:06:23Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"start","detail":"nav/footer/page internal targets: delivered or redirected to source"}
+{"ts":"2026-12-16T21:10:30Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"end","detail":"80 hrefs on / checked, 0 404; 39 out-of-scope /home/* targets redirected to source (40-row sheet, published); logo links /home → /; scope debt recorded in direction.md; re-gate 0.06% / 0.50%"}
+{"ts":"2026-12-16T21:10:39Z","skill":"stardust:rollout","phase":"F-optimize","event":"start","detail":"multi-source audit + gate on / (aem.live)"}
+{"ts":"2026-12-16T21:15:47Z","skill":"stardust:rollout","phase":"F-optimize","event":"end","detail":"gate pass, health 98/100; P0 0 / P1 5 (open 0: source-parity or accepted) / P2 4 / P3 1; no edits; PSI/CrUX skipped (no key)"}
+{"ts":"2026-12-16T21:15:58Z","skill":"stardust:rollout","phase":"G-aem","event":"start","detail":"autofix-aem dry-run over open findings"}
+{"ts":"2026-12-16T21:16:01Z","skill":"stardust:rollout","phase":"G-aem","event":"end","detail":"autofix-aem dry-run: 0 candidates; nothing applied"}
+{"ts":"2026-12-16T21:16:11Z","skill":"stardust:rollout","phase":"H-report","event":"start","detail":"report, site index, learnings"}
+{"ts":"2026-12-16T21:19:31Z","skill":"stardust:rollout","phase":"H-report","event":"end","detail":"1/1 verified, blocks 8/8, health 98 open P1 0, pixel 1/1 PASS both widths; parity 14/15 live (Escape fix awaiting aem.live CDN, preview 15/15); learnings 7"}
+{"ts":"2026-12-16T21:19:39Z","skill":"stardust:rollout","phase":"I-dashboard","event":"start","detail":"dashboard + done-check"}
+{"ts":"2026-12-16T22:53:04Z","skill":"stardust:rollout","phase":"I-dashboard","event":"end","detail":"dashboard built; 1/1 verified, gate 1440 0.06% / 360 0.41% incl. repeated units; parity 15/15 live; header parity 14 classed findings await owner sign-off (9 owner, 5 accept-residual)"}
+{"ts":"2026-12-16T22:53:11Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"bounded single: home live at / (aem.live), verified; gate 1440 0.06% / 360 0.41% incl. units; parity 15/15; health 98 / 0 open P1; martech 2/2 parts disabled; done-check complete"}

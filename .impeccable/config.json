@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/home-proposed.html"
+        ],
+        "createdAt": "2026-12-16T19:38:44.863Z",
+        "reason": "replica: padding measured from the live source and gated (pixel 0.13%); changing it would be an unregistered design delta"
+      }
+    ]
+  }
+}

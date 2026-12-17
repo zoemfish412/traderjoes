@@ -1,0 +1,40 @@
+{
+  "total": 8,
+  "limit": 8,
+  "offset": 0,
+  "data": [
+    {
+      "name": "announcements",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/blocks/announcements"
+    },
+    {
+      "name": "hero",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/blocks/hero"
+    },
+    {
+      "name": "more-articles",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/blocks/more-articles"
+    },
+    {
+      "name": "podcast",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/blocks/podcast"
+    },
+    {
+      "name": "product-carousel",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/blocks/product-carousel"
+    },
+    {
+      "name": "read-it-eat",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/blocks/read-it-eat"
+    },
+    {
+      "name": "recipes",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/blocks/recipes"
+    },
+    {
+      "name": "whats-new",
+      "path": "https://content.da.live/aemcoder/6accc8a9/library/blocks/whats-new"
+    }
+  ],
+  ":type": "sheet"
+}

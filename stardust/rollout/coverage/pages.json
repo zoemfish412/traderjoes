@@ -1,0 +1,63 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-16T19:35:53.833Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-16T22:52:50.926Z",
+  "pages": [
+    {
+      "slug": "home",
+      "path": "/",
+      "title": "Home | Trader Joe's",
+      "templateId": "home",
+      "source": {
+        "migratedHtml": "stardust/migrated/home/index.html",
+        "metaJson": "stardust/migrated/home/_meta.json",
+        "sourceHash": "sha256:6f9b837aa30d1267028f83b438a85be5a821530d9a051e387912ac68d48faebe",
+        "sourceUrl": "https://www.traderjoes.com/home"
+      },
+      "blocks": [
+        "hero",
+        "whats-new",
+        "podcast",
+        "recipes",
+        "more-articles",
+        "read-it-eat",
+        "announcements",
+        "product-carousel"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--6accc8a9--aemcoder.aem.page/",
+        "deployedAt": "2026-12-16T20:12:33.642Z",
+        "verifiedAt": "2026-12-16T22:52:50.926Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.9,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T22:51:51.988Z"
+        }
+      }
+    }
+  ]
+}

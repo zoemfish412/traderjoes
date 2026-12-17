@@ -1,0 +1,1224 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:8791/home-proposed.html",
+ "at": "2026-12-16T19:15:29.278Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "360": {
+   "root": "#header",
+   "controls": [
+    {
+     "name": "My Store: Portland",
+     "key": "my store portland",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#header>div:nth-of-type(1)>div>span:nth-of-type(2)>a",
+     "expanded": null,
+     "rect": [
+      117,
+      6,
+      123,
+      18
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Suggested Stores"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         30,
+         360,
+         120
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-001-My-Store-Portland-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Suggested Stores"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         30,
+         360,
+         120
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-002-My-Store-Portland-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": []
+    },
+    {
+     "name": "Click to open menu",
+     "key": "click to open menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#header>div:nth-of-type(2)>div:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      16,
+      40,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 6,
+        "inputs": [],
+        "buttons": [
+         "Read it!"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         82,
+         360,
+         762
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": 250,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "header.site-header"
+        }
+       ],
+       "shot": "360-003-Click-to-open-menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 6,
+        "inputs": [],
+        "buttons": [
+         "Read it!"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         82,
+         360,
+         762
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": 250,
+         "delay": 0,
+         "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+         "target": "header.site-header"
+        }
+       ],
+       "shot": "360-004-Click-to-open-menu-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Read it!",
+       "key": "read it",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mega-nav>div>div:nth-of-type(1)>article>button",
+       "expanded": null,
+       "rect": [
+        96,
+        1002,
+        200,
+        40
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Trader Joe's Logo",
+     "key": "trader joes logo",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(2)>div:nth-of-type(2)>a",
+     "href": "http://localhost:8791/home",
+     "expanded": null,
+     "rect": [
+      64,
+      41,
+      204,
+      22
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#header>div:nth-of-type(2)>div:nth-of-type(3)>button",
+     "expanded": null,
+     "rect": [
+      268,
+      36,
+      32,
+      40
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         30,
+         360,
+         51
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-005-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         30,
+         360,
+         51
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-006-Search-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#header>div:nth-of-type(2)>form>input",
+       "expanded": null,
+       "rect": [
+        16,
+        36,
+        274,
+        40
+       ],
+       "actions": {},
+       "search": {
+        "probe": "store",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "http://localhost:8791/home/search?q={q}"
+       }
+      },
+      {
+       "name": "Close",
+       "key": "close",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#header>div:nth-of-type(2)>form>button",
+       "expanded": null,
+       "rect": [
+        306,
+        45,
+        38,
+        21
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 2
+        },
+        "key": {
+         "opened": false,
+         "hides": 2
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Shopping List",
+     "key": "shopping list",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(2)>div:nth-of-type(4)>a",
+     "href": "http://localhost:8791/home/shopping-list",
+     "expanded": null,
+     "rect": [
+      312,
+      40,
+      32,
+      32
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 82,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -30,
+     "height": 82,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -30,
+     "height": 82,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 82,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 6,
+   "truncated": null,
+   "loads": 3,
+   "requests": 180,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "#header",
+   "controls": [
+    {
+     "name": "My Store: Portland",
+     "key": "my store portland",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#header>div:nth-of-type(1)>div>span:nth-of-type(2)>a",
+     "expanded": null,
+     "rect": [
+      882,
+      11,
+      123,
+      18
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Suggested Stores"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         330,
+         32,
+         674,
+         120
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-My-Store-Portland-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Suggested Stores"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         330,
+         32,
+         674,
+         120
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-My-Store-Portland-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": []
+    },
+    {
+     "name": "Stores",
+     "key": "stores",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+     "href": "http://localhost:8791/home/store-search",
+     "expanded": null,
+     "rect": [
+      1034,
+      12,
+      40,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "About Us",
+     "key": "about us",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+     "href": "http://localhost:8791/home/about-us",
+     "expanded": null,
+     "rect": [
+      1117,
+      12,
+      58,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(1)>ul>li:nth-of-type(3)>a",
+     "href": "http://localhost:8791/home/careers",
+     "expanded": null,
+     "rect": [
+      1217,
+      12,
+      49,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Announcements",
+     "key": "announcements",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(1)>ul>li:nth-of-type(4)>a",
+     "href": "http://localhost:8791/home/announcements",
+     "expanded": null,
+     "rect": [
+      1308,
+      12,
+      102,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Click to open menu",
+     "key": "click to open menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#header>div:nth-of-type(2)>div:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      60,
+      50,
+      32,
+      32
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Fearless Flyer",
+          "href": "http://localhost:8791/home/ff"
+         },
+         {
+          "text": "Products",
+          "href": "http://localhost:8791/home/products"
+         },
+         {
+          "text": "What's New",
+          "href": "http://localhost:8791/home/products/category/products-2?filters=%7B%22areNewProducts%22%3Atrue%7D"
+         },
+         {
+          "text": "Food",
+          "href": "http://localhost:8791/home/products/category/food-8"
+         },
+         {
+          "text": "Bakery",
+          "href": "http://localhost:8791/home/products/category/bakery-11"
+         },
+         {
+          "text": "Cheese",
+          "href": "http://localhost:8791/home/products/category/cheese-29"
+         },
+         {
+          "text": "Dairy & Eggs",
+          "href": "http://localhost:8791/home/products/category/dairy-and-eggs-44"
+         },
+         {
+          "text": "Dips, Sauces & Dressings",
+          "href": "http://localhost:8791/home/products/category/dips-sauces-and-dressings-59"
+         },
+         {
+          "text": "Fresh Prepared Foods",
+          "href": "http://localhost:8791/home/products/category/fresh-prepared-foods-80"
+         },
+         {
+          "text": "From the Freezer",
+          "href": "http://localhost:8791/home/products/category/from-the-freezer-95"
+         },
+         {
+          "text": "Fresh Fruits & Veggies",
+          "href": "http://localhost:8791/home/products/category/fresh-fruits-and-veggies-113"
+         },
+         {
+          "text": "Meat, Seafood & Plant-based",
+          "href": "http://localhost:8791/home/products/category/meat-seafood-and-plant-based-122"
+         },
+         {
+          "text": "For the Pantry",
+          "href": "http://localhost:8791/home/products/category/for-the-pantry-137"
+         },
+         {
+          "text": "Snacks & Sweets",
+          "href": "http://localhost:8791/home/products/category/snacks-and-sweets-167"
+         },
+         {
+          "text": "Beverages",
+          "href": "http://localhost:8791/home/products/category/beverages-182"
+         },
+         {
+          "text": "Flower & Plants",
+          "href": "http://localhost:8791/home/products/category/flowers-and-plants-203"
+         },
+         {
+          "text": "Everything Else",
+          "href": "http://localhost:8791/home/products/category/everything-else-215"
+         },
+         {
+          "text": "Discover",
+          "href": "http://localhost:8791/home/discover"
+         },
+         {
+          "text": "Entertaining",
+          "href": "http://localhost:8791/home/discover/entertaining"
+         },
+         {
+          "text": "Guides",
+          "href": "http://localhost:8791/home/discover/guides"
+         },
+         {
+          "text": "Stories",
+          "href": "http://localhost:8791/home/discover/stories"
+         },
+         {
+          "text": "Subscribe",
+          "href": "http://localhost:8791/home/subscribe"
+         },
+         {
+          "text": "Recipes",
+          "href": "http://localhost:8791/home/recipes"
+         },
+         {
+          "text": "Appetizers & Sides",
+          "href": "http://localhost:8791/home/recipes?categories=appetizer&page=1"
+         },
+         {
+          "text": "Beverages",
+          "href": "http://localhost:8791/home/recipes?categories=beverages"
+         },
+         {
+          "text": "Breakfast",
+          "href": "http://localhost:8791/home/recipes?categories=breakfast&page=1"
+         },
+         {
+          "text": "Lunch",
+          "href": "http://localhost:8791/home/recipes?page=1&categories=lunch"
+         },
+         {
+          "text": "Dinner",
+          "href": "http://localhost:8791/home/recipes?page=1&categories=dinner"
+         },
+         {
+          "text": "Desserts",
+          "href": "http://localhost:8791/home/recipes?page=1&categories=desserts"
+         },
+         {
+          "text": "Listen",
+          "href": "http://localhost:8791/home/podcast"
+         },
+         {
+          "text": "Careers",
+          "href": "http://localhost:8791/home/careers"
+         },
+         {
+          "text": "About Us",
+          "href": "http://localhost:8791/home/about-us"
+         },
+         {
+          "text": "Neighborhood Shares",
+          "href": "http://localhost:8791/home/neighborhood-shares"
+         },
+         {
+          "text": "Announcements",
+          "href": "http://localhost:8791/home/announcements"
+         },
+         {
+          "text": "Careers",
+          "href": "http://localhost:8791/home/careers"
+         },
+         {
+          "text": "Contact Us",
+          "href": "http://localhost:8791/home/contact-us"
+         },
+         {
+          "text": "Find A Store",
+          "href": "http://localhost:8791/home/store-search"
+         }
+        ],
+        "headings": [
+         "Fearless Flyer"
+        ],
+        "images": 7,
+        "inputs": [],
+        "buttons": [
+         "Read it!"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         92,
+         1440,
+         808
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "1440-003-Click-to-open-menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Fearless Flyer",
+          "href": "http://localhost:8791/home/ff"
+         },
+         {
+          "text": "Products",
+          "href": "http://localhost:8791/home/products"
+         },
+         {
+          "text": "What's New",
+          "href": "http://localhost:8791/home/products/category/products-2?filters=%7B%22areNewProducts%22%3Atrue%7D"
+         },
+         {
+          "text": "Food",
+          "href": "http://localhost:8791/home/products/category/food-8"
+         },
+         {
+          "text": "Bakery",
+          "href": "http://localhost:8791/home/products/category/bakery-11"
+         },
+         {
+          "text": "Cheese",
+          "href": "http://localhost:8791/home/products/category/cheese-29"
+         },
+         {
+          "text": "Dairy & Eggs",
+          "href": "http://localhost:8791/home/products/category/dairy-and-eggs-44"
+         },
+         {
+          "text": "Dips, Sauces & Dressings",
+          "href": "http://localhost:8791/home/products/category/dips-sauces-and-dressings-59"
+         },
+         {
+          "text": "Fresh Prepared Foods",
+          "href": "http://localhost:8791/home/products/category/fresh-prepared-foods-80"
+         },
+         {
+          "text": "From the Freezer",
+          "href": "http://localhost:8791/home/products/category/from-the-freezer-95"
+         },
+         {
+          "text": "Fresh Fruits & Veggies",
+          "href": "http://localhost:8791/home/products/category/fresh-fruits-and-veggies-113"
+         },
+         {
+          "text": "Meat, Seafood & Plant-based",
+          "href": "http://localhost:8791/home/products/category/meat-seafood-and-plant-based-122"
+         },
+         {
+          "text": "For the Pantry",
+          "href": "http://localhost:8791/home/products/category/for-the-pantry-137"
+         },
+         {
+          "text": "Snacks & Sweets",
+          "href": "http://localhost:8791/home/products/category/snacks-and-sweets-167"
+         },
+         {
+          "text": "Beverages",
+          "href": "http://localhost:8791/home/products/category/beverages-182"
+         },
+         {
+          "text": "Flower & Plants",
+          "href": "http://localhost:8791/home/products/category/flowers-and-plants-203"
+         },
+         {
+          "text": "Everything Else",
+          "href": "http://localhost:8791/home/products/category/everything-else-215"
+         },
+         {
+          "text": "Discover",
+          "href": "http://localhost:8791/home/discover"
+         },
+         {
+          "text": "Entertaining",
+          "href": "http://localhost:8791/home/discover/entertaining"
+         },
+         {
+          "text": "Guides",
+          "href": "http://localhost:8791/home/discover/guides"
+         },
+         {
+          "text": "Stories",
+          "href": "http://localhost:8791/home/discover/stories"
+         },
+         {
+          "text": "Subscribe",
+          "href": "http://localhost:8791/home/subscribe"
+         },
+         {
+          "text": "Recipes",
+          "href": "http://localhost:8791/home/recipes"
+         },
+         {
+          "text": "Appetizers & Sides",
+          "href": "http://localhost:8791/home/recipes?categories=appetizer&page=1"
+         },
+         {
+          "text": "Beverages",
+          "href": "http://localhost:8791/home/recipes?categories=beverages"
+         },
+         {
+          "text": "Breakfast",
+          "href": "http://localhost:8791/home/recipes?categories=breakfast&page=1"
+         },
+         {
+          "text": "Lunch",
+          "href": "http://localhost:8791/home/recipes?page=1&categories=lunch"
+         },
+         {
+          "text": "Dinner",
+          "href": "http://localhost:8791/home/recipes?page=1&categories=dinner"
+         },
+         {
+          "text": "Desserts",
+          "href": "http://localhost:8791/home/recipes?page=1&categories=desserts"
+         },
+         {
+          "text": "Listen",
+          "href": "http://localhost:8791/home/podcast"
+         },
+         {
+          "text": "Careers",
+          "href": "http://localhost:8791/home/careers"
+         },
+         {
+          "text": "About Us",
+          "href": "http://localhost:8791/home/about-us"
+         },
+         {
+          "text": "Neighborhood Shares",
+          "href": "http://localhost:8791/home/neighborhood-shares"
+         },
+         {
+          "text": "Announcements",
+          "href": "http://localhost:8791/home/announcements"
+         },
+         {
+          "text": "Careers",
+          "href": "http://localhost:8791/home/careers"
+         },
+         {
+          "text": "Contact Us",
+          "href": "http://localhost:8791/home/contact-us"
+         },
+         {
+          "text": "Find A Store",
+          "href": "http://localhost:8791/home/store-search"
+         }
+        ],
+        "headings": [
+         "Fearless Flyer"
+        ],
+        "images": 7,
+        "inputs": [],
+        "buttons": [
+         "Read it!"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         92,
+         1440,
+         808
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "1440-004-Click-to-open-menu-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Read it!",
+       "key": "read it",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mega-nav>div>div:nth-of-type(1)>article>button",
+       "expanded": null,
+       "rect": [
+        279,
+        609,
+        147,
+        40
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Trader Joe's Logo",
+     "key": "trader joes logo",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(2)>div:nth-of-type(2)>a",
+     "href": "http://localhost:8791/home",
+     "expanded": null,
+     "rect": [
+      162,
+      51,
+      210,
+      23
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search Search",
+     "key": "search search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#header>div:nth-of-type(2)>div:nth-of-type(3)>button",
+     "expanded": null,
+     "rect": [
+      1152,
+      46,
+      90,
+      40
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         40,
+         1440,
+         51
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-005-Search-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         40,
+         1440,
+         51
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-006-Search-Search-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#header>div:nth-of-type(2)>form>input",
+       "expanded": null,
+       "rect": [
+        60,
+        46,
+        1296,
+        40
+       ],
+       "actions": {},
+       "search": {
+        "probe": "store",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "http://localhost:8791/home/search?q={q}"
+       }
+      },
+      {
+       "name": "Close",
+       "key": "close",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#header>div:nth-of-type(2)>form>button",
+       "expanded": null,
+       "rect": [
+        1372,
+        55,
+        38,
+        21
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "hides": 2
+        },
+        "key": {
+         "opened": false,
+         "hides": 2
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Shopping List",
+     "key": "shopping list",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(2)>div:nth-of-type(4)>a",
+     "href": "http://localhost:8791/home/shopping-list",
+     "expanded": null,
+     "rect": [
+      1280,
+      50,
+      130,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Fearless Flyer",
+     "key": "fearless flyer",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>nav>ul>li:nth-of-type(1)>a",
+     "href": "http://localhost:8791/home/ff",
+     "expanded": null,
+     "rect": [
+      39,
+      100,
+      76,
+      116
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Products",
+     "key": "products",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>nav>ul>li:nth-of-type(2)>a",
+     "href": "http://localhost:8791/home/products",
+     "expanded": null,
+     "rect": [
+      39,
+      231,
+      76,
+      99
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Discover",
+     "key": "discover",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>nav>ul>li:nth-of-type(3)>a",
+     "href": "http://localhost:8791/home/discover",
+     "expanded": null,
+     "rect": [
+      39,
+      345,
+      76,
+      99
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Recipes",
+     "key": "recipes",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>nav>ul>li:nth-of-type(4)>a",
+     "href": "http://localhost:8791/home/recipes",
+     "expanded": null,
+     "rect": [
+      39,
+      458,
+      76,
+      99
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Listen",
+     "key": "listen",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>nav>ul>li:nth-of-type(5)>a",
+     "href": "http://localhost:8791/home/podcast",
+     "expanded": null,
+     "rect": [
+      39,
+      572,
+      76,
+      99
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 92,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -40,
+     "height": 92,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -40,
+     "height": 92,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 92,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 6,
+   "truncated": null,
+   "loads": 3,
+   "requests": 180,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "store"
+}

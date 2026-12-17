@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.traderjoes.com/home (live side from the live snapshot stardust/replica/gates/home-1440/live-snapshot.json, frozen 2026-12-16T18:44:50.564Z — no live navigation)
+  build: http://localhost:8791/home-proposed.html
+
+■ header: ✓ parity — 13 paired of 13/13 texts, 10/10 icons
+  region live:  header#header.header — outermost <header>, box 0,0 1440×92; selector #header
+  region build: header#header.site-header — outermost <header>, box 0,0 1440×92; selector #header
+
+■ footer: ✓ parity — 38 paired of 38/38 texts, 7/7 icons
+  region live:  footer.footer — outermost <footer>, box 0,5312 1440×612; selector #spa-root > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > footer
+  region build: footer.site-footer — outermost <footer>, box 0,5312 1440×612; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

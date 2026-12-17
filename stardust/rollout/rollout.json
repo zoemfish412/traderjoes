@@ -1,0 +1,42 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-16T19:35:53.833Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.traderjoes.com",
+    "da": {
+      "org": "aemcoder",
+      "site": "6accc8a9",
+      "ref": "main"
+    },
+    "liveHost": "main--6accc8a9--aemcoder.aem.live",
+    "site": "6accc8a9"
+  },
+  "scope": {
+    "pages": 1,
+    "discovered": 1,
+    "capped": false,
+    "pageCap": 1
+  },
+  "lastRun": {
+    "at": "2026-12-16T22:52:50.926Z",
+    "pages": {
+      "total": 1,
+      "verified": 1,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 8,
+      "converted": 8,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

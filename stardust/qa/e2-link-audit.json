@@ -1,0 +1,997 @@
+{
+  "origin": "https://main--6accc8a9--aemcoder.aem.live",
+  "date": "2026-12-16T21:08:24.879Z",
+  "summary": {
+    "checked": 80,
+    "http404": 0,
+    "non2xx": [
+      "429 https://www.instagram.com/traderjoes/"
+    ],
+    "internal": 46,
+    "internalWithExt": 0,
+    "internalNotRootRelative": 0
+  },
+  "rows": [
+    {
+      "url": "https://locations.traderjoes.com/",
+      "raw": "https://locations.traderjoes.com/",
+      "zones": [
+        "footer"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://locations.traderjoes.com/"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/",
+      "raw": "/",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "200 ",
+      "status": 200,
+      "final": "https://main--6accc8a9--aemcoder.aem.live/"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/about-us",
+      "raw": "/home/about-us",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/about-us",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/about-us"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/accessibility",
+      "raw": "/home/accessibility",
+      "zones": [
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/accessibility",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/accessibility"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/announcements",
+      "raw": "/home/announcements",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/announcements",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/announcements"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/careers",
+      "raw": "/home/careers",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/careers",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/careers"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/contact-us",
+      "raw": "/home/contact-us",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/contact-us",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/contact-us"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/discover",
+      "raw": "/home/discover",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/discover",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/discover/entertaining",
+      "raw": "/home/discover/entertaining",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/discover/entertaining",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/entertaining"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/discover/guides",
+      "raw": "/home/discover/guides",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/discover/guides",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/guides"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/discover/stories",
+      "raw": "/home/discover/stories",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/discover/stories",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/stories"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/FAQ",
+      "raw": "/home/FAQ",
+      "zones": [
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/FAQ",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/FAQ"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/ff",
+      "raw": "/home/ff",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/ff",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/ff"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/gift-card-balance-inquiry",
+      "raw": "/home/gift-card-balance-inquiry",
+      "zones": [
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/gift-card-balance-inquiry",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/gift-card-balance-inquiry"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/neighborhood-shares",
+      "raw": "/home/neighborhood-shares",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/neighborhood-shares",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/neighborhood-shares"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/podcast",
+      "raw": "/home/podcast",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/podcast",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/podcast"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/privacy-policy",
+      "raw": "/home/privacy-policy",
+      "zones": [
+        "main",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/privacy-policy",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/privacy-policy"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products",
+      "raw": "/home/products",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category?filters=%7B%22areNewProducts%22%3Atrue%7D",
+      "raw": "/home/products/category?filters=%7B%22areNewProducts%22%3Atrue%7D",
+      "zones": [
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category?filters=%7B%22areNewProducts%22%3Atrue%7D",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category?filters=%7B%22areNewProducts%22%3Atrue%7D"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/bakery-11",
+      "raw": "/home/products/category/bakery-11",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/bakery-11",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/bakery-11"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/beverages-182",
+      "raw": "/home/products/category/beverages-182",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/beverages-182",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/beverages-182"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/cheese-29",
+      "raw": "/home/products/category/cheese-29",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/cheese-29",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/cheese-29"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/dairy-and-eggs-44",
+      "raw": "/home/products/category/dairy-and-eggs-44",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/dairy-and-eggs-44",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/dairy-and-eggs-44"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/dips-sauces-and-dressings-59",
+      "raw": "/home/products/category/dips-sauces-and-dressings-59",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/dips-sauces-and-dressings-59",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/dips-sauces-and-dressings-59"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/everything-else-215",
+      "raw": "/home/products/category/everything-else-215",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/everything-else-215",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/everything-else-215"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/flowers-and-plants-203",
+      "raw": "/home/products/category/flowers-and-plants-203",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/flowers-and-plants-203",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/flowers-and-plants-203"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/food-8",
+      "raw": "/home/products/category/food-8",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/food-8",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/food-8"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/for-the-pantry-137",
+      "raw": "/home/products/category/for-the-pantry-137",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/for-the-pantry-137",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/for-the-pantry-137"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/fresh-fruits-and-veggies-113",
+      "raw": "/home/products/category/fresh-fruits-and-veggies-113",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/fresh-fruits-and-veggies-113",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/fresh-fruits-and-veggies-113"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/fresh-prepared-foods-80",
+      "raw": "/home/products/category/fresh-prepared-foods-80",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/fresh-prepared-foods-80",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/fresh-prepared-foods-80"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/from-the-freezer-95",
+      "raw": "/home/products/category/from-the-freezer-95",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/from-the-freezer-95",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/from-the-freezer-95"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/meat-seafood-and-plant-based-122",
+      "raw": "/home/products/category/meat-seafood-and-plant-based-122",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/meat-seafood-and-plant-based-122",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/meat-seafood-and-plant-based-122"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/products-2?filters=%7B%22areNewProducts%22%3Atrue%7D",
+      "raw": "/home/products/category/products-2?filters=%7B%22areNewProducts%22%3Atrue%7D",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/products-2?filters=%7B%22areNewProducts%22%3Atrue%7D",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/products-2?filters=%7B%22areNewProducts%22%3Atrue%7D"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/products/category/snacks-and-sweets-167",
+      "raw": "/home/products/category/snacks-and-sweets-167",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/products/category/snacks-and-sweets-167",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/snacks-and-sweets-167"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/recipes",
+      "raw": "/home/recipes",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/recipes",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/recipes?categories=appetizer&page=1",
+      "raw": "/home/recipes?categories=appetizer&page=1",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/recipes?categories=appetizer&page=1",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes?categories=appetizer&page=1"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/recipes?categories=beverages",
+      "raw": "/home/recipes?categories=beverages",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/recipes?categories=beverages",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes?categories=beverages"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/recipes?categories=breakfast&page=1",
+      "raw": "/home/recipes?categories=breakfast&page=1",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/recipes?categories=breakfast&page=1",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes?categories=breakfast&page=1"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/recipes?page=1&categories=beverages",
+      "raw": "/home/recipes?page=1&categories=beverages",
+      "zones": [
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/recipes?page=1&categories=beverages",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes?page=1&categories=beverages"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/recipes?page=1&categories=desserts",
+      "raw": "/home/recipes?page=1&categories=desserts",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/recipes?page=1&categories=desserts",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes?page=1&categories=desserts"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/recipes?page=1&categories=dinner",
+      "raw": "/home/recipes?page=1&categories=dinner",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/recipes?page=1&categories=dinner",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes?page=1&categories=dinner"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/recipes?page=1&categories=lunch",
+      "raw": "/home/recipes?page=1&categories=lunch",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/recipes?page=1&categories=lunch",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes?page=1&categories=lunch"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/shopping-list",
+      "raw": "/home/shopping-list",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/shopping-list",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/shopping-list"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/store-search",
+      "raw": "/home/store-search",
+      "zones": [
+        "header"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/store-search",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/store-search"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/subscribe",
+      "raw": "/home/subscribe",
+      "zones": [
+        "header",
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/subscribe",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/subscribe"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/terms-of-use",
+      "raw": "/home/terms-of-use",
+      "zones": [
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/terms-of-use",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/terms-of-use"
+    },
+    {
+      "url": "https://main--6accc8a9--aemcoder.aem.live/home/transparency-in-supply-chains-act",
+      "raw": "/home/transparency-in-supply-chains-act",
+      "zones": [
+        "footer"
+      ],
+      "internal": true,
+      "extensionless": true,
+      "ourHop": "301 https://www.traderjoes.com/home/transparency-in-supply-chains-act",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/transparency-in-supply-chains-act"
+    },
+    {
+      "url": "https://www.instagram.com/traderjoes/",
+      "raw": "https://www.instagram.com/traderjoes/",
+      "zones": [
+        "footer"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 429,
+      "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftraderjoes%2F&is_from_rle"
+    },
+    {
+      "url": "https://www.pinterest.com/traderjoes/_created/",
+      "raw": "https://www.pinterest.com/traderjoes/_created/",
+      "zones": [
+        "footer"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.pinterest.com/traderjoes/_created/"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/discover",
+      "raw": "https://www.traderjoes.com/home/discover",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/discover/guides",
+      "raw": "https://www.traderjoes.com/home/discover/guides",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/guides"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/discover/guides/lemon-thyme-triple-berry-pie",
+      "raw": "https://www.traderjoes.com/home/discover/guides/lemon-thyme-triple-berry-pie",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/guides/lemon-thyme-triple-berry-pie"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/discover/stories",
+      "raw": "https://www.traderjoes.com/home/discover/stories",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/stories"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/discover/stories/are-you-cereal-right-now",
+      "raw": "https://www.traderjoes.com/home/discover/stories/are-you-cereal-right-now",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/stories/are-you-cereal-right-now"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/discover/stories/bark-park",
+      "raw": "https://www.traderjoes.com/home/discover/stories/bark-park",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/stories/bark-park"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/discover/stories/holiday-products-2026",
+      "raw": "https://www.traderjoes.com/home/discover/stories/holiday-products-2026",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/stories/holiday-products-2026"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/discover/stories/hot-cocoa-hedgehog-mountain",
+      "raw": "https://www.traderjoes.com/home/discover/stories/hot-cocoa-hedgehog-mountain",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/discover/stories/hot-cocoa-hedgehog-mountain"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/ff",
+      "raw": "https://www.traderjoes.com/home/ff",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/ff"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/podcast",
+      "raw": "https://www.traderjoes.com/home/podcast",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/podcast"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/category/beef-pork-lamb-125",
+      "raw": "https://www.traderjoes.com/home/products/category/beef-pork-lamb-125",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/beef-pork-lamb-125"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/category/cool-desserts-107",
+      "raw": "https://www.traderjoes.com/home/products/category/cool-desserts-107",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/cool-desserts-107"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/category/dipspread-71",
+      "raw": "https://www.traderjoes.com/home/products/category/dipspread-71",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/dipspread-71"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/category/household-essentials-218",
+      "raw": "https://www.traderjoes.com/home/products/category/household-essentials-218",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/household-essentials-218"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/category/juices-more-185",
+      "raw": "https://www.traderjoes.com/home/products/category/juices-more-185",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/category/juices-more-185"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/avocados-number-guacamole-065355",
+      "raw": "https://www.traderjoes.com/home/products/pdp/avocados-number-guacamole-065355",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/avocados-number-guacamole-065355"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/chocolat-glace-frozen-dessert-084783",
+      "raw": "https://www.traderjoes.com/home/products/pdp/chocolat-glace-frozen-dessert-084783",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/chocolat-glace-frozen-dessert-084783"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/cranberry-caramel-tarte-084788",
+      "raw": "https://www.traderjoes.com/home/products/pdp/cranberry-caramel-tarte-084788",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/cranberry-caramel-tarte-084788"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/dark-milk-chocolate-peanut-butter-salted-fudge-cups-084975",
+      "raw": "https://www.traderjoes.com/home/products/pdp/dark-milk-chocolate-peanut-butter-salted-fudge-cups-084975",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/dark-milk-chocolate-peanut-butter-salted-fudge-cups-084975"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083",
+      "raw": "https://www.traderjoes.com/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/holiday-joe-joes-085091",
+      "raw": "https://www.traderjoes.com/home/products/pdp/holiday-joe-joes-085091",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/holiday-joe-joes-085091"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852",
+      "raw": "https://www.traderjoes.com/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/just-like-your-grandmas-stuffing-chicken-sausage-084852"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/organic-pomegranate-twist-drink-mixer-084839",
+      "raw": "https://www.traderjoes.com/home/products/pdp/organic-pomegranate-twist-drink-mixer-084839",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/organic-pomegranate-twist-drink-mixer-084839"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/sparkling-apple-cider-012493",
+      "raw": "https://www.traderjoes.com/home/products/pdp/sparkling-apple-cider-012493",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/sparkling-apple-cider-012493"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787",
+      "raw": "https://www.traderjoes.com/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/products/pdp/uncured-pastrami-086861",
+      "raw": "https://www.traderjoes.com/home/products/pdp/uncured-pastrami-086861",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/products/pdp/uncured-pastrami-086861"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/recipes",
+      "raw": "https://www.traderjoes.com/home/recipes",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/recipes/here-we-come-a-wassailing",
+      "raw": "https://www.traderjoes.com/home/recipes/here-we-come-a-wassailing",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes/here-we-come-a-wassailing"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/recipes/parmesan-tapenade-arancini",
+      "raw": "https://www.traderjoes.com/home/recipes/parmesan-tapenade-arancini",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes/parmesan-tapenade-arancini"
+    },
+    {
+      "url": "https://www.traderjoes.com/home/recipes/salted-pots-de-creme",
+      "raw": "https://www.traderjoes.com/home/recipes/salted-pots-de-creme",
+      "zones": [
+        "main"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.traderjoes.com/home/recipes/salted-pots-de-creme"
+    },
+    {
+      "url": "https://www.youtube.com/traderjoes",
+      "raw": "https://www.youtube.com/traderjoes",
+      "zones": [
+        "footer"
+      ],
+      "internal": false,
+      "extensionless": true,
+      "ourHop": "",
+      "status": 200,
+      "final": "https://www.youtube.com/traderjoes"
+    }
+  ]
+}

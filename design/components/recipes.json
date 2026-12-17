@@ -1,0 +1,108 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "recipes",
+  "title": "Recipes",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "header",
+      "selector": ".section-header",
+      "description": "Section title with the double rule; optional icon (desktop only)"
+    },
+    {
+      "part": "title",
+      "selector": ".section-title",
+      "description": "Authored h2, sans 17px bold"
+    },
+    {
+      "part": "slider",
+      "selector": ".recipes-slider",
+      "description": "Three-up rotated list >= 848px; one-card slider with arrows below"
+    },
+    {
+      "part": "recipe",
+      "selector": ".recipes-item",
+      "description": "Recipe card: label flag, handwritten title, taped photo, description, facts",
+      "repeats": true
+    },
+    {
+      "part": "actions",
+      "selector": ".btn-wrap",
+      "description": "CTA"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true,
+      "description": "h2 section title"
+    },
+    {
+      "name": "icon",
+      "type": "image",
+      "part": "header",
+      "description": "Optional icon picture in the head row"
+    },
+    {
+      "name": "recipes",
+      "type": "list",
+      "part": "recipe",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "part": "recipe"
+        },
+        {
+          "name": "title",
+          "type": "link",
+          "part": "recipe",
+          "required": true,
+          "description": "h3 holding the recipe link"
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "part": "recipe"
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "part": "recipe"
+        },
+        {
+          "name": "facts",
+          "type": "list",
+          "part": "recipe",
+          "description": "Serves / Time items",
+          "of": [
+            {
+              "name": "fact",
+              "type": "text",
+              "part": "recipe",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "colour",
+          "type": "text",
+          "part": "recipe",
+          "description": "Cell 2 variant word: tan-white | tan-blue | tan (default by position)"
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "actions",
+      "description": "Bold link (primary button)"
+    }
+  ]
+}

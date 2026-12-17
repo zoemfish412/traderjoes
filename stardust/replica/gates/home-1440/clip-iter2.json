@@ -1,0 +1,2983 @@
+{
+ "url": "http://localhost:8791/home-proposed.html",
+ "at": "2026-12-16T18:53:28.905Z",
+ "width": 1440,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 5924,
+ "pageW": 1440,
+ "counts": {
+  "textClipped": 7,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 23,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 33,
+  "offPage": 123,
+  "textNodes": 257,
+  "controls": 154,
+  "total": 7
+ },
+ "findings": [
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "ul.carousel__track > li.carousel__slide.carousel__slide--clone > article.post > a.post__link",
+   "text": "dark & milk chocolate peanut butter & salted fudge cups",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": -412,
+    "t": 1066,
+    "r": 183,
+    "b": 1457,
+    "w": 595,
+    "h": 391
+   },
+   "clip": {
+    "l": 196,
+    "t": 1066,
+    "r": 817,
+    "b": 1529,
+    "w": 621,
+    "h": 463
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.carousel__slide.carousel__slide--clone > article.post > a.post__link > h3.post__title",
+   "text": "dark & milk chocolate peanut butter & salted fudge cups",
+   "clipper": "h3.post__title",
+   "rect": {
+    "l": -412,
+    "t": 1402,
+    "r": 160,
+    "b": 1448,
+    "w": 573,
+    "h": 46
+   },
+   "clip": {
+    "l": -412,
+    "t": 1401,
+    "r": 183,
+    "b": 1449,
+    "w": 595,
+    "h": 48
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 5,
+   "path": "li.carousel__slide.carousel__slide--clone > article.post > div.post__description > p",
+   "text": "on the one hand, we understand the argument of “if it ain’t ",
+   "clipper": "div.post__description",
+   "rect": {
+    "l": -412,
+    "t": 1458,
+    "r": 141,
+    "b": 1480,
+    "w": 554,
+    "h": 22
+   },
+   "clip": {
+    "l": -412,
+    "t": 1457,
+    "r": 183,
+    "b": 1529,
+    "w": 595,
+    "h": 72
+   },
+   "lines": 8
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 5,
+   "path": "li.carousel__slide.carousel__slide--clone > article.post > div.post__description > p",
+   "text": "you owe it yourself to try these super flavorful and delight",
+   "clipper": "div.post__description",
+   "rect": {
+    "l": 118,
+    "t": 1626,
+    "r": 177,
+    "b": 1648,
+    "w": 60,
+    "h": 22
+   },
+   "clip": {
+    "l": -412,
+    "t": 1457,
+    "r": 183,
+    "b": 1529,
+    "w": 595,
+    "h": 72
+   },
+   "lines": 6
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "li.carousel__slide.is-active > article.post > a.post__link > h3.post__title",
+   "text": "uncured calabrese salami and fresh mozzarella swirls",
+   "clipper": "h3.post__title",
+   "rect": {
+    "l": 209,
+    "t": 1402,
+    "r": 772,
+    "b": 1448,
+    "w": 563,
+    "h": 46
+   },
+   "clip": {
+    "l": 209,
+    "t": 1401,
+    "r": 804,
+    "b": 1449,
+    "w": 595,
+    "h": 48
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 6,
+   "path": "li.carousel__slide.is-active > article.post > div.post__description > p",
+   "text": "the season of holiday gatherings is upon us, and if there’s ",
+   "clipper": "div.post__description",
+   "rect": {
+    "l": 209,
+    "t": 1458,
+    "r": 774,
+    "b": 1480,
+    "w": 565,
+    "h": 22
+   },
+   "clip": {
+    "l": 209,
+    "t": 1457,
+    "r": 804,
+    "b": 1529,
+    "w": 595,
+    "h": 72
+   },
+   "lines": 10
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 6,
+   "path": "li.carousel__slide.is-active > article.post > div.post__description > p",
+   "text": "these swirls make a striking and tasty addition to any charc",
+   "clipper": "div.post__description",
+   "rect": {
+    "l": 244,
+    "t": 1650,
+    "r": 794,
+    "b": 1672,
+    "w": 550,
+    "h": 22
+   },
+   "clip": {
+    "l": 209,
+    "t": 1457,
+    "r": 804,
+    "b": 1529,
+    "w": 595,
+    "h": 72
+   },
+   "lines": 6
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "ul.carousel__track > li.carousel__slide > article.post > a.post__link",
+   "text": "holiday joe-joe's",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 830,
+    "t": 1066,
+    "r": 1426,
+    "b": 1457,
+    "w": 595,
+    "h": 391
+   },
+   "clip": {
+    "l": 196,
+    "t": 1066,
+    "r": 817,
+    "b": 1529,
+    "w": 621,
+    "h": 463
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.carousel__slide > article.post > a.post__link > h3.post__title",
+   "text": "holiday joe-joe's",
+   "clipper": "h3.post__title",
+   "rect": {
+    "l": 830,
+    "t": 1402,
+    "r": 1092,
+    "b": 1448,
+    "w": 261,
+    "h": 46
+   },
+   "clip": {
+    "l": 830,
+    "t": 1401,
+    "r": 1425,
+    "b": 1449,
+    "w": 595,
+    "h": 48
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 5,
+   "path": "li.carousel__slide > article.post > div.post__description > p",
+   "text": "depending on your family’s traditions, you might decorate yo",
+   "clipper": "div.post__description",
+   "rect": {
+    "l": 830,
+    "t": 1458,
+    "r": 1373,
+    "b": 1480,
+    "w": 543,
+    "h": 22
+   },
+   "clip": {
+    "l": 830,
+    "t": 1457,
+    "r": 1425,
+    "b": 1529,
+    "w": 595,
+    "h": 72
+   },
+   "lines": 9
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 6,
+   "path": "li.carousel__slide > article.post > div.post__description > p",
+   "text": "great for adding an ornamental flourish to a holiday dessert",
+   "clipper": "div.post__description",
+   "rect": {
+    "l": 897,
+    "t": 1626,
+    "r": 1424,
+    "b": 1648,
+    "w": 527,
+    "h": 22
+   },
+   "clip": {
+    "l": 830,
+    "t": 1457,
+    "r": 1425,
+    "b": 1529,
+    "w": 595,
+    "h": 72
+   },
+   "lines": 6
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 42,
+   "hiddenLines": 0,
+   "path": "article.recipe > a.recipe__link.recipe--tan-white > header.recipe__header > h3.recipe__title",
+   "text": "salted dark chocolate pots de crême",
+   "clipper": "h3.recipe__title",
+   "rect": {
+    "l": 259,
+    "t": 1929,
+    "r": 392,
+    "b": 1974,
+    "w": 133,
+    "h": 45
+   },
+   "clip": {
+    "l": 258,
+    "t": 1931,
+    "r": 502,
+    "b": 2011,
+    "w": 244,
+    "h": 80
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 3,
+   "hiddenLines": 5,
+   "path": "a.recipe__link.recipe--tan-white > div.recipe__footer > div.recipe__desc > p",
+   "text": ", translated from french, means “pot of cream.” in our “pots",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 344,
+    "t": 2211,
+    "r": 462,
+    "b": 2235,
+    "w": 118,
+    "h": 24
+   },
+   "clip": {
+    "l": 247,
+    "t": 2209,
+    "r": 503,
+    "b": 2281,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 8
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "div.recipe__footer > div.recipe__desc > p > b",
+   "text": "trader joe’s portuguese flor de sal",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 245,
+    "t": 2402,
+    "r": 481,
+    "b": 2428,
+    "w": 236,
+    "h": 26
+   },
+   "clip": {
+    "l": 247,
+    "t": 2209,
+    "r": 503,
+    "b": 2281,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "a.recipe__link.recipe--tan-white > div.recipe__footer > div.recipe__desc > p",
+   "text": "—the key ingredient that adds depth and balance to every bit",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 267,
+    "t": 2426,
+    "r": 480,
+    "b": 2452,
+    "w": 213,
+    "h": 26
+   },
+   "clip": {
+    "l": 247,
+    "t": 2209,
+    "r": 503,
+    "b": 2281,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 4,
+   "path": "a.recipe__link.recipe--tan-white > div.recipe__footer > div.recipe__desc > p",
+   "text": "for your next dinner party, serve each guest their own pot d",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 471,
+    "t": 2454,
+    "r": 495,
+    "b": 2476,
+    "w": 24,
+    "h": 22
+   },
+   "clip": {
+    "l": 247,
+    "t": 2209,
+    "r": 503,
+    "b": 2281,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "div.recipe__footer > div.recipe__desc > p > b",
+   "text": "portuguese flor de sal",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 369,
+    "t": 2524,
+    "r": 488,
+    "b": 2548,
+    "w": 120,
+    "h": 24
+   },
+   "clip": {
+    "l": 247,
+    "t": 2209,
+    "r": 503,
+    "b": 2281,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 3,
+   "path": "a.recipe__link.recipe--tan-white > div.recipe__footer > div.recipe__desc > p",
+   "text": "crock on the table so they can sprinkle these delicate flake",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 287,
+    "t": 2546,
+    "r": 471,
+    "b": 2572,
+    "w": 185,
+    "h": 25
+   },
+   "clip": {
+    "l": 247,
+    "t": 2209,
+    "r": 503,
+    "b": 2281,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "a.recipe__link.recipe--tan-blue > div.recipe__footer > div.recipe__desc > p",
+   "text": "a sweetened blend of black currant, apple, and lemon juices,",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 592,
+    "t": 2182,
+    "r": 843,
+    "b": 2204,
+    "w": 251,
+    "h": 22
+   },
+   "clip": {
+    "l": 592,
+    "t": 2181,
+    "r": 848,
+    "b": 2253,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.recipe__footer > div.recipe__desc > p > b",
+   "text": "trader joe's winter wassail",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 592,
+    "t": 2278,
+    "r": 803,
+    "b": 2300,
+    "w": 211,
+    "h": 22
+   },
+   "clip": {
+    "l": 592,
+    "t": 2181,
+    "r": 848,
+    "b": 2253,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 9,
+   "path": "a.recipe__link.recipe--tan-blue > div.recipe__footer > div.recipe__desc > p",
+   "text": "is a fruit punch whose flavors and aromas evoke the holidays",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 803,
+    "t": 2278,
+    "r": 826,
+    "b": 2300,
+    "w": 23,
+    "h": 22
+   },
+   "clip": {
+    "l": 592,
+    "t": 2181,
+    "r": 848,
+    "b": 2253,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 9
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 2,
+   "hiddenLines": 0,
+   "path": "article.recipe > a.recipe__link.recipe--tan > div.recipe__label > span",
+   "text": "delish!",
+   "clipper": "span",
+   "rect": {
+    "l": 1091,
+    "t": 1859,
+    "r": 1151,
+    "b": 1879,
+    "w": 60,
+    "h": 20
+   },
+   "clip": {
+    "l": 1091,
+    "t": 1859,
+    "r": 1151,
+    "b": 1877,
+    "w": 60,
+    "h": 18
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 9,
+   "hiddenLines": 0,
+   "path": "article.recipe > a.recipe__link.recipe--tan > header.recipe__header > h3.recipe__title",
+   "text": "parmesan tapenade arancini",
+   "clipper": "h3.recipe__title",
+   "rect": {
+    "l": 933,
+    "t": 1910,
+    "r": 1158,
+    "b": 1960,
+    "w": 226,
+    "h": 51
+   },
+   "clip": {
+    "l": 933,
+    "t": 1911,
+    "r": 1177,
+    "b": 1991,
+    "w": 244,
+    "h": 80
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 8,
+   "hiddenLines": 0,
+   "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__desc > p",
+   "text": "these arancini are impressively easy to assemble, thanks to ",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 937,
+    "t": 2191,
+    "r": 1161,
+    "b": 2220,
+    "w": 224,
+    "h": 30
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 5,
+   "hiddenLines": 1,
+   "path": "div.recipe__footer > div.recipe__desc > p > b",
+   "text": "trader joe's frozen brown rice",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 1030,
+    "t": 2238,
+    "r": 1177,
+    "b": 2265,
+    "w": 147,
+    "h": 27
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__desc > p",
+   "text": "and",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 1024,
+    "t": 2266,
+    "r": 1058,
+    "b": 2289,
+    "w": 34,
+    "h": 23
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "div.recipe__footer > div.recipe__desc > p > b",
+   "text": "tj’s parmesan tapenade",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 1058,
+    "t": 2262,
+    "r": 1165,
+    "b": 2288,
+    "w": 108,
+    "h": 26
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 6,
+   "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__desc > p",
+   "text": "(plus an egg) to make the flavorful filling. consider this a",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 1012,
+    "t": 2285,
+    "r": 1195,
+    "b": 2314,
+    "w": 183,
+    "h": 28
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 6
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__desc > p",
+   "text": "this recipe was a runner-up in the",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 1004,
+    "t": 2405,
+    "r": 1200,
+    "b": 2434,
+    "w": 196,
+    "h": 29
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.recipe__footer > div.recipe__desc > p > b",
+   "text": "2026 store recipe contest",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 990,
+    "t": 2430,
+    "r": 1186,
+    "b": 2459,
+    "w": 197,
+    "h": 29
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__desc > p",
+   "text": "and was created by the crew at",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 946,
+    "t": 2455,
+    "r": 1165,
+    "b": 2484,
+    "w": 219,
+    "h": 30
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.recipe__footer > div.recipe__desc > p > b",
+   "text": "store #132",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 947,
+    "t": 2484,
+    "r": 1023,
+    "b": 2508,
+    "w": 77,
+    "h": 25
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__desc > p",
+   "text": "in kirkland, wa!",
+   "clipper": "div.recipe__desc",
+   "rect": {
+    "l": 1023,
+    "t": 2479,
+    "r": 1148,
+    "b": 2506,
+    "w": 125,
+    "h": 26
+   },
+   "clip": {
+    "l": 937,
+    "t": 2188,
+    "r": 1193,
+    "b": 2260,
+    "w": 256,
+    "h": 72
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 3,
+   "hiddenLines": 0,
+   "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__complexity > span.recipe__complexity-item",
+   "text": "time 20 mins - 25 mins",
+   "clipper": "span.recipe__complexity-item",
+   "rect": {
+    "l": 1076,
+    "t": 2290,
+    "r": 1221,
+    "b": 2313,
+    "w": 145,
+    "h": 23
+   },
+   "clip": {
+    "l": 1076,
+    "t": 2289,
+    "r": 1196,
+    "b": 2309,
+    "w": 120,
+    "h": 20
+   },
+   "lines": 2
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "ul.carousel__track > li.carousel__slide.carousel__slide--clone > section.product > a.product__img",
+   "text": "trader joe's avocado's number guacamole",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": -52,
+    "t": 4738,
+    "r": 182,
+    "b": 4923,
+    "w": 234,
+    "h": 185
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+   "text": "dip/spread",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": -36,
+    "t": 4936,
+    "r": 166,
+    "b": 4954,
+    "w": 202,
+    "h": 18
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+   "text": "dip/spread",
+   "clipper": "a.product__category",
+   "rect": {
+    "l": -36,
+    "t": 4936,
+    "r": 43,
+    "b": 4954,
+    "w": 79,
+    "h": 18
+   },
+   "clip": {
+    "l": -36,
+    "t": 4936,
+    "r": 166,
+    "b": 4954,
+    "w": 202,
+    "h": 18
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+   "text": "avocado's number guacamole",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": -42,
+    "t": 4958,
+    "r": 172,
+    "b": 5012,
+    "w": 214,
+    "h": 54
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+   "text": "avocado's number guacamole",
+   "clipper": "a.product__title",
+   "rect": {
+    "l": -36,
+    "t": 4957,
+    "r": 144,
+    "b": 4986,
+    "w": 180,
+    "h": 29
+   },
+   "clip": {
+    "l": -42,
+    "t": 4958,
+    "r": 172,
+    "b": 5012,
+    "w": 214,
+    "h": 54
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product__info > div.product__price > div > span.product__price-value",
+   "text": "$4.99",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 77,
+    "t": 5050,
+    "r": 121,
+    "b": 5071,
+    "w": 45,
+    "h": 21
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product__info > div.product__price > div > span.product__price-unit",
+   "text": "/",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 121,
+    "t": 5052,
+    "r": 129,
+    "b": 5070,
+    "w": 8,
+    "h": 18
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product__info > div.product__price > div > span.product__price-unit",
+   "text": "16 oz",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 129,
+    "t": 5052,
+    "r": 166,
+    "b": 5070,
+    "w": 37,
+    "h": 18
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "section.product > div.product__info > div.product__btn-wrap > button.btn.btn--rounded",
+   "text": "add to list",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": -2,
+    "t": 5081,
+    "r": 132,
+    "b": 5117,
+    "w": 134,
+    "h": 36
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "section.product > div.product__info > div.product__btn-wrap > button.btn.btn--rounded",
+   "text": "add to list",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 30,
+    "t": 5091,
+    "r": 111,
+    "b": 5107,
+    "w": 81,
+    "h": 16
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "ul.carousel__track > li.carousel__slide > section.product > a.product__img",
+   "text": "trader joe's sparkling apple cider",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 996,
+    "t": 4738,
+    "r": 1230,
+    "b": 4923,
+    "w": 234,
+    "h": 185
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+   "text": "juices & more",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1012,
+    "t": 4936,
+    "r": 1214,
+    "b": 4954,
+    "w": 202,
+    "h": 18
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+   "text": "juices & more",
+   "clipper": "a.product__category",
+   "rect": {
+    "l": 1012,
+    "t": 4936,
+    "r": 1108,
+    "b": 4954,
+    "w": 96,
+    "h": 18
+   },
+   "clip": {
+    "l": 1012,
+    "t": 4936,
+    "r": 1214,
+    "b": 4954,
+    "w": 202,
+    "h": 18
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+   "text": "sparkling apple cider",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1006,
+    "t": 4958,
+    "r": 1220,
+    "b": 5012,
+    "w": 214,
+    "h": 54
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+   "text": "sparkling apple cider",
+   "clipper": "a.product__title",
+   "rect": {
+    "l": 1012,
+    "t": 4957,
+    "r": 1165,
+    "b": 4986,
+    "w": 153,
+    "h": 29
+   },
+   "clip": {
+    "l": 1006,
+    "t": 4958,
+    "r": 1220,
+    "b": 5012,
+    "w": 214,
+    "h": 54
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product__info > div.product__price > div > span.product__price-value",
+   "text": "$3.49",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1098,
+    "t": 5050,
+    "r": 1142,
+    "b": 5071,
+    "w": 45,
+    "h": 21
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product__info > div.product__price > div > span.product__price-unit",
+   "text": "/",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1142,
+    "t": 5052,
+    "r": 1150,
+    "b": 5070,
+    "w": 8,
+    "h": 18
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product__info > div.product__price > div > span.product__price-unit",
+   "text": "25.4 fl oz",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1150,
+    "t": 5052,
+    "r": 1214,
+    "b": 5070,
+    "w": 64,
+    "h": 18
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "section.product > div.product__info > div.product__btn-wrap > button.btn.btn--rounded",
+   "text": "add to list",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1046,
+    "t": 5081,
+    "r": 1180,
+    "b": 5117,
+    "w": 134,
+    "h": 36
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "section.product > div.product__info > div.product__btn-wrap > button.btn.btn--rounded",
+   "text": "add to list",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1078,
+    "t": 5091,
+    "r": 1159,
+    "b": 5107,
+    "w": 81,
+    "h": 16
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "ul.carousel__track > li.carousel__slide > section.product > a.product__img",
+   "text": "trader joe's sliced uncured pastrami",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1258,
+    "t": 4738,
+    "r": 1492,
+    "b": 4923,
+    "w": 234,
+    "h": 185
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+   "text": "beef, pork & lamb",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1274,
+    "t": 4936,
+    "r": 1476,
+    "b": 4954,
+    "w": 202,
+    "h": 18
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+   "text": "beef, pork & lamb",
+   "clipper": "a.product__category",
+   "rect": {
+    "l": 1274,
+    "t": 4936,
+    "r": 1397,
+    "b": 4954,
+    "w": 123,
+    "h": 18
+   },
+   "clip": {
+    "l": 1274,
+    "t": 4936,
+    "r": 1476,
+    "b": 4954,
+    "w": 202,
+    "h": 18
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+   "text": "uncured pastrami",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1268,
+    "t": 4958,
+    "r": 1482,
+    "b": 4985,
+    "w": 214,
+    "h": 27
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 8,
+   "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+   "text": "uncured pastrami",
+   "clipper": "a.product__title",
+   "rect": {
+    "l": 1274,
+    "t": 4957,
+    "r": 1448,
+    "b": 4986,
+    "w": 174,
+    "h": 29
+   },
+   "clip": {
+    "l": 1268,
+    "t": 4958,
+    "r": 1482,
+    "b": 4985,
+    "w": 214,
+    "h": 27
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product__info > div.product__price > div > span.product__price-value",
+   "text": "$6.99",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1395,
+    "t": 5050,
+    "r": 1439,
+    "b": 5071,
+    "w": 45,
+    "h": 21
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 7,
+   "path": "div.product__info > div.product__price > div > span.product__price-unit",
+   "text": "/",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1439,
+    "t": 5052,
+    "r": 1447,
+    "b": 5070,
+    "w": 8,
+    "h": 18
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "section.product > div.product__info > div.product__btn-wrap > button.btn.btn--rounded",
+   "text": "add to list",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1308,
+    "t": 5081,
+    "r": 1442,
+    "b": 5117,
+    "w": 134,
+    "h": 36
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "section.product > div.product__info > div.product__btn-wrap > button.btn.btn--rounded",
+   "text": "add to list",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 1340,
+    "t": 5091,
+    "r": 1421,
+    "b": 5107,
+    "w": 81,
+    "h": 16
+   },
+   "clip": {
+    "l": 196,
+    "t": 4729,
+    "r": 982,
+    "b": 5134,
+    "w": 786,
+    "h": 405
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 882,
+   "y": 11,
+   "w": 65,
+   "h": 18
+  },
+  {
+   "x": 947,
+   "y": 11,
+   "w": 58,
+   "h": 18
+  },
+  {
+   "x": 1034,
+   "y": 11,
+   "w": 40,
+   "h": 18
+  },
+  {
+   "x": 1117,
+   "y": 11,
+   "w": 58,
+   "h": 18
+  },
+  {
+   "x": 1217,
+   "y": 11,
+   "w": 49,
+   "h": 18
+  },
+  {
+   "x": 1308,
+   "y": 11,
+   "w": 102,
+   "h": 18
+  },
+  {
+   "x": 1190,
+   "y": 56,
+   "w": 52,
+   "h": 18
+  },
+  {
+   "x": 1318,
+   "y": 56,
+   "w": 92,
+   "h": 18
+  },
+  {
+   "x": 50,
+   "y": 180,
+   "w": 54,
+   "h": 18
+  },
+  {
+   "x": 61,
+   "y": 198,
+   "w": 32,
+   "h": 18
+  },
+  {
+   "x": 47,
+   "y": 311,
+   "w": 61,
+   "h": 18
+  },
+  {
+   "x": 48,
+   "y": 425,
+   "w": 58,
+   "h": 18
+  },
+  {
+   "x": 50,
+   "y": 538,
+   "w": 53,
+   "h": 18
+  },
+  {
+   "x": 57,
+   "y": 652,
+   "w": 40,
+   "h": 18
+  },
+  {
+   "x": 483,
+   "y": 309,
+   "w": 475,
+   "h": 63
+  },
+  {
+   "x": 635,
+   "y": 369,
+   "w": 170,
+   "h": 63
+  },
+  {
+   "x": 428,
+   "y": 449,
+   "w": 585,
+   "h": 25
+  },
+  {
+   "x": 670,
+   "y": 478,
+   "w": 100,
+   "h": 25
+  },
+  {
+   "x": 636,
+   "y": 538,
+   "w": 167,
+   "h": 21
+  },
+  {
+   "x": 456,
+   "y": 820,
+   "w": 529,
+   "h": 63
+  },
+  {
+   "x": 208,
+   "y": 986,
+   "w": 109,
+   "h": 22
+  },
+  {
+   "x": -412,
+   "y": 1402,
+   "w": 573,
+   "h": 46
+  },
+  {
+   "x": -412,
+   "y": 1402,
+   "w": 558,
+   "h": 46
+  },
+  {
+   "x": -412,
+   "y": 1458,
+   "w": 554,
+   "h": 22
+  },
+  {
+   "x": -412,
+   "y": 1482,
+   "w": 593,
+   "h": 22
+  },
+  {
+   "x": -412,
+   "y": 1506,
+   "w": 555,
+   "h": 22
+  },
+  {
+   "x": 209,
+   "y": 1402,
+   "w": 563,
+   "h": 46
+  },
+  {
+   "x": 209,
+   "y": 1458,
+   "w": 565,
+   "h": 22
+  },
+  {
+   "x": 209,
+   "y": 1482,
+   "w": 588,
+   "h": 22
+  },
+  {
+   "x": 209,
+   "y": 1506,
+   "w": 594,
+   "h": 22
+  },
+  {
+   "x": 209,
+   "y": 1506,
+   "w": 582,
+   "h": 22
+  },
+  {
+   "x": 830,
+   "y": 1402,
+   "w": 261,
+   "h": 46
+  },
+  {
+   "x": 830,
+   "y": 1458,
+   "w": 543,
+   "h": 22
+  },
+  {
+   "x": 830,
+   "y": 1482,
+   "w": 564,
+   "h": 22
+  },
+  {
+   "x": 830,
+   "y": 1506,
+   "w": 589,
+   "h": 22
+  },
+  {
+   "x": 830,
+   "y": 1506,
+   "w": 577,
+   "h": 22
+  },
+  {
+   "x": 442,
+   "y": 1577,
+   "w": 10,
+   "h": 21
+  },
+  {
+   "x": 472,
+   "y": 1577,
+   "w": 9,
+   "h": 21
+  },
+  {
+   "x": 502,
+   "y": 1577,
+   "w": 9,
+   "h": 21
+  },
+  {
+   "x": 532,
+   "y": 1577,
+   "w": 9,
+   "h": 21
+  },
+  {
+   "x": 562,
+   "y": 1577,
+   "w": 9,
+   "h": 21
+  },
+  {
+   "x": 891,
+   "y": 994,
+   "w": 66,
+   "h": 22
+  },
+  {
+   "x": 991,
+   "y": 1094,
+   "w": 156,
+   "h": 18
+  },
+  {
+   "x": 991,
+   "y": 1117,
+   "w": 174,
+   "h": 29
+  },
+  {
+   "x": 991,
+   "y": 1144,
+   "w": 187,
+   "h": 29
+  },
+  {
+   "x": 991,
+   "y": 1183,
+   "w": 99,
+   "h": 21
+  },
+  {
+   "x": 1006,
+   "y": 1458,
+   "w": 110,
+   "h": 21
+  },
+  {
+   "x": 208,
+   "y": 1731,
+   "w": 229,
+   "h": 22
+  },
+  {
+   "x": 409,
+   "y": 1881,
+   "w": 82,
+   "h": 19
+  },
+  {
+   "x": 259,
+   "y": 1929,
+   "w": 133,
+   "h": 45
+  },
+  {
+   "x": 258,
+   "y": 1969,
+   "w": 206,
+   "h": 47
+  },
+  {
+   "x": 257,
+   "y": 2009,
+   "w": 71,
+   "h": 44
+  },
+  {
+   "x": 248,
+   "y": 2210,
+   "w": 14,
+   "h": 22
+  },
+  {
+   "x": 262,
+   "y": 2210,
+   "w": 82,
+   "h": 23
+  },
+  {
+   "x": 344,
+   "y": 2211,
+   "w": 118,
+   "h": 24
+  },
+  {
+   "x": 248,
+   "y": 2234,
+   "w": 234,
+   "h": 26
+  },
+  {
+   "x": 247,
+   "y": 2258,
+   "w": 208,
+   "h": 26
+  },
+  {
+   "x": 247,
+   "y": 2311,
+   "w": 54,
+   "h": 19
+  },
+  {
+   "x": 398,
+   "y": 2313,
+   "w": 105,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 1850,
+   "w": 40,
+   "h": 18
+  },
+  {
+   "x": 598,
+   "y": 1901,
+   "w": 208,
+   "h": 43
+  },
+  {
+   "x": 598,
+   "y": 1941,
+   "w": 116,
+   "h": 43
+  },
+  {
+   "x": 592,
+   "y": 2182,
+   "w": 251,
+   "h": 22
+  },
+  {
+   "x": 592,
+   "y": 2206,
+   "w": 203,
+   "h": 22
+  },
+  {
+   "x": 592,
+   "y": 2230,
+   "w": 180,
+   "h": 22
+  },
+  {
+   "x": 592,
+   "y": 2283,
+   "w": 77,
+   "h": 18
+  },
+  {
+   "x": 766,
+   "y": 2283,
+   "w": 82,
+   "h": 18
+  },
+  {
+   "x": 1091,
+   "y": 1859,
+   "w": 60,
+   "h": 20
+  },
+  {
+   "x": 933,
+   "y": 1910,
+   "w": 226,
+   "h": 51
+  },
+  {
+   "x": 934,
+   "y": 1954,
+   "w": 93,
+   "h": 46
+  },
+  {
+   "x": 937,
+   "y": 2191,
+   "w": 224,
+   "h": 30
+  },
+  {
+   "x": 937,
+   "y": 2215,
+   "w": 218,
+   "h": 30
+  },
+  {
+   "x": 938,
+   "y": 2243,
+   "w": 93,
+   "h": 25
+  },
+  {
+   "x": 1030,
+   "y": 2238,
+   "w": 147,
+   "h": 27
+  },
+  {
+   "x": 940,
+   "y": 2297,
+   "w": 54,
+   "h": 20
+  },
+  {
+   "x": 1076,
+   "y": 2290,
+   "w": 145,
+   "h": 23
+  },
+  {
+   "x": 1076,
+   "y": 2291,
+   "w": 105,
+   "h": 22
+  },
+  {
+   "x": 638,
+   "y": 2415,
+   "w": 164,
+   "h": 21
+  },
+  {
+   "x": 208,
+   "y": 2550,
+   "w": 161,
+   "h": 22
+  },
+  {
+   "x": 733,
+   "y": 2633,
+   "w": 47,
+   "h": 18
+  },
+  {
+   "x": 733,
+   "y": 2693,
+   "w": 440,
+   "h": 46
+  },
+  {
+   "x": 733,
+   "y": 2741,
+   "w": 166,
+   "h": 46
+  },
+  {
+   "x": 733,
+   "y": 2654,
+   "w": 124,
+   "h": 18
+  },
+  {
+   "x": 733,
+   "y": 2805,
+   "w": 464,
+   "h": 22
+  },
+  {
+   "x": 733,
+   "y": 2829,
+   "w": 491,
+   "h": 22
+  },
+  {
+   "x": 733,
+   "y": 2853,
+   "w": 490,
+   "h": 22
+  },
+  {
+   "x": 733,
+   "y": 2877,
+   "w": 480,
+   "h": 22
+  },
+  {
+   "x": 733,
+   "y": 2901,
+   "w": 496,
+   "h": 22
+  },
+  {
+   "x": 733,
+   "y": 2925,
+   "w": 357,
+   "h": 22
+  },
+  {
+   "x": 418,
+   "y": 3002,
+   "w": 47,
+   "h": 18
+  },
+  {
+   "x": 418,
+   "y": 3050,
+   "w": 204,
+   "h": 29
+  },
+  {
+   "x": 418,
+   "y": 3077,
+   "w": 94,
+   "h": 29
+  },
+  {
+   "x": 418,
+   "y": 3023,
+   "w": 124,
+   "h": 18
+  },
+  {
+   "x": 418,
+   "y": 3166,
+   "w": 47,
+   "h": 18
+  },
+  {
+   "x": 418,
+   "y": 3214,
+   "w": 95,
+   "h": 29
+  },
+  {
+   "x": 418,
+   "y": 3187,
+   "w": 116,
+   "h": 18
+  },
+  {
+   "x": 245,
+   "y": 3368,
+   "w": 146,
+   "h": 21
+  },
+  {
+   "x": 208,
+   "y": 3512,
+   "w": 105,
+   "h": 22
+  },
+  {
+   "x": 288,
+   "y": 3580,
+   "w": 199,
+   "h": 22
+  },
+  {
+   "x": 288,
+   "y": 3612,
+   "w": 928,
+   "h": 22
+  },
+  {
+   "x": 288,
+   "y": 3636,
+   "w": 921,
+   "h": 22
+  },
+  {
+   "x": 288,
+   "y": 3660,
+   "w": 235,
+   "h": 22
+  },
+  {
+   "x": 288,
+   "y": 3698,
+   "w": 84,
+   "h": 18
+  },
+  {
+   "x": 288,
+   "y": 3772,
+   "w": 244,
+   "h": 22
+  },
+  {
+   "x": 288,
+   "y": 3804,
+   "w": 911,
+   "h": 22
+  },
+  {
+   "x": 288,
+   "y": 3828,
+   "w": 940,
+   "h": 22
+  },
+  {
+   "x": 288,
+   "y": 3852,
+   "w": 116,
+   "h": 22
+  },
+  {
+   "x": 288,
+   "y": 3890,
+   "w": 76,
+   "h": 18
+  },
+  {
+   "x": 245,
+   "y": 3969,
+   "w": 214,
+   "h": 21
+  },
+  {
+   "x": 635,
+   "y": 4160,
+   "w": 180,
+   "h": 22
+  },
+  {
+   "x": 635,
+   "y": 4224,
+   "w": 105,
+   "h": 18
+  },
+  {
+   "x": 635,
+   "y": 4275,
+   "w": 195,
+   "h": 22
+  },
+  {
+   "x": 635,
+   "y": 4244,
+   "w": 116,
+   "h": 18
+  },
+  {
+   "x": 635,
+   "y": 4347,
+   "w": 105,
+   "h": 18
+  },
+  {
+   "x": 635,
+   "y": 4398,
+   "w": 205,
+   "h": 22
+  },
+  {
+   "x": 635,
+   "y": 4367,
+   "w": 116,
+   "h": 18
+  },
+  {
+   "x": 635,
+   "y": 4470,
+   "w": 105,
+   "h": 18
+  },
+  {
+   "x": 635,
+   "y": 4521,
+   "w": 164,
+   "h": 22
+  },
+  {
+   "x": 635,
+   "y": 4490,
+   "w": 116,
+   "h": 18
+  },
+  {
+   "x": 208,
+   "y": 4673,
+   "w": 181,
+   "h": 22
+  },
+  {
+   "x": -36,
+   "y": 4936,
+   "w": 79,
+   "h": 18
+  },
+  {
+   "x": -36,
+   "y": 4957,
+   "w": 180,
+   "h": 29
+  },
+  {
+   "x": -36,
+   "y": 4984,
+   "w": 108,
+   "h": 29
+  },
+  {
+   "x": 77,
+   "y": 5050,
+   "w": 45,
+   "h": 21
+  },
+  {
+   "x": 121,
+   "y": 5052,
+   "w": 8,
+   "h": 18
+  },
+  {
+   "x": 129,
+   "y": 5052,
+   "w": 37,
+   "h": 18
+  },
+  {
+   "x": 30,
+   "y": 5091,
+   "w": 81,
+   "h": 16
+  },
+  {
+   "x": 226,
+   "y": 4936,
+   "w": 94,
+   "h": 18
+  },
+  {
+   "x": 226,
+   "y": 4957,
+   "w": 120,
+   "h": 29
+  },
+  {
+   "x": 226,
+   "y": 4984,
+   "w": 139,
+   "h": 29
+  },
+  {
+   "x": 339,
+   "y": 5050,
+   "w": 45,
+   "h": 21
+  },
+  {
+   "x": 383,
+   "y": 5052,
+   "w": 8,
+   "h": 18
+  },
+  {
+   "x": 391,
+   "y": 5052,
+   "w": 37,
+   "h": 18
+  },
+  {
+   "x": 292,
+   "y": 5091,
+   "w": 81,
+   "h": 16
+  },
+  {
+   "x": 488,
+   "y": 4936,
+   "w": 143,
+   "h": 18
+  },
+  {
+   "x": 488,
+   "y": 4957,
+   "w": 185,
+   "h": 29
+  },
+  {
+   "x": 488,
+   "y": 4984,
+   "w": 179,
+   "h": 29
+  },
+  {
+   "x": 586,
+   "y": 5050,
+   "w": 45,
+   "h": 21
+  },
+  {
+   "x": 631,
+   "y": 5052,
+   "w": 8,
+   "h": 18
+  },
+  {
+   "x": 639,
+   "y": 5052,
+   "w": 51,
+   "h": 18
+  },
+  {
+   "x": 554,
+   "y": 5091,
+   "w": 81,
+   "h": 16
+  },
+  {
+   "x": 750,
+   "y": 4936,
+   "w": 123,
+   "h": 18
+  },
+  {
+   "x": 750,
+   "y": 4957,
+   "w": 137,
+   "h": 29
+  },
+  {
+   "x": 750,
+   "y": 4984,
+   "w": 186,
+   "h": 29
+  },
+  {
+   "x": 750,
+   "y": 5011,
+   "w": 161,
+   "h": 29
+  },
+  {
+   "x": 863,
+   "y": 5050,
+   "w": 45,
+   "h": 21
+  },
+  {
+   "x": 907,
+   "y": 5052,
+   "w": 8,
+   "h": 18
+  },
+  {
+   "x": 915,
+   "y": 5052,
+   "w": 37,
+   "h": 18
+  },
+  {
+   "x": 816,
+   "y": 5091,
+   "w": 81,
+   "h": 16
+  },
+  {
+   "x": 1012,
+   "y": 4936,
+   "w": 96,
+   "h": 18
+  },
+  {
+   "x": 1012,
+   "y": 4957,
+   "w": 153,
+   "h": 29
+  },
+  {
+   "x": 1012,
+   "y": 4984,
+   "w": 54,
+   "h": 29
+  },
+  {
+   "x": 1098,
+   "y": 5050,
+   "w": 45,
+   "h": 21
+  },
+  {
+   "x": 1142,
+   "y": 5052,
+   "w": 8,
+   "h": 18
+  },
+  {
+   "x": 1150,
+   "y": 5052,
+   "w": 64,
+   "h": 18
+  },
+  {
+   "x": 1078,
+   "y": 5091,
+   "w": 81,
+   "h": 16
+  },
+  {
+   "x": 1274,
+   "y": 4936,
+   "w": 123,
+   "h": 18
+  },
+  {
+   "x": 1274,
+   "y": 4957,
+   "w": 174,
+   "h": 29
+  },
+  {
+   "x": 1395,
+   "y": 5050,
+   "w": 45,
+   "h": 21
+  },
+  {
+   "x": 1439,
+   "y": 5052,
+   "w": 8,
+   "h": 18
+  },
+  {
+   "x": 1340,
+   "y": 5091,
+   "w": 81,
+   "h": 16
+  },
+  {
+   "x": 569,
+   "y": 5182,
+   "w": 10,
+   "h": 21
+  },
+  {
+   "x": 599,
+   "y": 5182,
+   "w": 9,
+   "h": 21
+  },
+  {
+   "x": 291,
+   "y": 5341,
+   "w": 176,
+   "h": 29
+  },
+  {
+   "x": 345,
+   "y": 5389,
+   "w": 67,
+   "h": 21
+  },
+  {
+   "x": 661,
+   "y": 5341,
+   "w": 118,
+   "h": 29
+  },
+  {
+   "x": 691,
+   "y": 5389,
+   "w": 59,
+   "h": 21
+  },
+  {
+   "x": 1024,
+   "y": 5341,
+   "w": 74,
+   "h": 29
+  },
+  {
+   "x": 1046,
+   "y": 5389,
+   "w": 31,
+   "h": 21
+  },
+  {
+   "x": 379,
+   "y": 5484,
+   "w": 74,
+   "h": 22
+  },
+  {
+   "x": 379,
+   "y": 5517,
+   "w": 77,
+   "h": 18
+  },
+  {
+   "x": 379,
+   "y": 5555,
+   "w": 32,
+   "h": 18
+  },
+  {
+   "x": 379,
+   "y": 5593,
+   "w": 65,
+   "h": 18
+  },
+  {
+   "x": 379,
+   "y": 5631,
+   "w": 104,
+   "h": 18
+  },
+  {
+   "x": 379,
+   "y": 5669,
+   "w": 95,
+   "h": 18
+  },
+  {
+   "x": 549,
+   "y": 5484,
+   "w": 71,
+   "h": 22
+  },
+  {
+   "x": 549,
+   "y": 5517,
+   "w": 44,
+   "h": 18
+  },
+  {
+   "x": 549,
+   "y": 5555,
+   "w": 76,
+   "h": 18
+  },
+  {
+   "x": 549,
+   "y": 5593,
+   "w": 45,
+   "h": 18
+  },
+  {
+   "x": 549,
+   "y": 5631,
+   "w": 64,
+   "h": 18
+  },
+  {
+   "x": 720,
+   "y": 5484,
+   "w": 64,
+   "h": 22
+  },
+  {
+   "x": 720,
+   "y": 5517,
+   "w": 120,
+   "h": 18
+  },
+  {
+   "x": 720,
+   "y": 5555,
+   "w": 65,
+   "h": 18
+  },
+  {
+   "x": 720,
+   "y": 5593,
+   "w": 59,
+   "h": 18
+  },
+  {
+   "x": 720,
+   "y": 5631,
+   "w": 37,
+   "h": 18
+  },
+  {
+   "x": 720,
+   "y": 5669,
+   "w": 41,
+   "h": 18
+  },
+  {
+   "x": 720,
+   "y": 5707,
+   "w": 55,
+   "h": 18
+  },
+  {
+   "x": 891,
+   "y": 5484,
+   "w": 104,
+   "h": 22
+  },
+  {
+   "x": 891,
+   "y": 5517,
+   "w": 58,
+   "h": 18
+  },
+  {
+   "x": 891,
+   "y": 5555,
+   "w": 138,
+   "h": 18
+  },
+  {
+   "x": 891,
+   "y": 5593,
+   "w": 116,
+   "h": 18
+  },
+  {
+   "x": 891,
+   "y": 5631,
+   "w": 33,
+   "h": 18
+  },
+  {
+   "x": 891,
+   "y": 5669,
+   "w": 160,
+   "h": 18
+  },
+  {
+   "x": 891,
+   "y": 5707,
+   "w": 70,
+   "h": 18
+  },
+  {
+   "x": 208,
+   "y": 5795,
+   "w": 77,
+   "h": 22
+  },
+  {
+   "x": 464,
+   "y": 5794,
+   "w": 317,
+   "h": 18
+  },
+  {
+   "x": 464,
+   "y": 5833,
+   "w": 80,
+   "h": 18
+  },
+  {
+   "x": 564,
+   "y": 5833,
+   "w": 86,
+   "h": 18
+  },
+  {
+   "x": 670,
+   "y": 5833,
+   "w": 80,
+   "h": 18
+  },
+  {
+   "x": 464,
+   "y": 5873,
+   "w": 217,
+   "h": 18
+  },
+  {
+   "x": 701,
+   "y": 5873,
+   "w": 70,
+   "h": 18
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 2,
+   "clipper": "h3.recipe__title",
+   "path": "article.recipe > a.recipe__link.recipe--tan-white > header.recipe__header > h3.recipe__title",
+   "text": "salted dark chocolate pots de crême",
+   "cutMin": 9,
+   "cutMax": 42
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 2,
+   "clipper": "div.recipe__desc",
+   "path": "a.recipe__link.recipe--tan-white > div.recipe__footer > div.recipe__desc > p",
+   "text": ", translated from french, means “pot of cream.” in our “pots",
+   "cutMin": 3,
+   "cutMax": 8
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "span",
+   "path": "article.recipe > a.recipe__link.recipe--tan > div.recipe__label > span",
+   "text": "delish!",
+   "cutMin": 2,
+   "cutMax": 2
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "div.recipe__desc",
+   "path": "div.recipe__footer > div.recipe__desc > p > b",
+   "text": "trader joe's frozen brown rice",
+   "cutMin": 5,
+   "cutMax": 5
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "span.recipe__complexity-item",
+   "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__complexity > span.recipe__complexity-item",
+   "text": "time 20 mins - 25 mins",
+   "cutMin": 3,
+   "cutMax": 3
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 10,
+   "clipper": "div.recipe__desc",
+   "path": "a.recipe__link.recipe--tan-white > div.recipe__footer > div.recipe__desc > p",
+   "text": "—the key ingredient that adds depth and balance to every bit",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 6,
+   "clipper": "div.post__description",
+   "path": "li.carousel__slide.carousel__slide--clone > article.post > div.post__description > p",
+   "text": "on the one hand, we understand the argument of “if it ain’t ",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 6,
+   "clipper": "div.recipe__desc",
+   "path": "div.recipe__footer > div.recipe__desc > p > b",
+   "text": "trader joe’s portuguese flor de sal",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 5,
+   "clipper": "div.carousel__list",
+   "path": "div.product__info > div.product__price > div > span.product__price-unit",
+   "text": "/",
+   "cutMin": 0,
+   "cutMax": 7
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel__list",
+   "path": "ul.carousel__track > li.carousel__slide.carousel__slide--clone > section.product > a.product__img",
+   "text": "trader joe's avocado's number guacamole",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel__list",
+   "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+   "text": "dip/spread",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "a.product__category",
+   "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+   "text": "dip/spread",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel__list",
+   "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+   "text": "avocado's number guacamole",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "a.product__title",
+   "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+   "text": "avocado's number guacamole",
+   "cutMin": 0,
+   "cutMax": 8
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel__list",
+   "path": "div.product__info > div.product__price > div > span.product__price-value",
+   "text": "$4.99",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel__list",
+   "path": "section.product > div.product__info > div.product__btn-wrap > button.btn.btn--rounded",
+   "text": "add to list",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.carousel__list",
+   "path": "section.product > div.product__info > div.product__btn-wrap > button.btn.btn--rounded",
+   "text": "add to list",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.carousel__list",
+   "path": "ul.carousel__track > li.carousel__slide.carousel__slide--clone > article.post > a.post__link",
+   "text": "dark & milk chocolate peanut butter & salted fudge cups",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "h3.post__title",
+   "path": "li.carousel__slide.carousel__slide--clone > article.post > a.post__link > h3.post__title",
+   "text": "dark & milk chocolate peanut butter & salted fudge cups",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "h3.post__title",
+   "path": "li.carousel__slide.is-active > article.post > a.post__link > h3.post__title",
+   "text": "uncured calabrese salami and fresh mozzarella swirls",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "tier": "chrome"
+}

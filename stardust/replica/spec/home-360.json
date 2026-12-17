@@ -1,0 +1,504 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-16T18:19:52.602Z",
+  "url": "https://www.traderjoes.com/home",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.traderjoes.com/home",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 7849,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Cerebri Sans\", Helvetica, sans-serif",
+    "n": 59
+   },
+   {
+    "stack": "freight-text-pro, serif",
+    "n": 22
+   },
+   {
+    "stack": "Kalam, Helvetica, sans-serif",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "Kalam 400 normal",
+   "Cerebri Sans 700 normal",
+   "Cerebri Sans 400 normal",
+   "freight-text-pro 400 normal",
+   "freight-text-pro 700 normal",
+   "freight-text-pro 500 italic",
+   "freight-text-pro 500 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "17/22 700 Cerebri Sans",
+    "fontSize": 17,
+    "lineHeight": 22,
+    "fontWeight": "700",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "h2": 7,
+     "h3": 4,
+     "p": 1
+    },
+    "sample": "What's New?"
+   },
+   {
+    "key": "14/18 700 Cerebri Sans",
+    "fontSize": 14,
+    "lineHeight": 18,
+    "fontWeight": "700",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "span": 1,
+     "link": 6,
+     "button": 3
+    },
+    "sample": "Trader Joe's Wine Club"
+   },
+   {
+    "key": "14/18 400 Cerebri Sans",
+    "fontSize": 14,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "link": 1,
+     "span": 8
+    },
+    "sample": "My Store: Portland"
+   },
+   {
+    "key": "20/25 700 freight-text-pro",
+    "fontSize": 20,
+    "lineHeight": 25,
+    "fontWeight": "700",
+    "fontFamily": "freight-text-pro",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "h3": 2,
+     "h2": 6
+    },
+    "sample": "Hot Cocoa Hedgehog Mountain"
+   },
+   {
+    "key": "16/24 700 Cerebri Sans uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "uppercase",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "SEE THE PRODUCTS"
+   },
+   {
+    "key": "0/0 400 Cerebri Sans",
+    "fontSize": 0,
+    "lineHeight": 0,
+    "fontWeight": "400",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "button": 6
+    },
+    "sample": "Previous page"
+   },
+   {
+    "key": "17/24 700 freight-text-pro",
+    "fontSize": 17,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "freight-text-pro",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h3": 5
+    },
+    "sample": "Are You Cereal Right Now?"
+   },
+   {
+    "key": "14/17.5 400 Cerebri Sans",
+    "fontSize": 14,
+    "lineHeight": 17.5,
+    "fontWeight": "400",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Terms of Use"
+   },
+   {
+    "key": "17/24 400 freight-text-pro",
+    "fontSize": 17,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "freight-text-pro",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "Deck your halls with TJ’s treasures—Fa la la la la, la la la la! See the saving…"
+   },
+   {
+    "key": "28/33 700 freight-text-pro",
+    "fontSize": 28,
+    "lineHeight": 33,
+    "fontWeight": "700",
+    "fontFamily": "freight-text-pro",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 1,
+     "h1": 1
+    },
+    "sample": "The Fearless Flyer Has Landed!"
+   },
+   {
+    "key": "24/30 700 freight-text-pro",
+    "fontSize": 24,
+    "lineHeight": 30,
+    "fontWeight": "700",
+    "fontFamily": "freight-text-pro",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Uncured Calabrese Salami and Fresh Mozzarella Swirls"
+   },
+   {
+    "key": "16/24 700 Cerebri Sans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "div": 2
+    },
+    "sample": "$4.99/16 Oz"
+   },
+   {
+    "key": "14/20 400 Cerebri Sans",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Serves 6"
+   },
+   {
+    "key": "27/40 100 Kalam",
+    "fontSize": 27,
+    "lineHeight": 40,
+    "fontWeight": "100",
+    "fontFamily": "Kalam",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Salted Dark Chocolate Pots de Crême"
+   },
+   {
+    "key": "22/27 700 freight-text-pro",
+    "fontSize": 22,
+    "lineHeight": 27,
+    "fontWeight": "700",
+    "fontFamily": "freight-text-pro",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Holiday Wines for Sipping and Gifting"
+   },
+   {
+    "key": "16/24 400 Cerebri Sans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "12 min 57 sec"
+   },
+   {
+    "key": "14/21 700 Cerebri Sans capitalize",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "700",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "capitalize",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Shopping List"
+   },
+   {
+    "key": "14/20 700 freight-text-pro",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "700",
+    "fontFamily": "freight-text-pro",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "The Trader Joe’s Fearless Flyer Holiday Guide is stuffed like a stocking with v…"
+   },
+   {
+    "key": "14/18 700 Cerebri Sans uppercase",
+    "fontSize": 14,
+    "lineHeight": 18,
+    "fontWeight": "700",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "So. Good."
+   },
+   {
+    "key": "14/17 400 Cerebri Sans",
+    "fontSize": 14,
+    "lineHeight": 17,
+    "fontWeight": "400",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Copyright © Trader Joe’s 2026. All rights reserved."
+   },
+   {
+    "key": "12/18 700 Cerebri Sans uppercase",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "700",
+    "fontFamily": "Cerebri Sans",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "add to list"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(44, 44, 44)",
+    "n": 46
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 11
+   },
+   {
+    "color": "rgb(131, 68, 39)",
+    "n": 10
+   },
+   {
+    "color": "rgb(175, 0, 6)",
+    "n": 9
+   },
+   {
+    "color": "rgb(33, 37, 41)",
+    "n": 4
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 1
+   },
+   {
+    "color": "rgb(85, 85, 85)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 25,
+   "right": 25,
+   "content": 310,
+   "leftCommon": {
+    "x": 25,
+    "n": 29
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":82,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header#header.header","firstText":"My Store: Portland"},
+  {"i":1,"region":"main","y":82,"h":556,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.aem-GridColumn.aem-GridColumn--default--12","firstText":"The Fearless Flyer Has Landed!"},
+  {"i":2,"region":"main","y":638,"h":6217,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.aem-GridColumn.aem-GridColumn--default--12","firstText":"Welcome to Trader Joe's!"},
+  {"i":3,"region":"footer","y":6855,"h":993,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.footer","firstText":"The Fearless Flyer"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":null,"text":"","x":97,"y":7,"w":12,"h":17,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"My Store: Portland","x":117,"y":6,"w":123,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":19,"y":46,"w":26,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"picture","role":"link","text":"Trader Joe's Logo","x":64,"y":41,"w":204,"h":22,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[210,23],"src":"https://www.traderjoes.com/content/dam/trjo/pictures/logo.svg","href":"/home","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":268,"y":40,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":317,"y":42,"w":23,"h":27,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/home/shopping-list","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Shopping List","x":312,"y":40,"w":32,"h":32,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"capitalize","textAlign":"left","color":"rgb(44, 44, 44)","lines":2,"href":"/home/shopping-list","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":82,"w":360,"h":556,"bg":true,"fit":"cover","src":"https://www.traderjoes.com/content/dam/trjo/context-images/vertical-format/79108-mushroom-tartelettes-IGvert.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"},
+  {"section":1,"region":"main","kind":"image","tag":"section","role":null,"text":"","x":25,"y":202,"w":310,"h":296,"bg":true,"fit":"auto","src":"https://www.traderjoes.com/etc.clientlibs/trjo/clientlibs/clientlib-react/resources/static/media/bgBannerFullContent.dd65cdf4.png"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"The Fearless Flyer Has Landed!","x":49,"y":247,"w":262,"h":66,"fontFamily":"freight-text-pro","fontSize":28,"lineHeight":33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(44, 44, 44)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The Trader Joe’s Fearless Flyer Holiday Guide is stuffed like a stocking with v…","x":49,"y":329,"w":262,"h":60,"fontFamily":"freight-text-pro","fontSize":14,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(44, 44, 44)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"SEE THE PRODUCTS","x":59,"y":413,"w":241,"h":40,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(175, 0, 6)","lines":1,"href":"/home/ff"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Trader Joe's Mini Mushroom Tartelettes; shown on white board, arranged randomly…","x":0,"y":82,"w":360,"h":556,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[512,640],"src":"https://www.traderjoes.com/content/dam/trjo/context-images/vertical-format/79108-mushroom-tartelettes-IGvert.jpg/jcr:content/renditions/webp-640.webp"},
+  {"section":2,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Welcome to Trader Joe's!","x":25,"y":662,"w":310,"h":33,"fontFamily":"freight-text-pro","fontSize":28,"lineHeight":33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What's New?","x":25,"y":751,"w":310,"h":32,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":121,"y":1177,"w":23,"h":20,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Previous page","x":116,"y":1171,"w":32,"h":32,"fontFamily":"Cerebri Sans","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":0},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":33,"y":814,"w":294,"h":200,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[955,640],"src":"https://www.traderjoes.com/content/dam/trjo/context-images/84787-calabrese-mozzarella-swirls-pdp.jpg/jcr:content/renditions/webp-640.webp","href":"/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Uncured Calabrese Salami and Fresh Mozzarella Swirls","x":26,"y":807,"w":308,"h":262,"fontFamily":"freight-text-pro","fontSize":24,"lineHeight":30,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":2,"href":"/home/products/pdp/uncured-calabrese-salami-and-fresh-mozzarella-swirls-084787"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":217,"y":1177,"w":23,"h":20,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Next page","x":212,"y":1171,"w":32,"h":32,"fontFamily":"Cerebri Sans","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":0},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Podcast","x":25,"y":1315,"w":310,"h":32,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":73,"y":1432,"w":15,"h":21,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Trader Joe's Wine Club","x":125,"y":1407,"w":156,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Holiday Wines for Sipping and Gifting","x":125,"y":1431,"w":177,"h":81,"fontFamily":"freight-text-pro","fontSize":22,"lineHeight":27,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"12 min 57 sec","x":125,"y":1522,"w":99,"h":24,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(85, 85, 85)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"Holiday Wines for Sipping and Gifting image","x":58,"y":1587,"w":244,"h":158,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[991,640],"src":"https://www.traderjoes.com/content/dam/trjo/pictures/image-podcast.png/jcr:content/renditions/webp-640.webp"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Past ‘Casts","x":88,"y":1769,"w":184,"h":40,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(175, 0, 6)","lines":1,"href":"/home/podcast"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Believe-Eat-Or-Not Recipes","x":25,"y":1898,"w":310,"h":32,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":121,"y":2471,"w":23,"h":20,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Previous page","x":116,"y":2465,"w":32,"h":32,"fontFamily":"Cerebri Sans","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":0},
+  {"section":2,"region":"main","kind":"image","tag":"header","role":"link","text":"","x":-258,"y":1986,"w":288,"h":120,"bg":true,"fit":"auto, auto","src":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASAAAAADCAYAAAAzzNKsAAAAAXNSR0IArs4c6QAABLpJREFUSA3tVruOHUUQraruuXP3wZoAA5KRnCMhEZFiclL8CcT+hPsXpJCagBwCzIcg25FlAVqt1/uYR1dxTs/27vW1TYQcuaW73VNVXXXqVE3N6…","href":"/home/recipes/parmesan-tapenade-arancini"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Trader Joe's frozen Brown Rice shown in recipe for Parmesan Tapenade Arancini; …","x":-258,"y":2106,"w":288,"h":170,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[955,640],"src":"https://www.traderjoes.com/content/dam/trjo/context-images/93756-brown-rice-pdp.jpg/jcr:content/renditions/webp-640.webp","href":"/home/recipes/parmesan-tapenade-arancini"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"So. Good.","x":207,"y":1961,"w":82,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0.84,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/home/recipes/salted-pots-de-creme"},
+  {"section":2,"region":"main","kind":"image","tag":"header","role":"link","text":"","x":36,"y":1986,"w":288,"h":120,"bg":true,"fit":"auto, auto","src":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASAAAAADCAYAAAAzzNKsAAAAAXNSR0IArs4c6QAABLpJREFUSA3tVruOHUUQraruuXP3wZoAA5KRnCMhEZFiclL8CcT+hPsXpJCagBwCzIcg25FlAVqt1/uYR1dxTs/27vW1TYQcuaW73VNVXXXqVE3N6…","href":"/home/recipes/salted-pots-de-creme"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Salted Dark Chocolate Pots de Crême","x":58,"y":2014,"w":244,"h":80,"fontFamily":"Kalam","fontSize":27,"lineHeight":40,"fontWeight":"100","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":3,"href":"/home/recipes/salted-pots-de-creme"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Trader Joe's Portuguese Flor de Sal used in “Salted Pots de Crème” recipe; on w…","x":36,"y":2106,"w":288,"h":170,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[955,640],"src":"https://www.traderjoes.com/content/dam/trjo/context-images/74632-portuguese-flor-de-sal-pdp.jpg/jcr:content/renditions/webp-640.webp","href":"/home/recipes/salted-pots-de-creme"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Serves 6","x":52,"y":2393,"w":54,"h":20,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1,"href":"/home/recipes/salted-pots-de-creme"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Time 2 h 40 mins","x":203,"y":2393,"w":105,"h":20,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1,"href":"/home/recipes/salted-pots-de-creme"},
+  {"section":2,"region":"main","kind":"image","tag":"header","role":"link","text":"","x":330,"y":1986,"w":288,"h":120,"bg":true,"fit":"auto, auto","src":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASAAAAADCAYAAAAzzNKsAAAAAXNSR0IArs4c6QAABLpJREFUSA3tVruOHUUQraruuXP3wZoAA5KRnCMhEZFiclL8CcT+hPsXpJCagBwCzIcg25FlAVqt1/uYR1dxTs/27vW1TYQcuaW73VNVXXXqVE3N6…","href":"/home/recipes/here-we-come-a-wassailing"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Trader Joe's Winter Wassail Punch; in a punch bowl, surrounded by festive glass…","x":330,"y":2106,"w":288,"h":170,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[955,640],"src":"https://www.traderjoes.com/content/dam/trjo/context-images/55354-winter-wassail-pdp.jpg/jcr:content/renditions/webp-640.webp","href":"/home/recipes/here-we-come-a-wassailing"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":217,"y":2471,"w":23,"h":20,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Next page","x":212,"y":2465,"w":32,"h":32,"fontFamily":"Cerebri Sans","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":0},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"see more recipes","x":61,"y":2529,"w":238,"h":40,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(175, 0, 6)","lines":1,"href":"/home/recipes"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"And There's More...","x":25,"y":2601,"w":310,"h":36,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"the storefront of Trader Joe's #104 in Cerritos, California pictured at night w…","x":32,"y":2692,"w":296,"h":191,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[972,626],"src":"https://www.traderjoes.com/content/dam/trjo/editorial-main-images/holiday-products/2025-deck-the-halls_main-image.jpg/jcr:content/renditions/webp-640.webp","href":"/home/discover/stories/holiday-products-2026"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Stories","x":25,"y":2664,"w":47,"h":19,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1,"href":"/home/discover/stories"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Deck the Halls with So Much Good Stuff","x":25,"y":2927,"w":310,"h":60,"fontFamily":"freight-text-pro","fontSize":24,"lineHeight":30,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":2,"href":"/home/discover/stories/holiday-products-2026"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"November 30, 2026","x":25,"y":2901,"w":310,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Deck your halls with TJ’s treasures—Fa la la la la, la la la la! See the saving…","x":25,"y":2999,"w":310,"h":240,"fontFamily":"freight-text-pro","fontSize":17,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":10},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Illustrated “Hot Cocoa Hedgehog Mountain” scene featuring black-and-white hedge…","x":25,"y":3312,"w":310,"h":200,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[972,626],"src":"https://www.traderjoes.com/content/dam/trjo/editorial-main-images/hot-cocoa-hedgehog-mountain/hot-cocoa-hedgehog-mtn_main-image.jpg/jcr:content/renditions/webp-640.webp","href":"/home/discover/stories/hot-cocoa-hedgehog-mountain"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Stories","x":25,"y":3291,"w":47,"h":19,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1,"href":"/home/discover/stories"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Hot Cocoa Hedgehog Mountain","x":25,"y":3552,"w":276,"h":25,"fontFamily":"freight-text-pro","fontSize":20,"lineHeight":25,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1,"href":"/home/discover/stories/hot-cocoa-hedgehog-mountain"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"November 30, 2026","x":25,"y":3524,"w":310,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Trader Joe’s “Bark Park!” graphic showing colorful dark chocolate bark packages…","x":25,"y":3650,"w":310,"h":200,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[972,626],"src":"https://www.traderjoes.com/content/dam/trjo/editorial-main-images/bark-park/Bark-Park_main-image-v3.jpg/jcr:content/renditions/webp-640.webp","href":"/home/discover/stories/bark-park"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Stories","x":25,"y":3629,"w":47,"h":19,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1,"href":"/home/discover/stories"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Bark Park","x":25,"y":3889,"w":86,"h":25,"fontFamily":"freight-text-pro","fontSize":20,"lineHeight":25,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1,"href":"/home/discover/stories/bark-park"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"November 9, 2026","x":25,"y":3861,"w":310,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":25,"y":4059,"w":310,"h":221,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[700,500],"src":"https://www.traderjoes.com/content/dam/trjo/duotones/side-images/blue-candy-cane-side.png/jcr:content/renditions/webp-640.webp"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"DISCOVER MORE","x":25,"y":3963,"w":220,"h":40,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(175, 0, 6)","lines":1,"href":"/home/discover"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Read It & Eat","x":25,"y":4350,"w":310,"h":32,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Are You Cereal Right Now?","x":79,"y":4407,"w":199,"h":24,"fontFamily":"freight-text-pro","fontSize":17,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1,"href":"/home/discover/stories/are-you-cereal-right-now"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Have you seen the cereal section at your neighborhood TJ's lately? You’ll find …","x":79,"y":4439,"w":256,"h":216,"fontFamily":"freight-text-pro","fontSize":17,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":9},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"July 28, 2025","x":79,"y":4670,"w":84,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Lemon & Thyme Triple Berry Pie","x":79,"y":4741,"w":244,"h":24,"fontFamily":"freight-text-pro","fontSize":17,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1,"href":"/home/discover/guides/lemon-thyme-triple-berry-pie"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We believe pie is an everyday food. The proof is in our freezers, where every d…","x":79,"y":4773,"w":256,"h":216,"fontFamily":"freight-text-pro","fontSize":17,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":9},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"July 7, 2025","x":79,"y":5004,"w":76,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Guide to... Everything","x":25,"y":5074,"w":288,"h":40,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(175, 0, 6)","lines":1,"href":"/home/discover/guides"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"onion","x":25,"y":5202,"w":310,"h":221,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[700,500],"src":"https://www.traderjoes.com/content/dam/trjo/duotones/side-images/mushroom-side.png/jcr:content/renditions/webp-640.webp"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"In Case You Missed It!","x":25,"y":5423,"w":310,"h":32,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"span","role":"button","text":"Store Openings","x":25,"y":5479,"w":310,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Syracuse, NY—Now Open!","x":25,"y":5529,"w":310,"h":24,"fontFamily":"freight-text-pro","fontSize":17,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"December 8, 2026","x":25,"y":5499,"w":310,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"span","role":"button","text":"Store Openings","x":25,"y":5602,"w":310,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Riverbank, CA—Now Open!","x":25,"y":5652,"w":310,"h":24,"fontFamily":"freight-text-pro","fontSize":17,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"December 3, 2026","x":25,"y":5622,"w":310,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"span","role":"button","text":"Store Openings","x":25,"y":5725,"w":310,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Joliet, IL—Now Open!","x":25,"y":5775,"w":310,"h":24,"fontFamily":"freight-text-pro","fontSize":17,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"December 3, 2026","x":25,"y":5745,"w":310,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"So, What Else Is New?","x":25,"y":5904,"w":310,"h":32,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":121,"y":6393,"w":23,"h":20,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Previous page","x":116,"y":6387,"w":32,"h":32,"fontFamily":"Cerebri Sans","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":0},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Trader Joe's Avocado's Number Guacamole","x":-181,"y":5971,"w":226,"h":164,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[398,640],"src":"https://www.traderjoes.com/content/dam/trjo/products/m20404/65355.png/jcr:content/renditions/webp-640.webp","href":"/home/products/pdp/avocados-number-guacamole-065355"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Dip/Spread","x":-175,"y":6159,"w":214,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1,"href":"/home/products/category/dipspread-71"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h2","text":"Avocado's Number Guacamole","x":-181,"y":6181,"w":226,"h":50,"fontFamily":"freight-text-pro","fontSize":20,"lineHeight":25,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":2,"href":"/home/products/pdp/avocados-number-guacamole-065355"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"$4.99/16 Oz","x":-50,"y":6272,"w":89,"h":24,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(33, 37, 41)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Trader Joe's Cranberry & Caramel Tarte","x":67,"y":5971,"w":226,"h":164,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[607,640],"src":"https://www.traderjoes.com/content/dam/trjo/products/m20604/84788.png/jcr:content/renditions/webp-640.webp","href":"/home/products/pdp/cranberry-caramel-tarte-084788"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Cool Desserts","x":73,"y":6159,"w":214,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1,"href":"/home/products/category/cool-desserts-107"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h2","text":"Cranberry & Caramel Tarte","x":67,"y":6181,"w":226,"h":50,"fontFamily":"freight-text-pro","fontSize":20,"lineHeight":25,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":2,"href":"/home/products/pdp/cranberry-caramel-tarte-084788"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"$5.99/14 Oz","x":198,"y":6272,"w":89,"h":24,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(33, 37, 41)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"add to list","x":113,"y":6304,"w":134,"h":36,"fontFamily":"Cerebri Sans","fontSize":12,"lineHeight":18,"fontWeight":"700","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(175, 0, 6)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":121,"y":6311,"w":22,"h":22,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Trader Joe's Foaming Dish Soap","x":315,"y":5971,"w":226,"h":164,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[294,640],"src":"https://www.traderjoes.com/content/dam/trjo/products/m501/84083.png/jcr:content/renditions/webp-640.webp","href":"/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Household Essentials","x":321,"y":6159,"w":214,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(131, 68, 39)","lines":1,"href":"/home/products/category/household-essentials-218"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h2","text":"Foaming Dish Soap Lemon Yuzu Scent","x":315,"y":6181,"w":226,"h":50,"fontFamily":"freight-text-pro","fontSize":20,"lineHeight":25,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":2,"href":"/home/products/pdp/foaming-dish-soap-lemon-yuzu-scent-084083"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":217,"y":6393,"w":23,"h":20,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Next page","x":212,"y":6387,"w":32,"h":32,"fontFamily":"Cerebri Sans","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":0},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":67,"y":6449,"w":227,"h":326,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[227,326],"src":"https://www.traderjoes.com/content/dam/trjo/pictures/Picture-Content-Left.png/jcr:content/renditions/webp-640.webp"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"The Fearless Flyer","x":100,"y":6891,"w":160,"h":25,"fontFamily":"freight-text-pro","fontSize":20,"lineHeight":25,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"READ IT","x":25,"y":6924,"w":310,"h":38,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(175, 0, 6)","lines":1,"href":"/home/ff"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"The Podcast","x":126,"y":6990,"w":107,"h":25,"fontFamily":"freight-text-pro","fontSize":20,"lineHeight":25,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Listen","x":25,"y":7023,"w":310,"h":38,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(175, 0, 6)","lines":1,"href":"/home/podcast"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Recipes","x":146,"y":7089,"w":67,"h":25,"fontFamily":"freight-text-pro","fontSize":20,"lineHeight":25,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"TRY","x":25,"y":7122,"w":310,"h":38,"fontFamily":"Cerebri Sans","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(175, 0, 6)","lines":1,"href":"/home/recipes"},
+  {"section":3,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"Products","x":25,"y":7231,"w":74,"h":22,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"Discover","x":25,"y":7278,"w":71,"h":22,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"Recipes","x":25,"y":7325,"w":64,"h":22,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"Who We Are","x":25,"y":7372,"w":104,"h":22,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(44, 44, 44)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":null,"text":"","x":190,"y":7411,"w":400,"h":164,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1561,640],"src":"https://www.traderjoes.com/content/dam/trjo/pictures/footer-hedgehog.png/jcr:content/renditions/webp-640.webp"},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":"link","text":"Trader Joe's Logo","x":75,"y":7572,"w":210,"h":23,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[210,23],"src":"https://www.traderjoes.com/content/dam/trjo/pictures/logo.svg","href":"/home"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Follow us","x":25,"y":7628,"w":310,"h":22,"fontFamily":"Cerebri Sans","fontSize":17,"lineHeight":22,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(33, 37, 41)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":"link","text":"Podcasts","x":25,"y":7658,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[32,32],"src":"https://www.traderjoes.com/content/dam/trjo/icons/podcast.svg","href":"/home/podcast"},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":"link","text":"YouTube","x":65,"y":7658,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[32,32],"src":"https://www.traderjoes.com/content/dam/trjo/icons/youtube.svg","href":"https://www.youtube.com/traderjoes"},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":"link","text":"Instagram","x":105,"y":7658,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[32,32],"src":"https://www.traderjoes.com/content/dam/trjo/icons/instagram.svg","href":"https://www.instagram.com/traderjoes/"},
+  {"section":3,"region":"footer","kind":"image","tag":"picture","role":"link","text":"Pinterest","x":145,"y":7658,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[32,32],"src":"https://www.traderjoes.com/content/dam/trjo/icons/pinterest.svg","href":"https://www.pinterest.com/traderjoes/_created/"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Copyright © Trader Joe’s 2026. All rights reserved.","x":25,"y":7714,"w":310,"h":34,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":17,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(33, 37, 41)","lines":2},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":25,"y":7770,"w":80,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/home/terms-of-use"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":115,"y":7770,"w":86,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/home/privacy-policy"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility","x":211,"y":7770,"w":80,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/home/accessibility"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Transparency in Supply Chains Act","x":25,"y":7810,"w":217,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/home/transparency-in-supply-chains-act"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":252,"y":7810,"w":70,"h":18,"fontFamily":"Cerebri Sans","fontSize":14,"lineHeight":17.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"/home/contact-us"}
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "_provenance": { "writtenBy": "stardust:dynamics", "writtenAt": "2026-12-16T21:00:00Z", "phase": "rollout D2 (dynamics Phases 4-5)", "input": "stardust/dynamic-features.md (12 curated rows)" },
+ "method": "One-page bounded replica (/home -> /). Every self row is static-first and already shipped by the delivered blocks (hero, whats-new, product-carousel, recipes, podcast, announcements, read-it-eat, more-articles, header, footer) as authored rows captured 2026-12-16; no new code. Owner-bound rows ship their interim tier and are named in the one decision batch in stardust/dynamic-features.md. Martech scaffold ships with every contract part disabled. Counts below were read on https://main--6accc8a9--aemcoder.aem.live/ at 1440 and compared with the source capture (stardust/current/_dynamics.json).",
+ "features": [
+  {
+   "id": "cr-main-empty-at-load", "feature": "main filled client-side (React/Next hydration of AEM model)", "class": "CR", "pages": 1,
+   "disposition": "static-snapshot", "reproducibility": "self", "status": "done", "snapshot": "2026-12-16",
+   "verifiedBy": "server-rendered: main text 16309 chars on target vs 16207 settled on source (8 at load); 8/8 blocks data-block-status=loaded; 0 page errors",
+   "checks": [
+    { "type": "dom-count", "path": "/", "selector": "main [data-block-status=\"loaded\"]", "min": 8 },
+    { "type": "no-page-errors", "paths": ["/"] }
+   ]
+  },
+  {
+   "id": "d-model-json", "feature": "AEM content model JSON (/home.model.json, /content/trjo/us/en.model.json)", "class": "D", "pages": 1,
+   "disposition": "static-snapshot", "reproducibility": "self", "status": "done", "snapshot": "2026-12-16",
+   "verifiedBy": "model output rendered as authored content: 23 main h2 headings on target; the .model.json endpoints are not reproduced (no consumer on the migrated page; unfreeze only if the owner wants the feed)",
+   "checks": [ { "type": "dom-count", "path": "/", "selector": "main h2", "min": 20 } ]
+  },
+  {
+   "id": "a-first-party-api-graphql", "feature": "product data API (POST /api/graphql) feeding product cards", "class": "A", "pages": 1,
+   "disposition": "static-snapshot", "reproducibility": "needs-business-decision", "status": "interim", "snapshot": "2026-12-16",
+   "owner": "Decision batch #2: keep product cards as authored content, or feed them from a live product API on the new host (which tier, which endpoint)",
+   "verifiedBy": "product cards ship as captured: 6 authored cards (15 slides incl. carousel clones = source slick-track 15)",
+   "checks": [ { "type": "dom-count", "path": "/", "selector": ".product-carousel .carousel-slide:not(.carousel-slide-clone)", "min": 6 } ]
+  },
+  {
+   "id": "l-slick-track-11-15", "feature": "\"What's New\" / \"Featured\" carousels", "class": "L", "pages": 1,
+   "disposition": "static-snapshot", "reproducibility": "needs-business-decision", "status": "interim", "snapshot": "2026-12-16",
+   "owner": "Decision batch #2: index-driven vs editorially curated carousels",
+   "verifiedBy": "whats-new 11 slides (5 authored + clones) = source slick-track 11; product-carousel 15 slides (6 authored + clones) = source slick-track 15",
+   "checks": [
+    { "type": "dom-count", "path": "/", "selector": ".whats-new .carousel-slide", "min": 11 },
+    { "type": "dom-count", "path": "/", "selector": ".product-carousel .carousel-slide", "min": 15 }
+   ]
+  },
+  {
+   "id": "l-morerecipes-list", "feature": "recipe cards (3)", "class": "L", "pages": 1,
+   "disposition": "static-snapshot", "reproducibility": "needs-business-decision", "status": "interim", "snapshot": "2026-12-16",
+   "owner": "Decision batch #2 (same as carousels): index-driven vs curated recipe list",
+   "verifiedBy": "3 authored recipe articles = source MoreRecipes_list 3",
+   "checks": [ { "type": "dom-count", "path": "/", "selector": ".recipes article.recipe", "min": 3 } ]
+  },
+  {
+   "id": "a-settings", "feature": "analytics data layers (dataLayer, adobeDataLayer) + AEM CQ globals", "class": "A", "pages": 1,
+   "disposition": "embed-passthrough", "reproducibility": "self", "status": "done",
+   "verifiedBy": "global names kept by scripts/martech.js (dataLayer created only when a gtm route boots); with all routes disabled window.dataLayer/adobeDataLayer are undefined and no tag host is requested; CQ is AEM-author only (no consumer)",
+   "checks": [ { "type": "consent-gate", "path": "/", "forbiddenHosts": ["assets.adobedtm.com", "googletagmanager.com", "google-analytics.com", "demdex.net"] } ]
+  },
+  {
+   "id": "t-adobe-launch", "feature": "Adobe Launch + Adobe Analytics / ECID (demdex) + everesttech", "class": "T", "pages": 1,
+   "disposition": "embed-passthrough", "reproducibility": "needs-business-decision", "status": "scaffolded-awaiting-owner",
+   "owner": "Decision batch #1: enable martech route adobe-launch in stardust/martech-contract.json, re-run martech-scaffold",
+   "verifiedBy": "route disabled; no adobedtm/demdex/everesttech request on the target",
+   "checks": [ { "type": "consent-gate", "path": "/", "forbiddenHosts": ["adobedtm.com", "demdex.net", "everesttech.net", "omtrdc.net"] } ]
+  },
+  {
+   "id": "t-google-tag-manager", "feature": "GTM GTM-PK37XV6 + GA (UA-15671700, G-2HMPBJHQ41)", "class": "T", "pages": 1,
+   "disposition": "embed-passthrough", "reproducibility": "needs-business-decision", "status": "scaffolded-awaiting-owner",
+   "owner": "Decision batch #1: enable martech route google-tag-manager in stardust/martech-contract.json, re-run martech-scaffold",
+   "verifiedBy": "route disabled; no googletagmanager/google-analytics request on the target",
+   "checks": [ { "type": "consent-gate", "path": "/", "forbiddenHosts": ["googletagmanager.com", "google-analytics.com", "doubleclick.net"] } ]
+  },
+  {
+   "id": "t-klaviyo", "feature": "Klaviyo (static, static-tracking, static-forms, fast.a)", "class": "T", "pages": 1,
+   "disposition": "embed-passthrough", "reproducibility": "needs-business-decision", "status": "scaffolded-awaiting-owner",
+   "owner": "Decision batch #1: Klaviyo is injected by the source React bundle, not routed; owner adds a martech route if kept",
+   "verifiedBy": "not routed; no klaviyo.com request on the target",
+   "checks": [ { "type": "consent-gate", "path": "/", "forbiddenHosts": ["klaviyo.com"] } ]
+  },
+  {
+   "id": "a-libsyn", "feature": "Inside Trader Joe's podcast feed (rss.libsyn.com, insidetjs.libsynpro.com)", "class": "A", "pages": 1,
+   "disposition": "static-snapshot", "reproducibility": "needs-business-decision", "status": "interim", "snapshot": "2026-12-16",
+   "owner": "Decision batch #3: keep the podcast as a link to the existing service, or wire a live feed",
+   "verifiedBy": "podcast block ships 1 captured episode + 1 link (/home/podcast, as authored on the source); the link target is not on the target tree (404) — Phase E2 localize-links/redirect to the source",
+   "checks": [ { "type": "dom-count", "path": "/", "selector": ".podcast .podcast-episode", "min": 1 } ]
+  },
+  {
+   "id": "a-brandify", "feature": "store locator (alphaapi.brandify.com) behind the header store control", "class": "A", "pages": 1,
+   "disposition": "static-snapshot", "reproducibility": "needs-business-decision", "status": "interim",
+   "owner": "Decision batch #3: keep the store locator as a link to the existing service, or rebuild the locator (brandify API key, host)",
+   "verifiedBy": "header store control opens the 'Suggested Stores' panel (role=dialog, no live store list: brandify not wired); /home/store-search link target 404 on the target tree — Phase E2",
+   "checks": [ { "type": "click-dialog", "path": "/", "trigger": "header .store-text a", "headingIncludes": "Suggested Stores" } ]
+  },
+  {
+   "id": "x-commerce-signals", "feature": "prices on product cards (no cart)", "class": "X", "pages": 1,
+   "disposition": "static-snapshot", "reproducibility": "self", "status": "done", "snapshot": "2026-12-16",
+   "verifiedBy": "15 price nodes incl. carousel clones = source prices 15 (6 authored); no cart on the source",
+   "checks": [ { "type": "dom-count", "path": "/", "selector": ".product-carousel .product-price", "min": 15 } ]
+  }
+ ]
+}

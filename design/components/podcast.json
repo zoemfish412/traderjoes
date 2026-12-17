@@ -1,0 +1,80 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "podcast",
+  "title": "Podcast",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "header",
+      "selector": ".section-header",
+      "description": "Section title with the double rule; optional icon (desktop only)"
+    },
+    {
+      "part": "title",
+      "selector": ".section-title",
+      "description": "Authored h2, sans 17px bold"
+    },
+    {
+      "part": "showcase",
+      "selector": ".podcast-showcase",
+      "description": "Card: episode, image, CTA"
+    },
+    {
+      "part": "episode",
+      "selector": ".podcast-episode",
+      "description": "Play control + show name, h3 title, duration"
+    },
+    {
+      "part": "image",
+      "selector": ".podcast-image",
+      "description": "Episode image"
+    },
+    {
+      "part": "actions",
+      "selector": ".podcast-actions",
+      "description": "CTA"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true,
+      "description": "h2 section title"
+    },
+    {
+      "name": "show",
+      "type": "text",
+      "part": "episode",
+      "description": "Paragraph before the h3"
+    },
+    {
+      "name": "episode-title",
+      "type": "text",
+      "part": "episode",
+      "required": true
+    },
+    {
+      "name": "duration",
+      "type": "text",
+      "part": "episode",
+      "description": "Paragraph after the h3"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "part": "image"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "actions",
+      "description": "Bold link (primary button)"
+    }
+  ]
+}

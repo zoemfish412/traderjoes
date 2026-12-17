@@ -1,0 +1,173 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-16T19:36:08.991Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-16T20:12:34.041Z",
+  "blocks": [
+    {
+      "id": "announcements",
+      "label": "announcements",
+      "kind": "module",
+      "signature": "module:announcements",
+      "source": null,
+      "usedByTemplates": [
+        "home"
+      ],
+      "usedByPages": [
+        "home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "announcements",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero",
+      "label": "hero",
+      "kind": "module",
+      "signature": "module:hero",
+      "source": null,
+      "usedByTemplates": [
+        "home"
+      ],
+      "usedByPages": [
+        "home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "more-articles",
+      "label": "more-articles",
+      "kind": "module",
+      "signature": "module:more-articles",
+      "source": null,
+      "usedByTemplates": [
+        "home"
+      ],
+      "usedByPages": [
+        "home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "more-articles",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "podcast",
+      "label": "podcast",
+      "kind": "module",
+      "signature": "module:podcast",
+      "source": null,
+      "usedByTemplates": [
+        "home"
+      ],
+      "usedByPages": [
+        "home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "podcast",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "product-carousel",
+      "label": "product-carousel",
+      "kind": "module",
+      "signature": "module:product-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "home"
+      ],
+      "usedByPages": [
+        "home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "product-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "read-it-eat",
+      "label": "read-it-eat",
+      "kind": "module",
+      "signature": "module:read-it-eat",
+      "source": null,
+      "usedByTemplates": [
+        "home"
+      ],
+      "usedByPages": [
+        "home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "read-it-eat",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "recipes",
+      "label": "recipes",
+      "kind": "module",
+      "signature": "module:recipes",
+      "source": null,
+      "usedByTemplates": [
+        "home"
+      ],
+      "usedByPages": [
+        "home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "recipes",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "whats-new",
+      "label": "whats-new",
+      "kind": "module",
+      "signature": "module:whats-new",
+      "source": null,
+      "usedByTemplates": [
+        "home"
+      ],
+      "usedByPages": [
+        "home"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "whats-new",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

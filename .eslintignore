@@ -1,2 +1,4 @@
 helix-importer-ui
 *.min.js
+# stardust tooling and captures (not served: see .hlxignore)
+stardust/

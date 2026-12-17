@@ -1,0 +1,413 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/home/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/home/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7848,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 3156,
+  "pct": 0.11,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/home/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.3
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 0
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 0
+    },
+    {
+      "y0": 7500,
+      "y1": 7848,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.11,
+    "differingPixels": 3156,
+    "compared": {
+      "width": 360,
+      "height": 7848,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7500,
+        "y1": 7848,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 0.12,
+      "steps": 1,
+      "totalShift": 1
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/home-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/home-proposed.html",
+      "source": "https://www.traderjoes.com/home",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "6b60dd6b1c04102e",
+      "reference": "578eb5d272d2bec1",
+      "archetype": "beb41878cb8c66e1",
+      "captures": "0c61b31ec7247baf",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "7e0bd1f582106e93",
+      "page content": "b3c798befe7d0adc"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 13,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 14,
+          "offPage": 236,
+          "textNodes": 269,
+          "controls": 120,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 8,
+            "clipper": "div.recipe__desc",
+            "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__desc > p",
+            "text": "(plus an egg) to make the flavorful filling. consider this a",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.recipe__desc",
+            "path": "div.recipe__footer > div.recipe__desc > p > b",
+            "text": "trader joe’s portuguese flor de sal",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.post__description",
+            "path": "li.carousel__slide.slick-active > article.post > div.post__description > p",
+            "text": "the season of holiday gatherings is upon us, and if there’s ",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.carousel__list",
+            "path": "ul.carousel__track > li.carousel__slide.carousel__slide--clone > section.product > a.product__img",
+            "text": "trader joe's avocado's number guacamole",
+            "cutMin": 181,
+            "cutMax": 181
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.carousel__list",
+            "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+            "text": "dip/spread",
+            "cutMin": 175,
+            "cutMax": 175
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.carousel__list",
+            "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+            "text": "avocado's number guacamole",
+            "cutMin": 181,
+            "cutMax": 181
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.recipes__viewport",
+            "path": "ul.recipes__list > li.recipes__item.recipes__item--clone > article.recipe > a.recipe__link.recipe--tan",
+            "text": "delish! parmesan tapenade arancini these arancini are impres",
+            "cutMin": 283,
+            "cutMax": 283
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "span.recipe__complexity-item",
+            "path": "a.recipe__link.recipe--tan > div.recipe__footer > div.recipe__complexity > span.recipe__complexity-item",
+            "text": "time 20 mins - 25 mins",
+            "cutMin": 131,
+            "cutMax": 131
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.recipes__viewport",
+            "path": "ul.recipes__list > li.recipes__item > article.recipe > a.recipe__link.recipe--tan-blue",
+            "text": "yum! here we come a-wassailing a sweetened blend of black cu",
+            "cutMin": 283,
+            "cutMax": 283
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.recipes__viewport",
+            "path": "article.recipe > a.recipe__link.recipe--tan-blue > header.recipe__header > h3.recipe__title",
+            "text": "here we come a-wassailing",
+            "cutMin": 200,
+            "cutMax": 200
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "span.recipe__complexity-item",
+            "path": "a.recipe__link.recipe--tan-blue > div.recipe__footer > div.recipe__complexity > span.recipe__complexity-item",
+            "text": "serves 1-20",
+            "cutMin": 63,
+            "cutMax": 63
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel__list",
+            "path": "div.product__info > div.product__price > div > span.product__price-unit",
+            "text": "/",
+            "cutMin": 6,
+            "cutMax": 6
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "a.product__category",
+            "path": "section.product > div.product__info > span.product__category-text > a.product__category",
+            "text": "household essentials",
+            "cutMin": 104,
+            "cutMax": 104
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "a.product__title",
+            "path": "section.product > div.product__info > h2.product__title-text > a.product__title",
+            "text": "foaming dish soap lemon yuzu scent",
+            "cutMin": 129,
+            "cutMax": 129
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-16T19:33:24.631Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-16T19:35:53.833Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-16T22:52:50.926Z",
+  "templates": [
+    {
+      "id": "home",
+      "representativeSlug": "home",
+      "pages": [
+        "home"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "announcements",
+        "hero",
+        "more-articles",
+        "podcast",
+        "product-carousel",
+        "read-it-eat",
+        "recipes",
+        "whats-new"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

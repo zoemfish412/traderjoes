@@ -1,0 +1,70 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "announcements",
+  "title": "Announcements",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "row",
+      "selector": ".announcements-row",
+      "description": "Side image + list column"
+    },
+    {
+      "part": "image",
+      "selector": ".announcements-image",
+      "description": "Side image"
+    },
+    {
+      "part": "title",
+      "selector": ".section-title",
+      "description": "Authored h2"
+    },
+    {
+      "part": "item",
+      "selector": ".announcement",
+      "description": "Category, date, title (date shown above title)",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "part": "image"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true,
+      "description": "h2 section title"
+    },
+    {
+      "name": "announcements",
+      "type": "list",
+      "part": "item",
+      "of": [
+        {
+          "name": "category",
+          "type": "text",
+          "part": "item"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "part": "item",
+          "required": true
+        },
+        {
+          "name": "date",
+          "type": "text",
+          "part": "item"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+[live-session] waiting to pace live navigations to main--6accc8a9--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+content-presence @ 360px (chrome) — origin https://www.traderjoes.com/home (docH 7849, 134 items, HTTP 200) vs served https://main--6accc8a9--aemcoder.aem.page/ (docH 7848, 134 items, HTTP 200)
+origin side: the live snapshot stardust/replica/gates/home-360/live-snapshot.json (frozen 2026-12-16T19:21:58.656Z) — no live navigation
+scope: main.main vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 0/0 | 1/1 | - |
+| 1 | the fearless flyer has landed! | 1/1 | 0/0 | 1/1 | 0/0 | - |
+| 2 | welcome to trader joe's! | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 3 | what's new? | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 4 | uncured calabrese salami and fresh mozza | 0/0 | 2/2 | 0/0 | 0/0 | - |
+| 5 | podcast | 0/0 | 1/1 | 1/1 | 0/0 | - |
+| 6 | holiday wines for sipping and gifting | 1/1 | 0/0 | 1/1 | 1/1 | - |
+| 7 | believe-eat-or-not recipes | 1/1 (+2) | 0/0 | 0/0 | 0/0 | - |
+| 8 | salted dark chocolate pots de crême | 1/1 | 2/2 | 0/0 | 1/1 | - |
+| 9 | and there's more... | 2/2 | 0/0 | 1/1 | 1/1 | - |
+| 10 | deck the halls with so much good stuff | 3/3 | 0/0 | 2/2 | 1/1 | - |
+| 11 | hot cocoa hedgehog mountain | 3/3 | 0/0 | 1/1 | 1/1 | - |
+| 12 | bark park | 2/2 | 0/0 | 0/0 | 1/1 | - |
+| 13 | read it & eat | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 14 | are you cereal right now? | 1/1 | 0/0 | 2/2 | 0/0 | - |
+| 15 | lemon & thyme triple berry pie | 2/2 | 0/0 | 2/2 | 1/1 | - |
+| 16 | in case you missed it! | 0/0 | 1/0 | 1/2 | 0/0 | MISSING BUTTON |
+| 17 | syracuse, ny—now open! | 0/0 | 1/0 | 1/2 | 0/0 | MISSING BUTTON |
+| 18 | riverbank, ca—now open! | 0/0 | 1/0 | 1/2 | 0/0 | MISSING BUTTON |
+| 19 | joliet, il—now open! | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 20 | so, what else is new? | 1/2 (+4) | 0/0 | 0/0 | 1/1 | EXTRA LINK |
+| 21 | cranberry & caramel tarte | 1/1 (+2) | 3/3 | 3/1 | 1/1 | - |
+  🟠 MISSING BUTTON: "store openings" in band "in case you missed it!" (origin y 5479) not on the served page
+  🟠 MISSING BUTTON: "store openings" in band "syracuse, ny—now open!" (origin y 5602) not on the served page
+  🟠 MISSING BUTTON: "store openings" in band "riverbank, ca—now open!" (origin y 5725) not on the served page
+  🟡 EXTRA LINK: "trader joe's cranberry & caramel tarte" served in band "so, what else is new?", no origin link or button
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 3 hidden 0 / moved 0 extra 1 / count deltas 0
+Findings: 4 (0 structural 🔴)
+Clipped (served side): 0 — origin side 2
+json → stardust/replica/gates/home-360/content-presence-pub2.json
